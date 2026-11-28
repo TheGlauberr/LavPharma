@@ -1,0 +1,522 @@
+{
+  "updated": "2026-11-28",
+  "en": {
+    "file": "lavpharma-checklist-central-america-en.pdf",
+    "title": "How to register a medicine in Central America: country by country",
+    "shortTitle": "Central America registration checklist",
+    "intro": "One page per country with the regulator, the main documents from the foreign manufacturer, the timeline and fee where the regulator publishes them, and whether you need someone local. Every line comes from an official source listed on the same page.",
+    "howTitle": "How to read this checklist",
+    "how": [
+      "The six countries share one technical rule: RTCA 11.03.59:18, approved by COMIECO Resolution 446-2021 and in force since 3 January 2022. It sets the common dossier, a five year validity and the roles of holder, responsible pharmacist and legal representative. Each country keeps its own procedure, fees and timelines.",
+      "When a regulator does not publish a timeline or a fee, we say so. We never estimate one on paper. Ask us for a current estimate for your product.",
+      "Small numbers after each line point to the sources at the bottom of the page."
+    ],
+    "ctaTitle": "Planning a registration in Central America?",
+    "ctaBody": "Send us your product list and target countries. LavPharma prepares the dossier, files it and can act as your local registration holder.",
+    "disclaimer": "General information, not regulatory advice. Rules change: confirm with the regulator or with us before you file.",
+    "labels": {
+      "country": "Country",
+      "regulator": "Regulator",
+      "holder": "Local holder or representative",
+      "timeline": "Timeline",
+      "validity": "Validity",
+      "fee": "Official fee",
+      "documents": "Main documents from the foreign manufacturer",
+      "guide": "Full guide:",
+      "sources": "Sources",
+      "verified": "Last verified",
+      "check": "Laura to check"
+    },
+    "countries": [
+      {
+        "name": "Guatemala",
+        "regulator": { "text": "Departamento de Regulación y Control de Productos Farmacéuticos y Afines (DRCPFA), Ministry of Public Health and Social Assistance (MSPAS). The National Health Laboratory (LNS) tests the product in the standard route.", "src": [1] },
+        "holder": { "text": "The holder is the owner of the product. The application is signed by a chemist-pharmacist responsible for the registration, the holder grants a legal representation, and the local distributor must hold a sanitary licence.", "src": [1, 2], "check": "confirm a foreign owner can hold the registration with no Guatemalan entity" },
+        "timeline": { "text": "Not officially published for a new registration. Files returned for corrections can be archived after three months without action.", "src": [5] },
+        "validity": { "text": "Five years, renewable at the holder's request up to the last day of validity.", "src": [1, 4] },
+        "fee": { "text": "Q130 for a registration and Q150 for a renewal, plus LNS tests charged per test (Q400 to Q2,500 each).", "src": [3] },
+        "documents": [
+          { "text": "WHO-type Certificate of Pharmaceutical Product (CPP), or a Certificate of Free Sale plus a GMP certificate for each site", "src": [1, 2] },
+          { "text": "Legal representation document from the holder", "src": [1] },
+          { "text": "Full formula, monograph, validated analytical methods and finished product specifications", "src": [2] },
+          { "text": "Stability study, labels and insert or their drafts", "src": [2] },
+          { "text": "Sworn statement on patents in force in Guatemala (the file is not processed without it)", "src": [1] },
+          { "text": "For a new product: consent of the originator, or evidence the first approval took effect more than five years ago", "src": [1] },
+          { "text": "Samples and reference standards for the LNS", "src": [1] },
+          { "text": "Documents in Spanish or with a sworn translation", "src": [2] }
+        ],
+        "sources": [
+          { "n": 1, "title": "Acuerdo Gubernativo 712-99, Reglamento para el Control Sanitario de los Medicamentos y Productos Afines", "url": "https://medicamentos.mspas.gob.gt/index.php/legislacion-vigente/acuerdos?download=7%3Aag-712-99" },
+          { "n": 2, "title": "RTCA 11.03.59:18 (Resolución 446-2021 COMIECO-XCIV)", "url": "https://www.srs.gob.sv/wp-content/uploads/2023/04/RTCA-11.03.59_18-PF-Requisitos-RES-446-2021.pdf" },
+          { "n": 3, "title": "Acuerdo Gubernativo 53-2022, aranceles", "url": "https://medicamentos.mspas.gob.gt/index.php/legislacion-vigente/acuerdos?download=338%3Aacuerdo-gubernativo-53-2022" },
+          { "n": 4, "title": "Norma Técnica 90, version 01-2023, renovación", "url": "https://medicamentos.mspas.gob.gt/index.php/legislacion-vigente/normas-tecnicas?download=352%3Anorma-tecnica-90-version-01-2023" },
+          { "n": 5, "title": "Acuerdo Ministerial 263-2025", "url": "https://medicamentos.mspas.gob.gt/phocadownload/acuerdos-2025/acuerdo-ministerial-263-2025.pdf" }
+        ]
+      },
+      {
+        "name": "El Salvador",
+        "regulator": { "text": "Superintendencia de Regulación Sanitaria (SRS), which replaced the Dirección Nacional de Medicamentos (DNM) on 7 August 2024.", "src": [1] },
+        "holder": { "text": "The holder is the owner of the product and does not need to be based in El Salvador. It files through a responsible pharmacist with a power of attorney, registered with the SRS, and any legal representative must reside in the country.", "src": [2, 4] },
+        "timeline": { "text": "Not officially published for a new registration. The applicant has up to one calendar year to answer observations before the file is archived.", "src": [4] },
+        "validity": { "text": "Five years, renewable before expiry.", "src": [2, 3] },
+        "fee": { "text": "USD 600 to 1,500 depending on the product type (USD 1,500 biologics and innovators, USD 1,000 generics with bioequivalence, USD 600 others).", "src": [5] },
+        "documents": [
+          { "text": "WHO-type CPP, or a Certificate of Free Sale plus a GMP certificate for each site", "src": [2] },
+          { "text": "Powers of attorney for the legal and technical representation", "src": [2] },
+          { "text": "Full formula, monograph, validated analytical methods and finished product specifications", "src": [2] },
+          { "text": "Stability study for climatic zone IV", "src": [4] },
+          { "text": "Labels and insert or their drafts", "src": [2] },
+          { "text": "Manufacturing contract when a third party makes the product", "src": [2] },
+          { "text": "Foreign legal documents apostilled or consularized, in Spanish or translated", "src": [4] }
+        ],
+        "guide": "https://lavpharma.com/en/resources/el-salvador-drug-registration-srs",
+        "sources": [
+          { "n": 1, "title": "Ley de la Superintendencia de Regulación Sanitaria (Decreto 891)", "url": "https://www.srs.gob.sv/wp-content/uploads/2025/06/LEY-DE-SUPERINTENDENCIA-DE-REGULACION-SANITARIA-ACTUALIZADA-JUNIO-2025.pdf" },
+          { "n": 2, "title": "RTCA 11.03.59:18 (Resolución 446-2021 COMIECO-XCIV)", "url": "https://www.srs.gob.sv/wp-content/uploads/2023/04/RTCA-11.03.59_18-PF-Requisitos-RES-446-2021.pdf" },
+          { "n": 3, "title": "Ley de Medicamentos (Decreto 1008)", "url": "https://www.srs.gob.sv/wp-content/uploads/2025/06/Ley-de-Medicamentos-2025.pdf" },
+          { "n": 4, "title": "Reglamento General de la Ley de Medicamentos (Decreto 245)", "url": "https://www.srs.gob.sv/wp-content/uploads/2022/09/REGLAMENTO-GENERAL-DE-LA-LEY-DE-MEDICAMENTOS.pdf" },
+          { "n": 5, "title": "Tarifario de la SRS", "url": "https://www.srs.gob.sv/wp-content/uploads/2025/10/tarifario-SRS.pdf" }
+        ]
+      },
+      {
+        "name": "Honduras",
+        "regulator": { "text": "Agencia de Regulación Sanitaria (ARSA).", "src": [1, 3] },
+        "holder": { "text": "The holder can be a foreign company: the application asks for the holder's name and country. Filing goes through a Honduran responsible pharmacist with a power of attorney, and any legal representative must reside in Honduras.", "src": [1], "check": "whether a separate Honduran legal representative is mandatory" },
+        "timeline": { "text": "No standard review time is published. ARSA's fee calculator ties the fee to a resolution period of 30, 60, 90 or 120 business days, counted from a complete application.", "src": [4, 5], "check": "how the paid resolution periods work in practice" },
+        "validity": { "text": "Five years. Late renewal is possible up to six months after expiry; after that a new registration is needed.", "src": [1, 2] },
+        "fee": { "text": "Per ARSA's calculator, chemical synthesis, new or renewal, filed online: from L 3,496.29 (120 business days) to L 17,481.45 (30 business days).", "src": [4], "check": "amounts charged today" },
+        "documents": [
+          { "text": "WHO-type CPP, or a Certificate of Free Sale plus a GMP certificate for each site", "src": [2] },
+          { "text": "Power of attorney from the holder to the responsible pharmacist", "src": [1, 2] },
+          { "text": "Full formula per dose unit", "src": [1, 2] },
+          { "text": "Validated analytical methods and finished product specifications", "src": [1, 2] },
+          { "text": "Stability study report", "src": [2] },
+          { "text": "Monograph, insert and labels, or their drafts", "src": [1, 2] },
+          { "text": "Manufacturing contract when a third party makes the product", "src": [1, 2] },
+          { "text": "Authenticated sworn statement in ARSA's format", "src": [1] }
+        ],
+        "sources": [
+          { "n": 1, "title": "Acuerdo 0418-ARSA-2023, Reglamento para el Control Sanitario de Productos Farmacéuticos (La Gaceta 36,343)", "url": "https://www.tsc.gob.hn/web/leyes/Acuerdo-0418-ARSA-2023.pdf" },
+          { "n": 2, "title": "RTCA 11.03.59:18 (Resolución 446-2021 COMIECO-XCIV)", "url": "https://www.srs.gob.sv/wp-content/uploads/2023/04/RTCA-11.03.59_18-PF-Requisitos-RES-446-2021.pdf" },
+          { "n": 3, "title": "Acuerdo 0258-ARSA-2025, Reglamento de Reliance (La Gaceta 37,053)", "url": "https://www.tsc.gob.hn/web/leyes/Acuerdo-0258-ARSA-2025.pdf" },
+          { "n": 4, "title": "ARSA, Calculadora de Productos Farmacéuticos", "url": "https://arsa.gob.hn/calculadora-de-productos-farmaceuticos/" },
+          { "n": 5, "title": "Acuerdo 037-2020, cuotas y plazos de resolución (La Gaceta 35,405)", "url": "https://arsateca.arsa.hn/wp-content/uploads/2025/03/Acuerdo-No.-037-2020-Cuotas-DPF.pdf" }
+        ]
+      },
+      {
+        "name": "Nicaragua",
+        "regulator": {
+          "text": "Autoridad Nacional de Regulación Sanitaria (ANRS), Dirección de Farmacia, attached to the Ministry of Health (MINSA). It succeeded the former Dirección General de Regulación Sanitaria under Law 1068 of 2021. Filing is online.",
+          "src": [
+            1,
+            4,
+            5
+          ]
+        },
+        "holder": {
+          "text": "The holder can be the foreign owner, but the legal representative must reside in Nicaragua and a pharmacist files. The ANRS guide also asks for the distributor's valid establishment licence and a marketing power of attorney.",
+          "src": [
+            3,
+            4,
+            6
+          ],
+          "check": "whether a foreign holder with no Nicaraguan entity is accepted"
+        },
+        "timeline": {
+          "text": "About 30 to 60 business days, according to the ANRS user guide of October 2024. After registration, the first imported lot is tested before the marketing release letter.",
+          "src": [
+            4,
+            5
+          ],
+          "check": "whether 30 to 60 business days still holds since filing went fully online in July 2025"
+        },
+        "validity": {
+          "text": "Five years, renewable. The registration number does not change.",
+          "src": [
+            2,
+            3
+          ]
+        },
+        "fee": {
+          "text": "C$ 8,057.42 for registration or renewal of a foreign human medicine; C$ 3,629.34 for mutual recognition.",
+          "src": [
+            7
+          ],
+          "check": "amount charged today and the resolution behind it"
+        },
+        "documents": [
+          {
+            "text": "Apostilled or consularized powers of attorney for the legal representative, the responsible pharmacist and the distributor, translated into Spanish",
+            "src": [
+              4,
+              6
+            ]
+          },
+          {
+            "text": "Valid CPP or Certificate of Free Sale from the country of origin, legalized or apostilled",
+            "src": [
+              3,
+              4
+            ]
+          },
+          {
+            "text": "Valid GMP certificate for each manufacturing site",
+            "src": [
+              3,
+              4
+            ]
+          },
+          {
+            "text": "Manufacturing contract when a third party makes the product, approved beforehand by the ANRS legal office",
+            "src": [
+              4,
+              6
+            ]
+          },
+          {
+            "text": "Formula, monograph, validated analytical methods and finished product specifications",
+            "src": [
+              3,
+              4
+            ]
+          },
+          {
+            "text": "Labels (primary, secondary, insert) and stability study",
+            "src": [
+              3,
+              4
+            ]
+          },
+          {
+            "text": "Safety and efficacy studies",
+            "src": [
+              4
+            ]
+          },
+          {
+            "text": "One unit of the finished product with more than one year of shelf life",
+            "src": [
+              3,
+              4
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "n": 1,
+            "title": "Ley 1068, creación de la Autoridad Nacional de Regulación Sanitaria (La Gaceta 58, 24 de marzo de 2021)",
+            "url": "https://faolex.fao.org/docs/pdf/nic201992.pdf"
+          },
+          {
+            "n": 2,
+            "title": "Ley 292, Ley de Medicamentos y Farmacias",
+            "url": "https://www.minsa.gob.ni/sites/default/files/2022-10/LEY_N_29_LEY_DE_MEDICAMENTOS_Y_FARMACIA.7195.123.pdf"
+          },
+          {
+            "n": 3,
+            "title": "Resolución 446-2021 COMIECO-XCIV, RTCA 11.03.59:18 (La Gaceta 145, 5 de agosto de 2021)",
+            "url": "https://www.minsa.gob.ni/sites/default/files/publicaciones/RESOLUCION%20No%20444-2021y%20No%20446-2021_0.pdf"
+          },
+          {
+            "n": 4,
+            "title": "ANRS, guía de usuario M1-A-REG-DF-DRS-G01, registro de medicamentos de síntesis (octubre de 2024)",
+            "url": "https://www.minsa.gob.ni/sites/default/files/publicaciones/M1-A-REG-DF-DRS-G01%20Gu%C3%ADa%20Usuario%20presentar%20solicitud%20Registro%20de%20Medicamentos%20de%20Sintesis_0.pdf"
+          },
+          {
+            "n": 5,
+            "title": "Resolución Administrativa 0015-2025",
+            "url": "https://www.minsa.gob.ni/sites/default/files/publicaciones/Resoluci%C3%B3n%20Administrativa%20N%C2%B0%2000152025%20Eliminaci%C3%B3n%20de%20la%20entrega%20de%20la%20documentaci%C3%B3n%20en%20f%C3%ADsico%20para%20los%20tr%C3%A1mites%20de%20registro_1.pdf"
+          },
+          {
+            "n": 6,
+            "title": "Resolución Administrativa 0001-2026, aprobación de poderes en línea",
+            "url": "https://www.minsa.gob.ni/sites/default/files/publicaciones/RESOLUCI%C3%93N%20ADMINISTRATIVA%20N%C2%B0%200001-2026%20TR%C3%81MITE%20DE%20APROBACI%C3%93N%20DE%20PODERES%20EN%20L%C3%8DNEA_1.pdf"
+          },
+          {
+            "n": 7,
+            "title": "Circular ANRS-MLRG-0017-10-2024, pago en línea y aranceles",
+            "url": "https://www.minsa.gob.ni/sites/default/files/publicaciones/CIRCULAR%20ANRS-MLRG-0017-10-2024%20-%20PAGO%20EN%20L%C3%8DNEA.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Costa Rica",
+        "regulator": { "text": "Ministry of Health (Ministerio de Salud), Dirección de Regulación de Productos de Interés Sanitario. Filing is online through the Regístrelo platform.", "src": [2, 3, 5] },
+        "holder": { "text": "A foreign owner can hold the registration. It needs a legal representative residing in Costa Rica, a responsible pharmacist, and an authorized importer (droguería) named in the registration. Filing needs a Costa Rican certified digital signature.", "src": [1, 2, 3], "check": "whether the foreign owner can sign in Regístrelo directly" },
+        "timeline": { "text": "Only legal maximums are published: up to 99 business days for a multisource medicine, up to 8 months for innovators, biologics and products needing therapeutic equivalence, and six months on the fast track for products registered by a WHO Listed Authority.", "src": [3, 5] },
+        "validity": { "text": "Five years, renewable before expiry.", "src": [1] },
+        "fee": { "text": "USD 500 or the equivalent in colones.", "src": [4], "check": "whether the same amount applies to renewals" },
+        "documents": [
+          { "text": "WHO-type CPP, or a Certificate of Free Sale plus a GMP certificate for each site", "src": [1] },
+          { "text": "Powers of attorney for the legal representative and the responsible pharmacist", "src": [1] },
+          { "text": "Full formula and product monograph", "src": [1] },
+          { "text": "Validated analytical methods and finished product specifications", "src": [1] },
+          { "text": "Stability study report, labels and insert or their drafts", "src": [1] },
+          { "text": "Manufacturing contract when a third party makes the product", "src": [1] },
+          { "text": "Notarized sworn statements on patents and test data", "src": [2] },
+          { "text": "Therapeutic equivalence studies if the active ingredient is on the risk list", "src": [2] },
+          { "text": "Documents legalized and in Spanish, or with an official translation", "src": [3] }
+        ],
+        "sources": [
+          { "n": 1, "title": "Decreto 43259-COMEX-S-MEIC (RTCA 11.03.59:18)", "url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=95827&param2=128070&param3=1&param5=" },
+          { "n": 2, "title": "Decreto 39294-S (RTCR 470:2014)", "url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=80629&param2=106188&param3=1&param5=" },
+          { "n": 3, "title": "Decreto 37988-S (Regístrelo)", "url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=75864&param2=137441&param3=1&param5=" },
+          { "n": 4, "title": "Decreto 28510-S (tasa)", "url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=50642&param2=54457&param3=1&param5=" },
+          { "n": 5, "title": "Resolución MS-DM-3979-2025 (WHO Listed Authority fast track)", "url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=105067&param2=147241&param3=1&param5=" }
+        ]
+      },
+      {
+        "name": "Panama",
+        "regulator": { "text": "Ministry of Health (MINSA), Dirección Nacional de Farmacia y Drogas (DNFD).", "src": [1, 2] },
+        "holder": { "text": "Yes: a legal representative residing in Panama, authorized by the holder. The file is presented by a Panamanian lawyer with the endorsement of the responsible pharmacist and of the Colegio Nacional de Farmacéuticos.", "src": [2, 4], "check": "whether a foreign company can hold the registration with no Panamanian company" },
+        "timeline": { "text": "No end to end time is published. Legal limits: 10 business days for products registered by a WHO Listed Authority; regular route 20 business days after a satisfactory lab analysis, which can take up to 60 business days; 30 business days for Central American mutual recognition.", "src": [1, 3, 6] },
+        "validity": { "text": "Five years, renewable. File the renewal at least three months before expiry to keep selling.", "src": [1] },
+        "fee": { "text": "B/. 500 chemical synthesis; B/. 750 innovators, biologics, biotech and biosimilars; B/. 750 abbreviated or WHO Listed Authority route; B/. 500 mutual recognition; renewals the same. Lab analysis is charged separately.", "src": [2, 5] },
+        "documents": [
+          { "text": "WHO-type CPP, or a Certificate of Free Sale plus a GMP certificate per site, apostilled and at most two years old", "src": [1, 2] },
+          { "text": "Power of attorney from the holder", "src": [1, 2] },
+          { "text": "Full formula, monograph and finished product specifications", "src": [1, 2] },
+          { "text": "Validated analytical methods, certificate of analysis and analytical standards", "src": [1, 2] },
+          { "text": "Stability study for climatic zone IVb", "src": [1, 2] },
+          { "text": "Labels with Spanish and insert, plus original samples from the country of origin", "src": [1, 2] },
+          { "text": "Safety and efficacy studies (clinical studies accepted in English with a Spanish summary)", "src": [1, 2] },
+          { "text": "Manufacturing contract when a third party makes the product", "src": [1, 2] }
+        ],
+        "sources": [
+          { "n": 1, "title": "Ley 419 de 1 de febrero de 2024", "url": "https://dnfd.minsa.gob.pa/sites/default/files/2025-08/Ley%20419%20de%201%20de%20febrero%20de%202024.pdf" },
+          { "n": 2, "title": "Decreto Ejecutivo 27 de 10 de mayo de 2024", "url": "https://minsa.gob.pa/sites/default/files/general/decreto_ejecutivo_27_de_10_de_mayo_de_2024.pdf" },
+          { "n": 3, "title": "Decreto Ejecutivo 2 de 7 de enero de 2025", "url": "https://dnfd.minsa.gob.pa/sites/default/files/2025-08/Decreto%20Ejecutivo%20No.%202%20de%207%20de%20enero%20de%202025.pdf" },
+          { "n": 4, "title": "DNFD, preguntas y respuestas sobre la Ley 419 y el DE 27", "url": "https://minsa.gob.pa/sites/default/files/general/convertario_24_de_mayo_de_2024.pdf" },
+          { "n": 5, "title": "DNFD, tarifas de trámites", "url": "https://dnfd.minsa.gob.pa/tarifa_tramites" },
+          { "n": 6, "title": "RTCA 11.03.59:18 with Annex II on mutual recognition (Resolución 446-2021)", "url": "https://www.srs.gob.sv/wp-content/uploads/2023/04/RTCA-11.03.59_18-PF-Requisitos-RES-446-2021.pdf" }
+        ]
+      }
+    ]
+  },
+  "es": {
+    "file": "lavpharma-checklist-centroamerica-es.pdf",
+    "title": "Cómo registrar un medicamento en Centroamérica: país por país",
+    "shortTitle": "Checklist de registro en Centroamérica",
+    "intro": "Una página por país con la autoridad, los documentos principales del fabricante extranjero, el plazo y la tarifa cuando la autoridad los publica, y si necesita a alguien local. Cada dato viene de una fuente oficial citada en la misma página.",
+    "howTitle": "Cómo leer este checklist",
+    "how": [
+      "Los seis países comparten una norma técnica: el RTCA 11.03.59:18, aprobado por la Resolución 446-2021 del COMIECO y vigente desde el 3 de enero de 2022. Fija el expediente común, una vigencia de cinco años y las figuras de titular, profesional responsable y representante legal. Cada país mantiene su propio procedimiento, tarifas y plazos.",
+      "Cuando una autoridad no publica un plazo o una tarifa, lo decimos. Nunca lo estimamos por escrito. Consúltenos para una estimación actual para su producto.",
+      "Los números pequeños después de cada dato remiten a las fuentes al pie de la página."
+    ],
+    "ctaTitle": "¿Planea un registro en Centroamérica?",
+    "ctaBody": "Envíenos su lista de productos y los países de interés. LavPharma prepara el expediente, lo presenta y puede ser su titular local del registro.",
+    "disclaimer": "Información general, no asesoría regulatoria. Las normas cambian: confirme con la autoridad o con nosotros antes de presentar.",
+    "labels": {
+      "country": "País",
+      "regulator": "Autoridad",
+      "holder": "Titular o representante local",
+      "timeline": "Plazo",
+      "validity": "Vigencia",
+      "fee": "Tarifa oficial",
+      "documents": "Documentos principales del fabricante extranjero",
+      "guide": "Guía completa:",
+      "sources": "Fuentes",
+      "verified": "Última verificación",
+      "check": "Laura debe revisar"
+    },
+    "countries": [
+      {
+        "name": "Guatemala",
+        "regulator": { "text": "Departamento de Regulación y Control de Productos Farmacéuticos y Afines (DRCPFA), Ministerio de Salud Pública y Asistencia Social (MSPAS). En la vía estándar, el Laboratorio Nacional de Salud (LNS) analiza el producto.", "src": [1] },
+        "holder": { "text": "El titular es el propietario del producto. La solicitud la firma el químico farmacéutico responsable, el titular otorga la representación legal y el distribuidor local debe tener licencia sanitaria.", "src": [1, 2], "check": "confirmar que un propietario extranjero puede ser titular sin empresa en Guatemala" },
+        "timeline": { "text": "No publicado oficialmente para un registro nuevo. Los expedientes devueltos para corrección pueden archivarse si no se mueven en tres meses.", "src": [5] },
+        "validity": { "text": "Cinco años, renovable a solicitud del titular hasta el último día de vigencia.", "src": [1, 4] },
+        "fee": { "text": "Q130 por registro y Q150 por renovación, más los análisis del LNS cobrados por prueba (de Q400 a Q2,500 cada uno).", "src": [3] },
+        "documents": [
+          { "text": "Certificado de producto farmacéutico tipo OMS (CPP), o Certificado de Libre Venta más certificado de BPM de cada planta", "src": [1, 2] },
+          { "text": "Documento de representación legal otorgado por el titular", "src": [1] },
+          { "text": "Fórmula completa, monografía, métodos de análisis validados y especificaciones del producto terminado", "src": [2] },
+          { "text": "Estudio de estabilidad, etiquetas e inserto o sus proyectos", "src": [2] },
+          { "text": "Declaración jurada sobre patentes vigentes en Guatemala (sin ella no se tramita)", "src": [1] },
+          { "text": "Para un producto nuevo: consentimiento del innovador, o prueba de que la primera aprobación tiene más de cinco años", "src": [1] },
+          { "text": "Muestras y estándares de referencia para el LNS", "src": [1] },
+          { "text": "Documentos en español o con traducción jurada", "src": [2] }
+        ],
+        "sources": "__SAME_AS_EN__"
+      },
+      {
+        "name": "El Salvador",
+        "regulator": { "text": "Superintendencia de Regulación Sanitaria (SRS), que sustituyó a la Dirección Nacional de Medicamentos (DNM) el 7 de agosto de 2024.", "src": [1] },
+        "holder": { "text": "El titular es el propietario del producto y no necesita estar domiciliado en El Salvador. Actúa por medio de un profesional responsable apoderado e inscrito ante la SRS, y el representante legal debe residir en el país.", "src": [2, 4] },
+        "timeline": { "text": "No publicado oficialmente para un registro nuevo. El solicitante tiene hasta un año calendario para subsanar observaciones antes de que se archive el expediente.", "src": [4] },
+        "validity": { "text": "Cinco años, renovable antes del vencimiento.", "src": [2, 3] },
+        "fee": { "text": "De USD 600 a 1,500 según el tipo de producto (USD 1,500 biológicos e innovadores, USD 1,000 genéricos con bioequivalencia, USD 600 otros).", "src": [5] },
+        "documents": [
+          { "text": "CPP tipo OMS, o Certificado de Libre Venta más certificado de BPM de cada planta", "src": [2] },
+          { "text": "Poderes de representación legal y técnica", "src": [2] },
+          { "text": "Fórmula completa, monografía, métodos de análisis validados y especificaciones del producto terminado", "src": [2] },
+          { "text": "Estudio de estabilidad para la zona climática IV", "src": [4] },
+          { "text": "Etiquetas e inserto o sus proyectos", "src": [2] },
+          { "text": "Contrato de fabricación cuando fabrica un tercero", "src": [2] },
+          { "text": "Documentos legales del extranjero apostillados o consularizados, en español o traducidos", "src": [4] }
+        ],
+        "guide": "https://lavpharma.com/resources/el-salvador-drug-registration-srs",
+        "sources": "__SAME_AS_EN__"
+      },
+      {
+        "name": "Honduras",
+        "regulator": { "text": "Agencia de Regulación Sanitaria (ARSA).", "src": [1, 3] },
+        "holder": { "text": "El titular puede ser extranjero: la solicitud pide su nombre y país. El trámite lo hace un profesional químico farmacéutico en Honduras con poder, y el representante legal debe residir en el país.", "src": [1], "check": "si es obligatorio un representante legal hondureño aparte" },
+        "timeline": { "text": "No se publica un plazo estándar de evaluación. La calculadora de la ARSA liga la cuota a un plazo de resolución de 30, 60, 90 o 120 días hábiles, contados desde la solicitud completa.", "src": [4, 5], "check": "cómo funcionan en la práctica los plazos pagados" },
+        "validity": { "text": "Cinco años. La renovación extemporánea es posible hasta seis meses después del vencimiento; después hay que pedir un registro nuevo.", "src": [1, 2] },
+        "fee": { "text": "Según la calculadora de la ARSA, síntesis química, nuevo o renovación, en línea: de L 3,496.29 (120 días hábiles) a L 17,481.45 (30 días hábiles).", "src": [4], "check": "montos que cobra hoy" },
+        "documents": [
+          { "text": "CPP tipo OMS, o Certificado de Libre Venta más certificado de BPM de cada planta", "src": [2] },
+          { "text": "Poder del titular al profesional responsable", "src": [1, 2] },
+          { "text": "Fórmula cuali-cuantitativa completa por unidad de dosis", "src": [1, 2] },
+          { "text": "Métodos de análisis validados y especificaciones del producto terminado", "src": [1, 2] },
+          { "text": "Informe del estudio de estabilidad", "src": [2] },
+          { "text": "Monografía, inserto y etiquetas, o sus proyectos", "src": [1, 2] },
+          { "text": "Contrato de fabricación cuando fabrica un tercero", "src": [1, 2] },
+          { "text": "Declaración jurada autenticada en formato de la ARSA", "src": [1] }
+        ],
+        "sources": "__SAME_AS_EN__"
+      },
+      {
+        "name": "Nicaragua",
+        "regulator": {
+          "text": "Autoridad Nacional de Regulación Sanitaria (ANRS), Dirección de Farmacia, adscrita al Ministerio de Salud (MINSA). Sucedió a la antigua Dirección General de Regulación Sanitaria según la Ley 1068 de 2021. El trámite es en línea.",
+          "src": [
+            1,
+            4,
+            5
+          ]
+        },
+        "holder": {
+          "text": "El titular puede ser el propietario extranjero, pero el representante legal debe residir en Nicaragua y un farmacéutico presenta el trámite. La guía de la ANRS también pide licencia sanitaria vigente del distribuidor y un poder de comercialización.",
+          "src": [
+            3,
+            4,
+            6
+          ],
+          "check": "si se acepta un titular extranjero sin entidad en Nicaragua"
+        },
+        "timeline": {
+          "text": "Aproximadamente de 30 a 60 días hábiles, según la guía de usuario de la ANRS de octubre de 2024. Después del registro, el primer lote importado se analiza antes de la carta de liberación de comercialización.",
+          "src": [
+            4,
+            5
+          ],
+          "check": "si los 30 a 60 días hábiles se mantienen desde que el trámite es totalmente en línea (julio de 2025)"
+        },
+        "validity": {
+          "text": "Cinco años, renovable. El número de registro no cambia.",
+          "src": [
+            2,
+            3
+          ]
+        },
+        "fee": {
+          "text": "C$ 8,057.42 por registro o renovación de un medicamento de uso humano extranjero; C$ 3,629.34 por reconocimiento mutuo.",
+          "src": [
+            7
+          ],
+          "check": "monto que se cobra hoy y la resolución que lo respalda"
+        },
+        "documents": [
+          {
+            "text": "Poderes apostillados o consularizados para el representante legal, el profesional responsable y el distribuidor, con traducción al español",
+            "src": [
+              4,
+              6
+            ]
+          },
+          {
+            "text": "CPP o Certificado de Libre Venta del país de origen, vigente y legalizado o apostillado",
+            "src": [
+              3,
+              4
+            ]
+          },
+          {
+            "text": "Certificado de BPM vigente de cada sitio de fabricación",
+            "src": [
+              3,
+              4
+            ]
+          },
+          {
+            "text": "Contrato de fabricación cuando fabrica un tercero, aprobado antes por la Asesoría Jurídica de la ANRS",
+            "src": [
+              4,
+              6
+            ]
+          },
+          {
+            "text": "Fórmula, monografía, métodos analíticos validados y especificaciones del producto terminado",
+            "src": [
+              3,
+              4
+            ]
+          },
+          {
+            "text": "Etiquetado (primario, secundario, inserto) y estudio de estabilidad",
+            "src": [
+              3,
+              4
+            ]
+          },
+          {
+            "text": "Estudios de seguridad y eficacia",
+            "src": [
+              4
+            ]
+          },
+          {
+            "text": "Un ejemplar del producto terminado con vigencia mayor a un año",
+            "src": [
+              3,
+              4
+            ]
+          }
+        ],
+        "sources": "__SAME_AS_EN__"
+      },
+      {
+        "name": "Costa Rica",
+        "regulator": { "text": "Ministerio de Salud, Dirección de Regulación de Productos de Interés Sanitario. El trámite se hace en línea en la plataforma Regístrelo.", "src": [2, 3, 5] },
+        "holder": { "text": "Un propietario extranjero puede ser titular. Necesita un representante legal residente en Costa Rica, un profesional responsable farmacéutico y un importador (droguería) autorizado y designado en el registro. El trámite exige firma digital certificada costarricense.", "src": [1, 2, 3], "check": "si el titular extranjero puede firmar directamente en Regístrelo" },
+        "timeline": { "text": "Solo se publican plazos legales máximos: hasta 99 días hábiles para un multiorigen, hasta 8 meses para innovadores, biológicos y productos que requieren equivalencia terapéutica, y seis meses por la vía rápida para productos registrados por una autoridad listada por la OMS.", "src": [3, 5] },
+        "validity": { "text": "Cinco años, renovable antes del vencimiento.", "src": [1] },
+        "fee": { "text": "USD 500 o su equivalente en colones.", "src": [4], "check": "si el mismo monto aplica a renovaciones" },
+        "documents": [
+          { "text": "CPP tipo OMS, o Certificado de Libre Venta más certificado de BPM de cada planta", "src": [1] },
+          { "text": "Poderes del representante legal y del profesional responsable", "src": [1] },
+          { "text": "Fórmula completa y monografía del producto", "src": [1] },
+          { "text": "Métodos de análisis validados y especificaciones del producto terminado", "src": [1] },
+          { "text": "Informe de estabilidad, etiquetas e inserto o sus proyectos", "src": [1] },
+          { "text": "Contrato de fabricación cuando fabrica un tercero", "src": [1] },
+          { "text": "Declaraciones juradas ante notario sobre patentes y datos de prueba", "src": [2] },
+          { "text": "Estudios de equivalencia terapéutica si el principio activo está en la lista de riesgo", "src": [2] },
+          { "text": "Documentos legalizados y en español, o con traducción oficial", "src": [3] }
+        ],
+        "sources": "__SAME_AS_EN__"
+      },
+      {
+        "name": "Panamá",
+        "regulator": { "text": "Ministerio de Salud (MINSA), Dirección Nacional de Farmacia y Drogas (DNFD).", "src": [1, 2] },
+        "holder": { "text": "Sí: un representante legal que resida en Panamá, autorizado por el titular. El expediente lo presenta un abogado panameño con refrendo del farmacéutico responsable y del Colegio Nacional de Farmacéuticos.", "src": [2, 4], "check": "si una empresa extranjera puede ser titular sin empresa panameña" },
+        "timeline": { "text": "No se publica un plazo total. Plazos legales: 10 días hábiles para productos registrados por una autoridad listada por la OMS; vía regular 20 días hábiles tras un análisis de laboratorio satisfactorio, que puede tomar hasta 60 días hábiles; 30 días hábiles para el reconocimiento mutuo centroamericano.", "src": [1, 3, 6] },
+        "validity": { "text": "Cinco años, renovable. Presente la renovación al menos tres meses antes del vencimiento para seguir vendiendo.", "src": [1] },
+        "fee": { "text": "B/. 500 síntesis química; B/. 750 innovadores, biológicos, biotecnológicos y biosimilares; B/. 750 vía abreviada o de autoridad listada por la OMS; B/. 500 reconocimiento mutuo; renovaciones iguales. El análisis de laboratorio se cobra aparte.", "src": [2, 5] },
+        "documents": [
+          { "text": "CPP tipo OMS, o Certificado de Libre Venta más certificado de BPM por planta, apostillado y con máximo dos años de emitido", "src": [1, 2] },
+          { "text": "Poder del titular", "src": [1, 2] },
+          { "text": "Fórmula completa, monografía y especificaciones del producto terminado", "src": [1, 2] },
+          { "text": "Métodos de análisis validados, certificado de análisis y estándares analíticos", "src": [1, 2] },
+          { "text": "Estudio de estabilidad en zona climática IVb", "src": [1, 2] },
+          { "text": "Etiquetas con español e inserto, y muestras originales del país de origen", "src": [1, 2] },
+          { "text": "Estudios de seguridad y eficacia (estudios clínicos en inglés con resumen en español)", "src": [1, 2] },
+          { "text": "Contrato de fabricación cuando fabrica un tercero", "src": [1, 2] }
+        ],
+        "sources": "__SAME_AS_EN__"
+      }
+    ]
+  }
+}
