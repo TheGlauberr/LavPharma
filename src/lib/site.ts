@@ -6,6 +6,9 @@ export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 
 const WHATSAPP_NUMBER = "50372384539";
 
+/** Formspree form that delivers the contact form and the checklist download form to the LavPharma inbox. */
+export const FORMSPREE_ENDPOINT = "https://formspree.io/f/mojywqwp";
+
 export type Locale = (typeof routing.locales)[number];
 
 /** Absolute URL for a locale-relative path. Spanish (default) has no prefix. */

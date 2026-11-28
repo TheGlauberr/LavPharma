@@ -246,5 +246,27 @@
       "human": "Human medicines",
       "vet": "Veterinary"
     }
+  },
+  "Checklist": {
+    "eyebrow": "Free PDF checklist",
+    "title": "How to register a medicine in Central America: country by country",
+    "lead": "One page for each of the six Central American countries we work in, built only from official regulator sources and dated.",
+    "point1": "The regulator in each country",
+    "point2": "The main documents from the manufacturer",
+    "point3": "Timelines and fees, only where the regulator publishes them",
+    "point4": "Whether you need a local holder or representative",
+    "name": "Name",
+    "namePlaceholder": "María González",
+    "company": "Company",
+    "companyPlaceholder": "Acme Pharmaceuticals",
+    "email": "Work email",
+    "emailPlaceholder": "maria@acme.com",
+    "submit": "Get the checklist",
+    "sending": "Sending...",
+    "success": "Thank you. Your checklist is ready.",
+    "download": "Download the PDF",
+    "error": "We could not send the form. Please try again or write to info@lavpharma.com.",
+    "privacy": "LavPharma uses these details only to follow up about your registration plans. We do not share them.",
+    "subject": "Checklist download: Central America"
   }
 }

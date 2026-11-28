@@ -15,9 +15,19 @@ export interface Resource extends ResourceFrontmatter {
 
 /**
  * Drafts (no reviewedBy) show only on Vercel previews and local dev, so Laura can read them
- * there. Everywhere else, including production and any future host, only reviewed articles ship.
+ * there. Everywhere else, including production and any future host, only reviewed content ships.
  */
-const SHOW_DRAFTS = process.env.VERCEL_ENV === "preview" || process.env.NODE_ENV === "development";
+export const SHOW_DRAFTS = process.env.VERCEL_ENV === "preview" || process.env.NODE_ENV === "development";
+
+const CHECKLIST_DATA = path.join(process.cwd(), "content", "checklist", "central-america.json");
+
+/** The checklist download form follows the same rule as articles: shown once Laura has reviewed the checklist. */
+export function isChecklistPublished(): boolean {
+  if (SHOW_DRAFTS) return true;
+  if (!fs.existsSync(CHECKLIST_DATA)) return false;
+  const data: unknown = JSON.parse(fs.readFileSync(CHECKLIST_DATA, "utf8"));
+  return typeof data === "object" && data !== null && Boolean((data as { reviewedBy?: unknown }).reviewedBy);
+}
 
 /** True when both language files name a reviewer, i.e. Laura approved the article. */
 function isReviewed(slug: string): boolean {

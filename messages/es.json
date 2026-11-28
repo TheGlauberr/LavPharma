@@ -246,5 +246,27 @@
       "human": "Medicamentos de uso humano",
       "vet": "Veterinario"
     }
+  },
+  "Checklist": {
+    "eyebrow": "Checklist gratuito en PDF",
+    "title": "Cómo registrar un medicamento en Centroamérica: país por país",
+    "lead": "Una página para cada uno de los seis países de Centroamérica donde trabajamos, hecha solo con fuentes oficiales de cada autoridad y con fecha de verificación.",
+    "point1": "La autoridad reguladora de cada país",
+    "point2": "Los documentos principales del fabricante",
+    "point3": "Plazos y tarifas, solo cuando la autoridad los publica",
+    "point4": "Si necesita un titular o representante local",
+    "name": "Nombre",
+    "namePlaceholder": "María González",
+    "company": "Empresa",
+    "companyPlaceholder": "Laboratorios Acme",
+    "email": "Correo de trabajo",
+    "emailPlaceholder": "maria@acme.com",
+    "submit": "Recibir el checklist",
+    "sending": "Enviando...",
+    "success": "Gracias. Su checklist está listo.",
+    "download": "Descargar el PDF",
+    "error": "No pudimos enviar el formulario. Intente de nuevo o escríbanos a info@lavpharma.com.",
+    "privacy": "LavPharma usa estos datos solo para darle seguimiento a sus planes de registro. No los compartimos.",
+    "subject": "Descarga de checklist: Centroamérica"
   }
 }

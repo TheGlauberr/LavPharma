@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import Footer from "@/components/Footer";
+import ChecklistDownload from "@/components/resources/ChecklistDownload";
 import FeaturedResource from "@/components/resources/FeaturedResource";
 import ResourceRow from "@/components/resources/ResourceRow";
 import Reveal from "@/components/ui/Reveal";
-import { getResources, resourcePath } from "@/lib/resources/content";
+import { getResources, isChecklistPublished, resourcePath } from "@/lib/resources/content";
 import { resourcesMetadata } from "@/lib/resources/metadata";
 
 interface PageProps {
@@ -64,6 +65,8 @@ export default async function ResourcesIndex({ params }: PageProps) {
               </ul>
             </div>
           ) : null}
+
+          {isChecklistPublished() ? <ChecklistDownload source="resources" /> : null}
         </div>
       </section>
       <Footer />

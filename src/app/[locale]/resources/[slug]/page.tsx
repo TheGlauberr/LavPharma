@@ -8,11 +8,12 @@ import ArticleHeader from "@/components/resources/ArticleHeader";
 import ArticleJsonLd from "@/components/resources/ArticleJsonLd";
 import ArticleToc from "@/components/resources/ArticleToc";
 import AuthorBox from "@/components/resources/AuthorBox";
+import ChecklistDownload from "@/components/resources/ChecklistDownload";
 import FaqList from "@/components/resources/FaqList";
 import LastVerified from "@/components/resources/LastVerified";
 import RelatedResources from "@/components/resources/RelatedResources";
 import SourcesList from "@/components/resources/SourcesList";
-import { getResource, getResourceParams, resourcePath } from "@/lib/resources/content";
+import { getResource, getResourceParams, isChecklistPublished, resourcePath } from "@/lib/resources/content";
 import { resourcesMetadata } from "@/lib/resources/metadata";
 import { extractHeadings } from "@/lib/resources/toc";
 
@@ -71,6 +72,7 @@ export default async function ResourceArticle({ params }: PageProps) {
             <SourcesList sources={article.sources} locale={locale} />
             <p className="mt-10 border-l-2 border-line pl-4 text-[14px] leading-relaxed text-mut">{t("disclaimer")}</p>
             <AuthorBox reviewedBy={article.reviewedBy} />
+            {isChecklistPublished() ? <ChecklistDownload source={slug} /> : null}
             <ArticleCta country={article.countries.length === 1 ? article.countries[0] : undefined} />
             <RelatedResources slugs={article.related} locale={locale} />
           </div>

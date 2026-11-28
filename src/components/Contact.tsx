@@ -3,11 +3,9 @@
 import { useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { ArrowRight, MessageCircle } from "lucide-react";
-import { DEFAULT_WHATSAPP_URL } from "@/lib/site";
+import { DEFAULT_WHATSAPP_URL, FORMSPREE_ENDPOINT } from "@/lib/site";
 import Reveal from "./ui/Reveal";
 import SplitSection from "./ui/SplitSection";
-
-const FORMSPREE_ENDPOINT = "https://formspree.io/f/mojywqwp";
 
 type Status = "idle" | "sending" | "success" | "error";
 
