@@ -8,17 +8,17 @@ countries:
   - Costa Rica
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "¿Sigue vigente el Decreto 28466-S para el registro de medicamentos en Costa Rica?"
     a: "No. El Decreto 39294-S (RTCR 470:2014) derogó el Decreto 28466-S, el antiguo Reglamento de Inscripción, Control, Importación y Publicidad de Medicamentos, y rige desde el 26 de noviembre de 2015. Hoy los requisitos vienen del RTCA 11.03.59:18, publicado en Costa Rica por el Decreto 43259-COMEX-S-MEIC, junto con el Decreto 39294-S y las demás normas nacionales que este cita."
   - q: "¿Cuánto dura un registro sanitario de medicamentos en Costa Rica?"
     a: "Cinco años. El RTCA 11.03.59:18 (numeral 6.2) fija esa vigencia. La renovación puede pedirse en cualquier momento antes del vencimiento y conserva el número de registro. Una vez vencido el registro, el producto no puede comercializarse y debe tramitarse como registro nuevo."
   - q: "¿Puede un fabricante extranjero ser el titular del registro?"
-    a: "El RTCA define al titular como la persona natural o jurídica propietaria del producto y no exige que esté domiciliada en Costa Rica. Aun así, el titular necesita apoyo local: un representante legal que resida en Costa Rica, un profesional responsable farmacéutico que firme la solicitud y un importador autorizado (droguería) designado en el registro."
+    a: "El RTCA define al titular como la persona natural o jurídica propietaria del producto y no fija una regla de residencia para el titular. La regla de residencia se aplica al representante legal. Aun así, el titular necesita apoyo local: un representante legal que resida en Costa Rica, un profesional responsable farmacéutico que firme la solicitud y un importador autorizado (droguería) designado en el registro."
   - q: "¿Cuánto tarda el registro?"
-    a: "El decreto de Regístrelo fija plazos máximos: hasta 99 días hábiles para un medicamento multiorigen y hasta ocho meses para innovadores de síntesis química, biológicos y medicamentos que deben demostrar equivalencia terapéutica. El propio Ministerio informó en 2025 un rezago de varios cientos de expedientes, así que consúltenos para una estimación actual para su producto."
+    a: "El decreto de Regístrelo fija plazos máximos: hasta 99 días hábiles para un medicamento multiorigen y hasta ocho meses para innovadores de síntesis química, para la inscripción y renovación de biológicos y para la inscripción y renovación de medicamentos que deben demostrar equivalencia terapéutica. El propio Ministerio informó un atraso de 703 y 1.462 expedientes (entre productos de síntesis química y productos biológicos) a junio de 2025, así que consúltenos para una estimación actual para su producto."
   - q: "¿Hay una vía más rápida para productos aprobados por la FDA, la EMA u otras autoridades sólidas?"
     a: "Sí. La Resolución Ministerial MS-DM-3979-2025 da una evaluación expedita a los medicamentos registrados por una autoridad catalogada por la OMS (WLA) con todas las funciones para ese tipo de producto, con un plazo de seis meses naturales. El solicitante debe enviar una manifestación de interés firmada por el titular o su representante legal. Además, el Decreto 39433-S permite reconocer evaluaciones clínicas hechas por autoridades de referencia."
   - q: "¿Cuánto cuesta?"
@@ -76,7 +76,7 @@ related:
 | Quién puede ser titular | La persona natural o jurídica propietaria del producto, con un representante legal que resida en Costa Rica y un profesional responsable farmacéutico<sup><a href="#source-1">1</a></sup> |
 | Idioma | Español, o con traducción oficial<sup><a href="#source-1">1</a>, <a href="#source-3">3</a></sup> |
 | Tasa oficial | USD 500 o su equivalente en colones<sup><a href="#source-4">4</a></sup> |
-| Plazo legal máximo | 99 días hábiles para multiorigen; 8 meses para innovadores de síntesis química, biológicos y medicamentos con equivalencia terapéutica<sup><a href="#source-3">3</a></sup> |
+| Plazo legal máximo | 99 días hábiles para multiorigen; 8 meses para innovadores de síntesis química y para la inscripción y renovación de biológicos y de medicamentos con equivalencia terapéutica<sup><a href="#source-3">3</a></sup> |
 | Vía rápida | Seis meses naturales para medicamentos registrados por una autoridad catalogada por la OMS<sup><a href="#source-6">6</a></sup> |
 
 ## Quién regula los medicamentos en Costa Rica
@@ -109,7 +109,7 @@ Costa Rica agrega dos requisitos prácticos:
 - **Un importador autorizado.** La importación debe tramitarla un importador autorizado por el titular y designado en el proceso de registro. Ese importador debe ser una droguería autorizada por el Ministerio.<sup><a href="#source-2">2</a></sup>
 - **Firma digital costarricense.** Todo acto con efectos jurídicos en Regístrelo debe firmarse con firma digital certificada emitida según la ley costarricense de firma digital, y solo pueden tramitar los usuarios registrados que cuenten con certificado digital.<sup><a href="#source-3">3</a></sup>
 
-En la práctica, una empresa extranjera puede ser dueña del registro, pero necesita un equipo local: representante legal, profesional responsable e importador. Nosotros podemos ser ese equipo local. Consúltenos cómo lo organizamos.
+El RTCA no fija una regla de residencia para el titular; esa regla se aplica al representante legal. Por eso, según nuestra lectura de estas normas, una empresa extranjera puede ser dueña del registro, pero necesita un equipo local: representante legal, profesional responsable e importador. Nosotros podemos ser ese equipo local. Consúltenos cómo lo organizamos.
 
 ## Paso a paso
 
@@ -123,7 +123,7 @@ En la práctica, una empresa extranjera puede ser dueña del registro, pero nece
 
 ## Documentos del fabricante extranjero
 
-El numeral 7 del RTCA 11.03.59:18 enumera el contenido del expediente:<sup><a href="#source-1">1</a></sup>
+Los principales requisitos que el numeral 7 del RTCA 11.03.59:18 pide en el expediente son:<sup><a href="#source-1">1</a></sup>
 
 - Solicitud firmada y sellada por el profesional responsable.
 - Poderes que acrediten la representación legal y técnica otorgada por el titular.
@@ -153,9 +153,9 @@ El RTCA establece que, si un mismo producto se fabrica en distintas filiales o p
 
 Costa Rica tiene varias vías que aprovechan aprobaciones de otras autoridades. Ninguna elimina la presentación del expediente.
 
-**Vía rápida para autoridades catalogadas por la OMS.** La Resolución Ministerial MS-DM-3979-2025, vigente desde el 19 de agosto de 2025, da una evaluación expedita al primer registro de medicamentos ya registrados por una autoridad catalogada por la OMS (WLA) que tenga todas las funciones regulatorias aprobadas para ese tipo de producto. También cubre los cambios posteriores a esos registros. El trámite en Regístrelo debe tener el mismo país de origen y titular que el CPP emitido por esa autoridad. El Ministerio debe resolver los registros en **seis meses naturales** y los cambios en 45 días naturales. No aplica a homeopáticos, radiofármacos ni productos naturales medicinales. Esta resolución dejó sin efecto la MS-5917-2024.<sup><a href="#source-6">6</a></sup>
+**Vía rápida para autoridades catalogadas por la OMS.** La Resolución Ministerial MS-DM-3979-2025, vigente desde el 19 de agosto de 2025, da una evaluación expedita al primer registro de medicamentos ya registrados por una autoridad catalogada por la OMS (WLA) que tenga todas las funciones regulatorias aprobadas para ese tipo de producto. También cubre los cambios posteriores a registros que se aprobaron por esta vía, cuando el cambio tiene requisitos equivalentes en el RTCA. El trámite en Regístrelo debe tener el mismo país de origen y titular que el CPP emitido por esa autoridad. El Ministerio debe resolver los registros en **seis meses naturales** y los cambios en 45 días naturales. No aplica a homeopáticos, radiofármacos ni productos naturales medicinales. Esta resolución dejó sin efecto la MS-5917-2024.<sup><a href="#source-6">6</a></sup>
 
-**Reconocimiento de evaluaciones clínicas.** El Decreto 39433-S, reformado en 2023, permite al Ministerio reconocer la evaluación de estudios clínicos y no clínicos, de bioequivalencia o de biosimilitud hecha por una autoridad de referencia. Son autoridades de referencia las WLA, las autoridades con nivel de madurez 4 de la OMS y las de la lista de transición de la OMS (tWLA) que además sean de reconocimiento de larga data (como la FDA, la EMA y las agencias nacionales de la Unión Europea, Health Canada, MHRA, PMDA, Swissmedic y TGA) o de referencia regional para las Américas (ANMAT, ANVISA, CECMED, COFEPRIS, INVIMA e ISP). Los informes deben ser los mismos que se aprobaron, lo que se demuestra con un documento de esa autoridad o con una declaración jurada del titular o su representante legal. Cuando el reconocimiento se aplica a un innovador de síntesis química, un biológico o un medicamento con equivalencia terapéutica, el decreto fija un plazo de 99 días hábiles.<sup><a href="#source-5">5</a></sup>
+**Reconocimiento de evaluaciones clínicas.** El Decreto 39433-S, reformado en 2023, permite al Ministerio reconocer la evaluación de estudios clínicos y no clínicos, de bioequivalencia o de biosimilitud hecha por una autoridad de referencia. Son autoridades de referencia las WLA, las autoridades con nivel de madurez 4 de la OMS (para medicamentos que registraron después de alcanzar ese nivel) y las de la lista de transición de la OMS (tWLA) que además sean de reconocimiento de larga data (como la FDA, la EMA y las agencias nacionales de la Unión Europea, Health Canada, MHRA, PMDA, Swissmedic y TGA) o de referencia regional para las Américas (ANMAT, ANVISA, CECMED, COFEPRIS, INVIMA e ISP). Los informes deben ser los mismos que se aprobaron, lo que se demuestra con un documento de esa autoridad o con una declaración jurada del titular o su representante legal. Cuando el reconocimiento se aplica a un innovador de síntesis química, un biológico o un medicamento con equivalencia terapéutica, el decreto fija un plazo de 99 días hábiles.<sup><a href="#source-5">5</a></sup>
 
 **CPP de una autoridad estricta.** Para el primer registro de productos cuya seguridad y eficacia no están documentadas en la literatura oficial, el RTCA permite a Costa Rica aceptar un CPP emitido por una autoridad reguladora estricta que haya aprobado el producto, aunque no sea el país de origen, procedencia o del titular.<sup><a href="#source-1">1</a></sup>
 
@@ -170,12 +170,12 @@ El Decreto 37988-S fija los plazos máximos para que el Ministerio apruebe o rec
 | Trámite | Plazo legal máximo |
 |---|---|
 | Registro nuevo, medicamento multiorigen | 99 días hábiles |
-| Registro nuevo, innovador de síntesis química, biológico o medicamento con equivalencia terapéutica | 8 meses |
-| Renovación sin cambios (declaración jurada) | 15 días hábiles |
-| Renovación con cambios, sin evaluación clínica | 44 días hábiles |
-| Renovación con cambios que requieren evaluación clínica | 88 días hábiles |
+| Registro nuevo de un innovador de síntesis química; inscripción o renovación de un biológico o de un medicamento con equivalencia terapéutica | 8 meses |
+| Renovación sin cambios (declaración jurada), demás medicamentos | 15 días hábiles |
+| Renovación con cambios, sin evaluación clínica, demás medicamentos | 44 días hábiles |
+| Renovación con cambios que requieren evaluación clínica, demás medicamentos | 88 días hábiles |
 
-Son plazos máximos legales, no promedios. En la Resolución MS-DM-3979-2025 el propio Ministerio reconoció que, a junio de 2025, varios cientos de expedientes de registro de medicamentos esperaban evaluación.<sup><a href="#source-6">6</a></sup> Consúltenos una estimación actual antes de planificar un lanzamiento.
+Son plazos máximos legales, no promedios. En la Resolución MS-DM-3979-2025 el propio Ministerio reconoció que, a junio de 2025, el atraso en la evaluación de trámites de registro de medicamentos era de 703 y de 1.462 (entre productos de síntesis química y productos biológicos).<sup><a href="#source-6">6</a></sup> Consúltenos una estimación actual antes de planificar un lanzamiento.
 
 ## Tasas
 

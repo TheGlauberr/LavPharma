@@ -8,13 +8,13 @@ countries:
   - Ecuador
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "¿Qué norma rige hoy el registro de medicamentos en Ecuador?"
     a: "La Resolución ARCSA-DE-2024-058-DASP, publicada en el Registro Oficial 731 del 28 de enero de 2025. Derogó expresamente el Acuerdo Ministerial 586 de 2010 y entró en vigencia seis meses después de su suscripción, el 30 de diciembre de 2024. El instructivo externo IE-B.3.2.1-MG-01, versión 5 (septiembre de 2026), detalla cómo aplicarla."
   - q: "¿Puede un fabricante extranjero ser titular del registro directamente?"
-    a: "El solicitante pasa a ser el titular cuando se otorga el registro. ARCSA verifica que el solicitante tenga RUC, permiso de funcionamiento vigente de un establecimiento farmacéutico y un químico farmacéutico responsable registrado en Ecuador. En la práctica, un fabricante sin establecimiento en Ecuador autoriza a una empresa local para que solicite y sea titular del registro."
+    a: "El solicitante pasa a ser el titular cuando se otorga el registro. ARCSA verifica que el solicitante tenga RUC, permiso de funcionamiento vigente de un establecimiento farmacéutico y un químico farmacéutico responsable registrado en Ecuador. Según nuestra lectura de la norma, un fabricante sin establecimiento en Ecuador autoriza a una empresa local para que solicite y sea titular del registro."
   - q: "¿Hay una vía más rápida para medicamentos aprobados por la FDA o la EMA?"
     a: "Sí. La homologación reconoce los registros otorgados por autoridades catalogadas por la OMS y, durante el periodo de transición de la OMS, por las agencias del listado de alta vigilancia sanitaria de ARCSA, que incluye a la FDA, la EMA, la AEMPS de España, el MFDS de Corea y ANVISA de Brasil. La norma fija un plazo máximo de tres meses para emitir el registro, sin contar el tiempo que tarde el solicitante en responder observaciones."
   - q: "¿Cuánto dura un registro sanitario en Ecuador?"
@@ -83,7 +83,7 @@ Ecuador forma parte de la Comunidad Andina, cuyas normas cita la resolución, y 
 
 ## Las normas que aplican
 
-1. **Ley Orgánica de Salud** (Ley 67 de 2006). Exige el registro, fija una vigencia mínima de cinco años y dispone la cancelación del registro si el medicamento no se comercializa durante un año.<sup><a href="#source-2">2</a></sup>
+1. **Ley Orgánica de Salud** (Ley 67 de 2006). Exige el registro, fija una vigencia mínima de cinco años y dispone la cancelación del registro si el medicamento no se comercializa durante un año. El reglamento de 2025 habla de cancelación en un artículo y de suspensión en otro.<sup><a href="#source-2">2</a></sup>
 2. **Resolución ARCSA-DE-2024-058-DASP**, la normativa técnica sanitaria para el registro de medicamentos en general de uso humano. Fue suscrita el 30 de diciembre de 2024, publicada en el Registro Oficial 731 el **28 de enero de 2025** y entró en vigencia seis meses después de su suscripción. Derogó expresamente el Acuerdo Ministerial 586 de 2010, el reglamento anterior.<sup><a href="#source-1">1</a></sup>
 3. **Instructivo externo IE-B.3.2.1-MG-01, versión 5**, expedido por la Resolución ARCSA-DE-2026-035-DASP y fechado el 16 de septiembre de 2026. Explica cómo presentar inscripciones, reinscripciones y modificaciones conforme a la norma de 2025.<sup><a href="#source-6">6</a></sup>
 
@@ -105,7 +105,7 @@ En cada solicitud, ARCSA verifica en las bases de datos públicas que el solicit
 - En el caso de una empresa: su constitución, el nombramiento vigente del representante legal o poder inscrito en el Registro Mercantil, y el **RUC**.
 - El título del **químico farmacéutico o bioquímico farmacéutico responsable**, registrado en la SENESCYT.
 
-La ficha de gob.ec indica que puede solicitarlo una persona natural o jurídica, nacional o extranjera, con RUC.<sup><a href="#source-3">3</a></sup> En la práctica, por el permiso de funcionamiento, un fabricante sin establecimiento en Ecuador autoriza a una empresa local para que solicite y sea titular del registro. Para los medicamentos nuevos, la norma agrega que el titular del producto solo puede autorizar a un único solicitante en el país.<sup><a href="#source-1">1</a></sup> Conviene elegir bien a ese socio.
+La ficha de gob.ec indica que puede solicitarlo una persona natural o jurídica, nacional o extranjera, con RUC.<sup><a href="#source-3">3</a></sup> La norma no dice que un fabricante extranjero no pueda ser titular, pero ARCSA verifica el permiso de funcionamiento del solicitante, así que, según nuestra lectura, un fabricante sin establecimiento en Ecuador autoriza a una empresa local para que solicite y sea titular del registro. Para los medicamentos nuevos, la norma agrega que el titular del producto solo puede autorizar a un único solicitante en el país.<sup><a href="#source-1">1</a></sup> Conviene elegir bien a ese socio.
 
 ## Paso a paso
 
@@ -124,7 +124,7 @@ La ficha de gob.ec indica que puede solicitarlo una persona natural o jurídica,
 Los artículos 14 y 15 de la norma enumeran lo que debe contener la solicitud de un medicamento importado:<sup><a href="#source-1">1</a></sup>
 
 - Autorización del titular del producto a favor del solicitante, legalizada y apostillada o consularizada.
-- Certificado de Producto Farmacéutico (CPF, modelo OMS), certificado de exportación o Certificado de Libre Venta, emitido por la autoridad del país de origen o de fabricación. Debe declarar la fórmula completa y la forma farmacéutica, y garantizar el cumplimiento de BPM y la libre venta.
+- Certificado de Producto Farmacéutico (CPF, modelo OMS), certificado de exportación o Certificado de Libre Venta, emitido por la autoridad del país de origen o de fabricación, o por una autoridad catalogada por la OMS reconocida por ARCSA en un país donde el medicamento esté inscrito y se comercialice. Debe declarar la fórmula completa y la forma farmacéutica, y garantizar el cumplimiento de BPM y la libre venta.
 - Certificado BPM vigente de cada fabricante, registrado ante ARCSA.
 - Información de los fabricantes de los principios activos, con sus certificados de análisis.
 - Fórmula cualicuantitativa completa, con la función de cada ingrediente, y declaración de que los colorantes están autorizados por la FDA para medicamentos.
@@ -157,7 +157,7 @@ La homologación es el reconocimiento oficial de un registro otorgado por una au
 - **Qué agencias valen.** La norma se refiere a las autoridades catalogadas por la OMS. Mientras no termine el periodo de transición de la OMS, pueden usarse todas las agencias que encajan en la definición de agencias de alta vigilancia sanitaria.<sup><a href="#source-1">1</a></sup> El listado de ARCSA, actualizado al 12 de enero de 2026, tiene 46 entradas, entre ellas la FDA de Estados Unidos, la EMA, la AEMPS de España, el MFDS de Corea, ANVISA de Brasil, COFEPRIS de México, Health Canada y la PMDA de Japón.<sup><a href="#source-5">5</a></sup>
 - **Qué productos califican.** Los medicamentos del Cuadro Nacional de Medicamentos Básicos, los innovadores y los aprobados por una autoridad del listado, siempre que estén registrados y se comercialicen en ese país. También los precalificados por la OMS.<sup><a href="#source-1">1</a></sup>
 - **Qué queda excluido.** Los productos aprobados en el exterior por procesos fast track o simplificados deben ir por la vía regular.<sup><a href="#source-1">1</a></sup>
-- **Documentos.** El certificado de registro de referencia y un CPF o certificado de libre venta, ambos apostillados, más etiquetas, prospecto, especificaciones, metodología analítica y una carta legalizada de uniformidad que declare que el producto es esencialmente el mismo aprobado en el exterior.<sup><a href="#source-1">1</a>, <a href="#source-4">4</a></sup>
+- **Documentos.** El certificado de registro de referencia y un CPF o certificado de libre venta, ambos legalizados y apostillados o consularizados, más etiquetas, prospecto, especificaciones, metodología analítica y una carta legalizada de uniformidad que declare que el producto es esencialmente el mismo aprobado en el exterior.<sup><a href="#source-1">1</a>, <a href="#source-4">4</a></sup>
 - **Plazo.** La norma fija un máximo de **tres meses** para emitir el registro, sin contar el tiempo de respuesta del solicitante a las observaciones.<sup><a href="#source-1">1</a></sup>
 - **Vida útil.** Si el producto no tiene estudios de estabilidad para zona IV, la vida útil aprobada será de seis meses.<sup><a href="#source-1">1</a></sup>
 
@@ -165,7 +165,7 @@ Si la agencia de referencia suspende o cancela el producto, ARCSA hará lo mismo
 
 ## Tasas
 
-La ficha de gob.ec para la inscripción indica estos montos:<sup><a href="#source-3">3</a></sup>
+La ficha de gob.ec para la inscripción indica estos montos.<sup><a href="#source-3">3</a></sup> No encontramos el instrumento legal que los fija, y esa ficha todavía cita como base legal el derogado Acuerdo 586.
 
 | Tipo de producto | Precio (USD) |
 |---|---|
@@ -173,7 +173,7 @@ La ficha de gob.ec para la inscripción indica estos montos:<sup><a href="#sourc
 | Medicamento genérico extranjero | 565,21 |
 | Genérico del Cuadro Nacional de Medicamentos Básicos | 452,17 |
 
-La ficha de homologación indica los mismos montos.<sup><a href="#source-4">4</a></sup> La ficha de reinscripción señala que esta cuesta el 20% del importe del registro sanitario.<sup><a href="#source-8">8</a></sup> Si ARCSA cancela un trámite porque las objeciones no se respondieron a tiempo, la tasa no se devuelve.<sup><a href="#source-1">1</a></sup> Confirme el monto vigente antes de pagar.
+La ficha de homologación indica los mismos montos.<sup><a href="#source-4">4</a></sup> La ficha de reinscripción de gob.ec señala que esta cuesta el 20% del importe del registro sanitario,<sup><a href="#source-8">8</a></sup> pero cita como base legal el reglamento de medicamentos biológicos (ARCSA-DE-2024-049-DASP), y no confirmamos qué regla de tasas se aplica a la reinscripción de medicamentos de síntesis química. Confirme la tasa de reinscripción antes de presupuestarla. Si ARCSA cancela un trámite porque las objeciones no se respondieron a tiempo, la tasa no se devuelve.<sup><a href="#source-1">1</a></sup> Confirme el monto vigente antes de pagar.
 
 ## Vigencia y reinscripción
 
@@ -185,7 +185,7 @@ El registro tiene una vigencia de **cinco años**.<sup><a href="#source-1">1</a>
 
 En los demás casos pasa a revisión manual con requisitos adicionales. Si el registro vence sin solicitud de reinscripción, el producto queda inhabilitado para importarse y venderse, y hay que obtener un registro nuevo.<sup><a href="#source-1">1</a></sup>
 
-Dos reglas más importan a los titulares de productos extranjeros. El registro se cancela si el medicamento no se comercializa durante un año.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> Y los titulares de medicamentos importados deben mantener vigente el certificado BPM del fabricante durante toda la vigencia del registro.<sup><a href="#source-1">1</a></sup>
+Dos reglas más importan a los titulares de productos extranjeros. El registro puede suspenderse y luego cancelarse si el medicamento no se comercializa durante un año.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> Y los titulares de medicamentos importados deben mantener vigente el certificado BPM del fabricante durante toda la vigencia del registro.<sup><a href="#source-1">1</a></sup>
 
 ## Fijación de precios
 

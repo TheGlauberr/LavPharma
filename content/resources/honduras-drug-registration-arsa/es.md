@@ -8,15 +8,15 @@ countries:
   - Honduras
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "¿Qué autoridad registra los medicamentos en Honduras?"
     a: "La Agencia de Regulación Sanitaria (ARSA). Se creó en 2017 mediante el Decreto Ejecutivo PCM-032-2017 y fue ratificada por el Decreto Legislativo 7-2021, Ley de la ARSA. La ARSA otorga, renueva, modifica, suspende y cancela los registros sanitarios."
   - q: "¿Cuánto dura un registro sanitario de medicamentos en Honduras?"
-    a: "Cinco años. El artículo 65 del Reglamento de la ARSA para productos farmacéuticos fija esa vigencia, en línea con el RTCA 11.03.59:18. La renovación extemporánea puede presentarse hasta seis meses después del vencimiento, con cuota y sanciones; pasado ese plazo hay que solicitar un registro nuevo."
+    a: "Cinco años. El artículo 65 del Reglamento de la ARSA para productos farmacéuticos fija esa vigencia, en línea con el RTCA 11.03.59:18. Sobre la renovación tardía los dos textos difieren: el Reglamento admite una solicitud extemporánea hasta seis meses después del vencimiento, con cuota y sanciones, mientras que el RTCA dice que un registro vencido debe tramitarse como nuevo y que el producto no puede comercializarse mientras esté vencido. Renueve antes del vencimiento."
   - q: "¿Puede un fabricante extranjero ser el titular del registro?"
-    a: "La solicitud pide el nombre y el país del titular, por lo que el titular puede ser una empresa extranjera. El trámite lo realiza un profesional químico farmacéutico en Honduras apoderado por el titular, el representante legal debe residir en el país y el titular sigue siendo responsable del producto."
+    a: "La solicitud pide el nombre y el país del titular, lo que sugiere que el titular puede ser una empresa extranjera. El trámite lo realiza un profesional farmacéutico o químico farmacéutico (profesional responsable) apoderado por el titular, el representante legal debe residir en el país y el titular sigue siendo responsable del producto."
   - q: "¿Existe una vía más rápida para productos aprobados por la FDA, la EMA u otra agencia de referencia?"
     a: "La ARSA publicó en La Gaceta el 26 de enero de 2026 un reglamento de confianza regulatoria (reliance) que le permite apoyarse en decisiones de autoridades de referencia que reconozca. La ARSA aún debe emitir la lista anual de autoridades y los procedimientos operativos, y no encontramos esa lista publicada. Consúltenos cómo funciona hoy esta vía."
   - q: "¿Cuánto cuesta el registro?"
@@ -68,10 +68,10 @@ related:
 | Autoridad | Agencia de Regulación Sanitaria (ARSA)<sup><a href="#source-3">3</a></sup> |
 | Base legal | Reglamento de productos farmacéuticos (Acuerdo 0418-ARSA-2023) y RTCA 11.03.59:18<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
 | Vigencia | Cinco años, renovable<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
-| Quién puede ser titular | El dueño del producto, que puede estar en el extranjero, por medio de un profesional responsable en Honduras<sup><a href="#source-1">1</a></sup> |
+| Quién puede ser titular | El dueño del producto, que según la solicitud podría estar en el extranjero, por medio de un profesional responsable farmacéutico<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
 | Idioma | Español, o con su traducción<sup><a href="#source-2">2</a></sup> |
 | Cuota oficial | Desde L 3,496.29 para un medicamento de síntesis química en línea, según la calculadora de la ARSA<sup><a href="#source-4">4</a></sup> |
-| Plazo de resolución | 30, 60, 90 o 120 días hábiles, a elección del solicitante según la cuota pagada<sup><a href="#source-4">4</a>, <a href="#source-5">5</a></sup> |
+| Plazo de resolución | 30, 60, 90 o 120 días hábiles, que pide y paga el solicitante; los plazos menores son extraordinarios y dependen de la disponibilidad de la ARSA<sup><a href="#source-4">4</a>, <a href="#source-5">5</a></sup> |
 
 ## Quién regula los medicamentos en Honduras
 
@@ -94,7 +94,7 @@ El Reglamento de la ARSA también reconoce como normas complementarias las guía
 
 El Reglamento de la ARSA define a las personas que intervienen:<sup><a href="#source-1">1</a></sup>
 
-- **Titular:** el dueño del producto. La solicitud pide el "nombre y país del titular del producto", por lo que puede ser una empresa extranjera. El titular responde por todas las actividades que se deriven del registro, y la designación de un representante legal no lo exonera.
+- **Titular:** el RTCA lo define como la persona propietaria del producto.<sup><a href="#source-2">2</a></sup> La solicitud de la ARSA pide el "nombre y país del titular del producto", lo que sugiere que puede ser una empresa extranjera. El titular responde por todas las actividades que se deriven del registro, y la designación de un representante legal no lo exonera.
 - **Profesional responsable:** farmacéutico o químico farmacéutico responsable de la autorización ante la ARSA, autorizado por el titular o su representante legal mediante un poder.
 - **Representante legal:** persona natural o jurídica que reside en Honduras, autorizada por el titular mediante un poder debidamente legalizado para responder ante la ARSA.
 
@@ -112,7 +112,7 @@ El RTCA usa las mismas tres figuras.<sup><a href="#source-2">2</a></sup> La soli
 
 ## Documentos del fabricante extranjero
 
-La sección 7 del RTCA 11.03.59:18 enumera el expediente técnico:<sup><a href="#source-2">2</a></sup>
+Los principales requisitos que la sección 7 del RTCA 11.03.59:18 pide en el expediente técnico son:<sup><a href="#source-2">2</a></sup>
 
 - Solicitud firmada y sellada por el profesional responsable, y los poderes otorgados por el titular.
 - Certificado de Producto Farmacéutico (CPF) tipo OMS. Si no se emite, Certificado de Libre Venta más certificado de Buenas Prácticas de Manufactura de cada sitio que interviene.
@@ -139,7 +139,7 @@ El Reglamento de la ARSA exige un registro por cada país o laboratorio fabrican
 
 ## Reconocimiento mutuo para productos centroamericanos
 
-Un medicamento registrado en otro Estado Parte centroamericano puede reconocerse en Honduras conforme al Anexo II de la Resolución 446-2021.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> La ARSA pide, entre otros, un poder de representación legalizado a favor de una persona en Honduras, el CPF y el certificado de BPM legalizados, y el Certificado de Libre Venta apostillado y traducido cuando aplique.<sup><a href="#source-1">1</a></sup> Si la modalidad de venta del país de origen difiere de la de Honduras, el CPF y las etiquetas deben indicar la modalidad hondureña, y el titular firma una nota que confirme que esa es la única diferencia.<sup><a href="#source-6">6</a></sup> La calculadora de la ARSA indica L 41,955.48 por el reconocimiento de un medicamento de síntesis química.<sup><a href="#source-4">4</a></sup>
+Un medicamento registrado en otro Estado Parte centroamericano puede reconocerse en Honduras conforme al Anexo II de la Resolución 446-2021.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> La ARSA pide, entre otros, un poder de representación legalizado a favor de una persona en Honduras, el CPF y el certificado de BPM legalizados, y el Certificado de Libre Venta apostillado y traducido cuando aplique.<sup><a href="#source-1">1</a></sup> Si la modalidad de venta del país de origen difiere de la de Honduras, el CPF y las etiquetas deben indicar la modalidad hondureña, y el titular firma una nota que confirme que esa es la única diferencia.<sup><a href="#source-6">6</a></sup> La calculadora de la ARSA indica L 41,955.48 por el reconocimiento de un medicamento de síntesis química, vinculado a un plazo de resolución de 8 días, y no muestra otro plazo para el reconocimiento.<sup><a href="#source-4">4</a></sup>
 
 ## Confianza regulatoria (reliance)
 
@@ -161,10 +161,10 @@ La calculadora de la ARSA indica estos montos en lempiras para un registro nuevo
 | Medicamento de uso humano, nueva molécula | L 111,881.28 | L 55,940.64 | L 27,970.32 | L 13,985.16 |
 | Biológicos, biotecnológicos y biosimilares | L 125,866.44 | L 83,910.96 | L 76,918.38 | L 69,925.80 |
 
-El trámite presencial cuesta más en los plazos cortos. Para un medicamento de síntesis química la calculadora indica L 20,977.74 a 30 días y L 3,496.29 a 120 días. Una modificación cuesta L 1,398.52 en línea.<sup><a href="#source-4">4</a></sup> Según el Acuerdo 037-2020, se puede pagar la diferencia para que la solicitud se resuelva en un plazo menor.<sup><a href="#source-5">5</a></sup> Confirme el monto vigente con la ARSA antes de pagar.
+El trámite presencial cuesta más en los plazos cortos. Para un medicamento de síntesis química la calculadora indica L 20,977.74 a 30 días y L 3,496.29 a 120 días. Una modificación cuesta L 1,398.52 en línea.<sup><a href="#source-4">4</a></sup> Según el Acuerdo 037-2020, la ARSA puede, a solicitud del interesado y según su disponibilidad, resolver la solicitud en un plazo extraordinario menor si se paga la diferencia.<sup><a href="#source-5">5</a></sup> Confirme el monto vigente con la ARSA antes de pagar.
 
 ## Vigencia y renovación
 
-El registro dura cinco años.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> El Reglamento de la ARSA dice que la renovación debe solicitarse como máximo seis meses antes del vencimiento. La renovación extemporánea puede presentarse hasta seis meses después del vencimiento, pagando la cuota de renovación y las sanciones por cada mes sin registro vigente. Pasado ese plazo, el producto necesita un registro nuevo.<sup><a href="#source-1">1</a></sup>
+El registro dura cinco años.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> El Reglamento de la ARSA dice que la renovación debe solicitarse como máximo seis meses antes del vencimiento. También admite una renovación extemporánea hasta seis meses después del vencimiento, pagando la cuota de renovación y las sanciones por cada mes sin registro vigente; pasado ese plazo, el producto necesita un registro nuevo.<sup><a href="#source-1">1</a></sup> El RTCA es más estricto: una vez vencido el registro, no se acepta la renovación y debe tramitarse como registro nuevo. En los seis meses posteriores al vencimiento la autoridad mantiene el número original, pero el producto no puede comercializarse en ese tiempo.<sup><a href="#source-2">2</a></sup> No confirmamos cuál de las dos reglas aplica la ARSA a los medicamentos, así que renueve antes del vencimiento.
 
-Un cambio de principio activo, concentración, forma farmacéutica, vía de administración o de un excipiente que modifique la naturaleza del producto se tramita como registro nuevo. Otros cambios, como el de titular, fabricante, representante legal o profesional responsable, se tramitan como modificaciones.<sup><a href="#source-1">1</a></sup>
+Los cambios a un medicamento registrado siguen el Anexo 1 del RTCA 11.03.59:18 sobre cambios post registro.<sup><a href="#source-2">2</a></sup> La lista de modificaciones de los artículos 78 a 80 del Reglamento de la ARSA no aplica a los productos que cuentan con un RTCA, como los medicamentos de síntesis química de uso humano.<sup><a href="#source-1">1</a></sup>

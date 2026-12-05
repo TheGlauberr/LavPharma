@@ -9,6 +9,8 @@ Notes on sources:
 - Sources 3, 4, 7 and 8 are gob.ec procedure pages. The site refused direct downloads from this machine, so they were read through a fetch tool that returns a rendering of the page. Quotes from these pages are short and should be checked against the live page.
 - The gob.ec procedure pages for new registration and renewal still cite Acuerdo Ministerial 586 as legal basis, although Resolution ARCSA-DE-2024-058-DASP repealed it. The article relies on the 2025 resolution where they differ and uses gob.ec only for fees, the filing steps in ECUAPASS and who can apply.
 
+Updated on 2026-12-04 after the Fable fact check (reviews/fable-ecuador-drug-registration-arcsa.md). Row 50 and rows 55 to 59 cover the changed claims; their quotes are as given in the fact check.
+
 ## Claims
 
 | # | Claim | Source | Source text |
@@ -62,11 +64,16 @@ Notes on sources:
 | 47 | Fast track approvals excluded. | [1] Art. 27 | "Aquellos medicamentos que hayan obtenido en su país de origen el registro sanitario por procesos “fast track” o por trámites “simplificados”, no podrán solicitar la homologación" |
 | 48 | Suspension or cancellation abroad follows in Ecuador. | [1] Art. 28 | "...fuesen objeto de suspensión o cancelación en el país con el cual fue homologado, serán suspendidos o cancelados en nuestro país" |
 | 49 | Fees: foreign 2,258.41; foreign generic 565.21; CNMB generic 452.17. | [3]; [4] | "Medicamento extranjero: $2.258,41"; "Medicamento genérico extranjero: $565,21"; "Medicamento genérico del Cuadro Nacional de Medicamentos Básicos: $452,17" (read via fetch tool) |
-| 50 | Renewal costs 20% of the registration fee. | [8] | "darán lugar al pago del 20% del importe fijado de Registro Sanitario" (read via fetch tool) |
+| 50 | gob.ec renewal page says 20% of the registration fee; that page cites the biologics regulation ARCSA-DE-2024-049-DASP as legal basis; which fee rule applies to chemical medicines not confirmed, so the article now tells the reader to confirm it. Acuerdo 112 (exemption, see Not verified) was not opened on 2026-12-04 and is not cited in the article. | [8] | "darán lugar al pago del 20% del importe fijado de Registro Sanitario" (read via fetch tool) |
 | 51 | Automatic renewal conditions (90 days, no changes, no suspension). | [1] Art. 38; [6] | "1. Ingresen con un mínimo de 90 días previos a la fecha de caducidad del registro sanitario ... 2. Cuando durante su período de vigencia (5 años) no hubieren sufrido cambios ... 3. ... no hubieren sido objeto de suspensión" |
 | 52 | Expired without renewal: barred, new registration needed. | [1] Art. 44 | "quedará definitivamente inhabilitado para la importación, exportación y comercialización del medicamento ... Para lo cual se deberá obtener un nuevo Registro Sanitario." |
 | 53 | Imported medicines: keep GMP valid throughout. | [1] Disposición General Cuarta | "Los titulares de registro sanitario en Ecuador de los medicamentos importados deberán mantener vigente el Certificado de Buenas Prácticas de Manufactura durante todo el periodo de validez del registro sanitario" |
 | 54 | Certificate checked in ECUAPASS. | [3] step 7 | Certificate is consulted in ECUAPASS with the request or issue number (read via fetch tool) |
+| 55 | Not marketed for one year: Art. 12 says cancelled, Art. 71 says suspended; article now says "can be suspended and then cancelled" and notes the two wordings. | [1] Arts. 12, 71 | "no sean comercializados por el lapso de un año, serán objeto de cancelación de dicho registro sanitario" / "El registro sanitario será suspendido cuando no sean comercializados en el mercado nacional por el lapso de un (1) año." |
+| 56 | CPP may also be issued by a WHO listed authority recognized by ARCSA where the product is registered and sold. | [1] Art. 15 | "emitido por la autoridad sanitaria competente del país de origen o del país de manufactura cuando sean diferentes, o por la autoridad sanitaria considerada por la ARCSA como las autoridades catalogadas por la OMS, en cuyo país el medicamento se encuentre inscrito y se comercialice." |
+| 57 | Homologation: reference certificate and CPP legalized and apostilled or consularized (was "apostilled"). | [1] Art. 23 b | "Certificado de Registro Sanitario vigente, legalizado y apostillado/consularizado" |
+| 58 | Fee page cites repealed Agreement 586; instrument setting the amounts not found. | [3] legal basis | "00000586 Expídese el Reglamento Sustitutivo de Registro Sanitario para Medicamentos en General" / "ARCSA-DE-2024-038-DASP Instructivo Externo IE-B.3.2.1-MED-02, versión 4" (read via fetch tool) |
+| 59 | "As we read the rule" holder line (was "In practice"); regulation checks applicant operating permit, does not bar a foreign holder; gob.ec lists any entity with a RUC. | [1] Art. 14 a; [3] | "Permiso de funcionamiento vigente, otorgado por la autoridad sanitaria competente, con actividad relacionada a medicamentos en general de uso humano." / "toda razón social que cuente con Registro Único de Contribuyentes (RUC)" |
 
 ## Not verified, so not stated as fact
 

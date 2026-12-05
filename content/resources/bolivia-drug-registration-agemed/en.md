@@ -1,22 +1,22 @@
 ---
 title: "How to Register a Medicine in Bolivia: AGEMED Requirements, Process and Local Representative"
 description: "How to register an imported medicine in Bolivia with AGEMED: legal basis, manufacturer documents, the local importer you need, validity, timelines and fees."
-answer: "Medicines in Bolivia are registered with the Agencia Estatal de Medicamentos y Tecnologías en Salud (AGEMED) under Ley 1737, its regulation Decreto Supremo 25235 and the Manual para Registro Sanitario. A foreign manufacturer cannot file alone: the dossier is filed in Spanish by a Bolivian company registered with AGEMED that holds the manufacturer's legal representation. The registration belongs to the producing laboratory and is valid for five years."
+answer: "Medicines in Bolivia are registered with the Agencia Estatal de Medicamentos y Tecnologías en Salud (AGEMED) under Ley 1737, its regulation Decreto Supremo 25235 and the Manual para Registro Sanitario. The dossier is filed in Spanish, and in the rules we read it must include the authorization of a Bolivian laboratory or importer registered with AGEMED that holds the manufacturer's legal representation, so a foreign manufacturer files through one. The registration belongs to the producing laboratory and is valid for five years."
 targetQuery: "bolivia drug registration AGEMED"
 type: guide
 countries:
   - Bolivia
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "Who regulates medicines in Bolivia?"
     a: "The Agencia Estatal de Medicamentos y Tecnologías en Salud (AGEMED), created by Decreto Supremo 2905 of 21 September 2016 under the Ministry of Health. It issues sanitary registrations through its Departamento de Autorización de Comercialización. Older documents name its predecessors, such as DINAMED and the Unidad de Medicamentos."
   - q: "Can a foreign manufacturer register a medicine in Bolivia without a local company?"
-    a: "No. The registration file must include the operating authorization and current company certificate of a Bolivian laboratory or importer registered with AGEMED. Importers must also file the legal representation granted by the foreign manufacturer. The regulation states that the registration is the property of the producing laboratory, not of the company that filed it."
+    a: "Not under the rules we read. The registration file must include the operating authorization and current company certificate of a Bolivian laboratory or importer registered with AGEMED. Importers must also file the legal representation granted by the foreign manufacturer. The regulation states that the registration is the property of the producing laboratory, not of the company that filed it."
   - q: "How long is a medicine registration in Bolivia valid?"
-    a: "Five years from the date of issue. Renewal (reinscripción) should be requested before expiry, ideally within the three months before. Under the manual, a request filed up to 30 business days after expiry is still handled as a renewal, but you pay the fee for a new registration."
+    a: "Five years from the date of issue. Renewal (reinscripción) should be requested before expiry, ideally within the three months before. Under the manual, a request filed up to 30 business days after expiry is still handled as a renewal, but you pay the fee for a new registration. Ley 1737 itself says a renewal filed after expiry must meet all the requirements of a first registration, so file before expiry."
   - q: "How long does registration take?"
     a: "The regulation and the manual set a maximum of 30 business days from filing to issue the registration. If AGEMED raises observations, you have 30 calendar days to answer them. New molecules first need an efficacy and safety review by the Comisión Farmacológica Nacional, which the manual estimates at about six months. Actual times can differ, so ask us for a current estimate."
   - q: "How much does it cost?"
@@ -60,6 +60,10 @@ sources:
     publisher: "AGEMED"
     url: "https://www.agemed.gob.bo/archivo_flujograma/procedimiento_obtencion_registro.pdf"
     accessed: "2026-11-28"
+  - title: "Status table of the Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents (Apostille Convention)"
+    publisher: "Hague Conference on Private International Law (HCCH)"
+    url: "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    accessed: "2026-12-04"
 related:
   - what-is-a-registration-holder
 ---
@@ -101,10 +105,10 @@ Bolivian law separates who owns the registration from who files and uses it.
 
 - **Owner:** the regulation says the registration is the property of the producing laboratory. It is not a private document of the company that filed it, and only accredited legal representatives can use it.<sup><a href="#source-2">2</a></sup>
 - **Filer:** the registration is granted through a natural or legal person accredited before the Ministry of Health.<sup><a href="#source-2">2</a></sup> In practice the file must include the operating authorization of a Bolivian pharmaceutical laboratory or importer and its current company certificate (Certificado de Empresa Vigente), which proves its annual renewal and inspection.<sup><a href="#source-3">3</a></sup> AGEMED states that the company or laboratory must be legally registered with it.<sup><a href="#source-8">8</a></sup>
-- **Legal representation:** importers must file with AGEMED the legal representation granted by the foreign manufacturer, in original and legalized, stating its period of validity. As an exception, a private marketing contract (Contrato Privado de Comercialización) in Spanish can be filed while the representation is being processed in the country of origin.<sup><a href="#source-5">5</a></sup>
+- **Legal representation:** importers must file with AGEMED the legal representation granted by the foreign manufacturer, in original and legalized, stating its period of validity. As an exception, a private marketing contract (Contrato Privado de Comercialización) in Spanish can be filed while the representation is being processed in the country of origin.<sup><a href="#source-5">5</a></sup> That exception comes from a transitional provision of 2017, and we did not confirm that AGEMED still accepts the contract today.
 - **Responsible pharmacist:** the application form is signed by the company's accredited pharmacist (regente farmacéutico) and its legal representative.<sup><a href="#source-2">2</a>, <a href="#source-3">3</a></sup>
 
-So a foreign manufacturer needs a Bolivian importer registered with AGEMED. Opening such an importer is its own procedure: the AGEMED form for a new importer of medicines asks for company documents, a pharmacist, photos and video of the warehouse, and a fee of Bs 12,410.<sup><a href="#source-7">7</a></sup> Our [registration holder explainer](/en/resources/what-is-a-registration-holder) covers why the choice of local partner matters.
+In the rules we read, the file must include the authorization of a Bolivian laboratory or importer registered with AGEMED, so a foreign manufacturer files through one, usually an importer. Opening such an importer is its own procedure: the AGEMED form for a new importer of medicines asks for company documents, a pharmacist, photos and video of the warehouse, and a fee of Bs 12,410.<sup><a href="#source-7">7</a></sup> Our [registration holder explainer](/en/resources/what-is-a-registration-holder) covers why the choice of local partner matters.
 
 ## Step by step
 
@@ -122,7 +126,7 @@ AGEMED's summary of requirements for a medicines dossier lists the following, am
 
 - Application form for registration and quality control (Form. 005), signed by the pharmacist and the legal representative.
 - A sheet naming who granted the legal representation and until when, the product owner or licensor, the API manufacturer and every finished product site.
-- Certification of the manufacturer's technical director.
+- Certification of the technical director on the technical responsibility for the product (a photocopy is accepted for imported products).
 - GMP certificate, original or a copy legalized by the health authority (not necessarily consularized), for every site involved, no older than two years. A CPP that states GMP compliance is enough.
 - Certificate of Pharmaceutical Product (CPP) on the WHO model, issued by the authority of the country of origin and legalized by the Bolivian consulate.<sup><a href="#source-2">2</a></sup>
 - Manufacturing or quality control contract when a third party is involved.
@@ -136,12 +140,12 @@ AGEMED's summary of requirements for a medicines dossier lists the following, am
 Three rules shape these documents:
 
 - **Spanish.** The application is presented in Spanish.<sup><a href="#source-2">2</a></sup> Labels must be originals in Spanish, or multilingual with Spanish among the languages. Imported products can carry a sticker with the Bolivian registration number. Clinical studies may be filed in English.<sup><a href="#source-3">3</a></sup>
-- **Consular legalization.** If there is no Bolivian consulate in the country of origin, the manual asks for a certification from Bolivia's Ministry of Foreign Affairs together with the original document.<sup><a href="#source-3">3</a></sup>
+- **Consular legalization.** If there is no Bolivian consulate in the country of origin, the manual asks for a certification from Bolivia's Ministry of Foreign Affairs together with the original document.<sup><a href="#source-3">3</a></sup> These rules date from 1998, 2005 and 2017. Bolivia acceded to the Hague Apostille Convention in 2017, and it entered into force for Bolivia on 7 May 2018.<sup><a href="#source-10">10</a></sup> We did not find an AGEMED notice on whether an apostille now replaces consular legalization, so check this for your country before you send documents.
 - **Stability.** Studies cover at least two batches, and Bolivia is classified as climatic zone IV.<sup><a href="#source-3">3</a></sup>
 
 ## Changes, sites and origin
 
-Bolivia does not use alternate manufacturers under one registration. A change of name, formula, origin or producing laboratory requires a new registration.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> Imports must come from the country of origin shown in the registration.<sup><a href="#source-2">2</a></sup> The manual does allow alternate packaging sites under the same registration number, if each one is declared.<sup><a href="#source-3">3</a></sup>
+The rules we read do not provide for alternate manufacturers under one registration. A change of name, formula, origin or producing laboratory requires a new registration.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> The manual lets you ask to keep the earlier registration number alongside the new one, and lets AGEMED keep the number when it finds the change is not substantial.<sup><a href="#source-3">3</a></sup> Imports must come from the country of origin shown in the registration.<sup><a href="#source-2">2</a></sup> The manual does allow alternate packaging sites under the same registration number, if each one is declared.<sup><a href="#source-3">3</a></sup>
 
 ## Recognition of foreign approvals
 
@@ -167,6 +171,6 @@ The resolution notes that the imported medicine group also covers special medici
 
 The registration lasts five years from its date of issue.<sup><a href="#source-1">1</a>, <a href="#source-3">3</a></sup> The law asks for renewal (reinscripción) in writing before expiry, with updated scientific information and the previous registration.<sup><a href="#source-1">1</a></sup> The manual asks you to file it, where possible, within the three months before expiry, and renewals need a quality control certificate from the official laboratory.<sup><a href="#source-2">2</a>, <a href="#source-3">3</a></sup>
 
-A renewal filed before expiry, or up to 30 business days after it, is treated as in process, and the product can keep being imported and sold meanwhile. Filing in those 30 days costs the fee of a new registration, but you keep the registration number.<sup><a href="#source-3">3</a></sup> A product that was not marketed during the five years also pays the new registration fee to renew.<sup><a href="#source-3">3</a></sup>
+A renewal filed before expiry, or up to 30 business days after it, is treated as in process, and the product can keep being imported and sold meanwhile. Filing in those 30 days costs the fee of a new registration, but you keep the registration number.<sup><a href="#source-3">3</a></sup> A product that was not marketed during the five years also pays the new registration fee to renew.<sup><a href="#source-3">3</a></sup> The law is stricter than the manual: it says a renewal filed after expiry must meet all the requirements of a first registration.<sup><a href="#source-1">1</a></sup> Do not rely on the 30 day tolerance; file before expiry.
 
 The authority can cancel or suspend a registration if the requirements of the regulation or technical standards are not met.<sup><a href="#source-1">1</a></sup>

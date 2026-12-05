@@ -8,13 +8,13 @@ countries:
   - Ecuador
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "Which rule governs medicine registration in Ecuador today?"
     a: "Resolution ARCSA-DE-2024-058-DASP, published in Registro Oficial 731 on 28 January 2025. It expressly repealed Ministerial Agreement 586 of 2010 and took effect six months after it was signed on 30 December 2024. ARCSA's external instructions IE-B.3.2.1-MG-01, version 5 (September 2026), set out the practical details."
   - q: "Can a foreign manufacturer hold the registration directly?"
-    a: "The applicant becomes the holder once the registration is granted. ARCSA checks that the applicant has an Ecuadorian taxpayer number (RUC), a valid operating permit for a pharmaceutical establishment and a responsible pharmacist registered in Ecuador. In practice, a manufacturer with no establishment in Ecuador authorizes a local company to apply and hold the registration."
+    a: "The applicant becomes the holder once the registration is granted. ARCSA checks that the applicant has an Ecuadorian taxpayer number (RUC), a valid operating permit for a pharmaceutical establishment and a responsible pharmacist registered in Ecuador. As we read the rule, a manufacturer with no establishment in Ecuador authorizes a local company to apply and hold the registration."
   - q: "Is there a faster route for medicines approved by the FDA or the EMA?"
     a: "Yes. The homologation route recognizes registrations granted by WHO Listed Authorities and, during the WHO transition period, the agencies on ARCSA's list of high surveillance agencies, which includes the FDA, the EMA, Spain's AEMPS, Korea's MFDS and Brazil's ANVISA. The rule sets a maximum of three months to issue the registration, not counting the time the applicant takes to answer observations."
   - q: "How long is an Ecuadorian registration valid?"
@@ -83,7 +83,7 @@ Ecuador belongs to the Andean Community, whose rules the regulation cites, not t
 
 ## The rules that apply
 
-1. **Ley Orgánica de Salud** (Law 67 of 2006). It requires the registration, sets a minimum validity of five years, and says a registration is cancelled if the medicine is not marketed for one year.<sup><a href="#source-2">2</a></sup>
+1. **Ley Orgánica de Salud** (Law 67 of 2006). It requires the registration, sets a minimum validity of five years, and says a registration is cancelled if the medicine is not marketed for one year. The 2025 regulation says cancelled in one article and suspended in another.<sup><a href="#source-2">2</a></sup>
 2. **Resolution ARCSA-DE-2024-058-DASP**, the technical regulation for registering medicines in general for human use. It was signed on 30 December 2024, published in Registro Oficial 731 on **28 January 2025**, and took effect six months after signature. It expressly repealed Ministerial Agreement 586 of 2010, the previous regulation.<sup><a href="#source-1">1</a></sup>
 3. **ARCSA external instructions IE-B.3.2.1-MG-01, version 5**, issued by Resolution ARCSA-DE-2026-035-DASP and dated 16 September 2026. They explain how to file new registrations, renewals and changes under the 2025 regulation.<sup><a href="#source-6">6</a></sup>
 
@@ -105,7 +105,7 @@ For every application, ARCSA checks in public databases that the applicant has:<
 - For a company: its incorporation, the appointment of its legal representative or a power registered in the Registro Mercantil (commercial registry), and its **RUC** (taxpayer number).
 - The professional degree of the **responsible pharmacist** (químico farmacéutico or bioquímico farmacéutico), registered with the national higher education authority (SENESCYT).
 
-The gob.ec procedure page says the applicant can be a national or foreign person or company with a RUC.<sup><a href="#source-3">3</a></sup> In practice, the operating permit means a manufacturer with no establishment in Ecuador authorizes a local company to apply and hold the registration. For new medicines, the regulation adds that the product owner can authorize only one applicant in the country.<sup><a href="#source-1">1</a></sup> Choose that partner carefully.
+The gob.ec procedure page says the applicant can be a national or foreign person or company with a RUC.<sup><a href="#source-3">3</a></sup> The regulation does not say a foreign manufacturer cannot hold the registration, but ARCSA checks the applicant's operating permit, so, as we read the rule, a manufacturer with no establishment in Ecuador authorizes a local company to apply and hold the registration. For new medicines, the regulation adds that the product owner can authorize only one applicant in the country.<sup><a href="#source-1">1</a></sup> Choose that partner carefully.
 
 ## Step by step
 
@@ -124,7 +124,7 @@ The gob.ec procedure page says the applicant can be a national or foreign person
 Articles 14 and 15 of the regulation list what an application for an imported medicine must contain:<sup><a href="#source-1">1</a></sup>
 
 - Legalized and apostilled or consularized authorization from the product owner in favor of the applicant.
-- Certificate of Pharmaceutical Product (CPP, WHO model), export certificate or Certificate of Free Sale, issued by the authority of the country of origin or manufacture. It must state the full formula and dosage form and confirm GMP compliance and free sale.
+- Certificate of Pharmaceutical Product (CPP, WHO model), export certificate or Certificate of Free Sale, issued by the authority of the country of origin or manufacture, or by a WHO listed authority recognized by ARCSA in a country where the product is registered and sold. It must state the full formula and dosage form and confirm GMP compliance and free sale.
 - A valid GMP certificate for each manufacturer, registered with ARCSA.
 - Information on the active ingredient manufacturers, with their certificates of analysis.
 - Full qualitative and quantitative formula, with the function of each ingredient, and a statement that the colorants are FDA approved for medicines.
@@ -157,7 +157,7 @@ Homologation is the official recognition of a registration granted by a referenc
 - **Which agencies count.** The regulation refers to WHO Listed Authorities. Until the WHO transition period ends, all agencies that fit the definition of high surveillance agencies can be used.<sup><a href="#source-1">1</a></sup> ARCSA's list, last updated on 12 January 2026, has 46 entries, including the US FDA, the EMA, Spain's AEMPS, Korea's MFDS, Brazil's ANVISA, Mexico's COFEPRIS, Health Canada and Japan's PMDA.<sup><a href="#source-5">5</a></sup>
 - **Which products qualify.** Medicines on the Cuadro Nacional de Medicamentos Básicos (national essential medicines list), innovators, and medicines approved by a listed authority, as long as they are registered and marketed in that country. Medicines prequalified by the WHO can also use this route.<sup><a href="#source-1">1</a></sup>
 - **What is excluded.** Products approved abroad through fast track or simplified procedures must use the standard route.<sup><a href="#source-1">1</a></sup>
-- **Documents.** The reference registration certificate and a CPP or free sale certificate, both apostilled, plus labels, leaflet, specifications, analytical methods and a legalized letter declaring the product is essentially the same as the one approved abroad.<sup><a href="#source-1">1</a>, <a href="#source-4">4</a></sup>
+- **Documents.** The reference registration certificate and a CPP or free sale certificate, both legalized and apostilled or consularized, plus labels, leaflet, specifications, analytical methods and a legalized letter declaring the product is essentially the same as the one approved abroad.<sup><a href="#source-1">1</a>, <a href="#source-4">4</a></sup>
 - **Timeline.** The regulation sets a maximum of **three months** to issue the registration, not counting the applicant's time to answer observations.<sup><a href="#source-1">1</a></sup>
 - **Shelf life.** If the product has no zone IV stability data, the approved shelf life is six months.<sup><a href="#source-1">1</a></sup>
 
@@ -165,7 +165,7 @@ If the reference agency suspends or cancels the product, ARCSA will do the same 
 
 ## Fees
 
-The gob.ec page for a new registration lists these amounts:<sup><a href="#source-3">3</a></sup>
+The gob.ec page for a new registration lists these amounts.<sup><a href="#source-3">3</a></sup> We did not find the legal instrument that sets them, and that page still cites the repealed Agreement 586 as its legal basis.
 
 | Product type | Price (USD) |
 |---|---|
@@ -173,7 +173,7 @@ The gob.ec page for a new registration lists these amounts:<sup><a href="#source
 | Foreign generic medicine | 565.21 |
 | Generic on the Cuadro Nacional de Medicamentos Básicos | 452.17 |
 
-The homologation page lists the same amounts.<sup><a href="#source-4">4</a></sup> The renewal page says renewal costs 20% of the registration fee.<sup><a href="#source-8">8</a></sup> If ARCSA cancels a file because objections were not answered in time, the fee is not refunded.<sup><a href="#source-1">1</a></sup> Confirm the current amount before paying.
+The homologation page lists the same amounts.<sup><a href="#source-4">4</a></sup> The gob.ec renewal page says renewal costs 20% of the registration fee,<sup><a href="#source-8">8</a></sup> but it cites the biologics regulation (ARCSA-DE-2024-049-DASP) as its legal basis, and we did not confirm which fee rule applies to renewals of chemical medicines. Confirm the renewal fee before you budget it. If ARCSA cancels a file because objections were not answered in time, the fee is not refunded.<sup><a href="#source-1">1</a></sup> Confirm the current amount before paying.
 
 ## Validity and renewal
 
@@ -185,7 +185,7 @@ A registration is valid for **five years**.<sup><a href="#source-1">1</a></sup> 
 
 Otherwise the renewal goes to manual review with extra documents. If the registration expires without a renewal request, the product cannot be imported or sold, and a new registration is needed.<sup><a href="#source-1">1</a></sup>
 
-Two more rules matter for foreign holders. A registration is cancelled if the medicine is not marketed for one year.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> And holders of imported medicines must keep the manufacturer's GMP certificate valid for the whole life of the registration.<sup><a href="#source-1">1</a></sup>
+Two more rules matter for foreign holders. A registration can be suspended and then cancelled if the medicine is not marketed for one year.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> And holders of imported medicines must keep the manufacturer's GMP certificate valid for the whole life of the registration.<sup><a href="#source-1">1</a></sup>
 
 ## Price setting
 

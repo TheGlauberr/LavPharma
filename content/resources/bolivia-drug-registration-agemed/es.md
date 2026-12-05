@@ -1,22 +1,22 @@
 ---
 title: "Cómo registrar un medicamento en Bolivia: requisitos de la AGEMED, proceso y representante local"
 description: "Cómo registrar un medicamento importado en Bolivia ante la AGEMED: base legal, documentos del fabricante, la importadora local, vigencia, plazos y aranceles."
-answer: "En Bolivia los medicamentos se registran ante la Agencia Estatal de Medicamentos y Tecnologías en Salud (AGEMED), según la Ley 1737, su reglamento (Decreto Supremo 25235) y el Manual para Registro Sanitario. El fabricante extranjero no puede tramitarlo solo: el expediente lo presenta en español una empresa boliviana registrada en la AGEMED que tenga su representación legal. El registro es propiedad del laboratorio productor y vale cinco años."
+answer: "En Bolivia los medicamentos se registran ante la Agencia Estatal de Medicamentos y Tecnologías en Salud (AGEMED), según la Ley 1737, su reglamento (Decreto Supremo 25235) y el Manual para Registro Sanitario. El expediente se presenta en español y, según las normas que revisamos, debe incluir la autorización de un laboratorio o una importadora boliviana inscrita en la AGEMED que tenga la representación legal del fabricante, así que el fabricante extranjero tramita a través de una. El registro es propiedad del laboratorio productor y vale cinco años."
 targetQuery: "registro sanitario medicamentos Bolivia AGEMED"
 type: guide
 countries:
   - Bolivia
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "¿Quién regula los medicamentos en Bolivia?"
     a: "La Agencia Estatal de Medicamentos y Tecnologías en Salud (AGEMED), creada por el Decreto Supremo 2905 del 21 de septiembre de 2016 bajo el Ministerio de Salud. Otorga los registros sanitarios a través de su Departamento de Autorización de Comercialización. Los documentos más antiguos mencionan a sus antecesoras, como la DINAMED o la Unidad de Medicamentos."
   - q: "¿Puede un fabricante extranjero registrar un medicamento en Bolivia sin una empresa local?"
-    a: "No. El expediente debe incluir la autorización de funcionamiento y el certificado de empresa vigente de un laboratorio o una importadora boliviana inscrita en la AGEMED. La importadora, además, debe presentar la representación legal otorgada por el fabricante extranjero. El reglamento aclara que el registro es propiedad del laboratorio productor y no de la empresa que lo tramitó."
+    a: "Según las normas que revisamos, no. El expediente debe incluir la autorización de funcionamiento y el certificado de empresa vigente de un laboratorio o una importadora boliviana inscrita en la AGEMED. La importadora, además, debe presentar la representación legal otorgada por el fabricante extranjero. El reglamento aclara que el registro es propiedad del laboratorio productor y no de la empresa que lo tramitó."
   - q: "¿Cuánto dura un registro sanitario de medicamentos en Bolivia?"
-    a: "Cinco años desde su emisión. La reinscripción se pide antes del vencimiento, en lo posible dentro de los tres meses previos. Según el manual, una solicitud presentada hasta 30 días hábiles después del vencimiento todavía se trata como reinscripción, pero paga el arancel de una inscripción."
+    a: "Cinco años desde su emisión. La reinscripción se pide antes del vencimiento, en lo posible dentro de los tres meses previos. Según el manual, una solicitud presentada hasta 30 días hábiles después del vencimiento todavía se trata como reinscripción, pero paga el arancel de una inscripción. La propia Ley 1737 dice que una reinscripción presentada después del vencimiento debe cumplir todos los requisitos de la primera inscripción, así que conviene presentarla antes del vencimiento."
   - q: "¿Cuánto tarda el registro?"
     a: "El reglamento y el manual fijan un plazo máximo de 30 días hábiles desde el ingreso para emitir el registro. Si la AGEMED observa el expediente, hay 30 días calendario para subsanar. Las moléculas nuevas necesitan antes una evaluación de eficacia y seguridad de la Comisión Farmacológica Nacional, que el manual estima en unos seis meses. Los plazos reales pueden variar; consúltenos para una estimación actual."
   - q: "¿Cuánto cuesta?"
@@ -60,6 +60,10 @@ sources:
     publisher: "AGEMED"
     url: "https://www.agemed.gob.bo/archivo_flujograma/procedimiento_obtencion_registro.pdf"
     accessed: "2026-11-28"
+  - title: "Tabla de estado del Convenio del 5 de octubre de 1961 por el que se suprime el requisito de legalización de los documentos públicos extranjeros (Convenio de la Apostilla)"
+    publisher: "Conferencia de La Haya de Derecho Internacional Privado (HCCH)"
+    url: "https://www.hcch.net/es/instruments/conventions/status-table/?cid=41"
+    accessed: "2026-12-04"
 related:
   - what-is-a-registration-holder
 ---
@@ -101,10 +105,10 @@ La norma boliviana distingue entre quién es dueño del registro y quién lo tra
 
 - **Propietario:** el reglamento dice que el registro sanitario es propiedad del laboratorio productor. No es un documento privativo de la empresa que lo tramitó y solo pueden usarlo los representantes legales acreditados.<sup><a href="#source-2">2</a></sup>
 - **Quien tramita:** el registro se otorga a través de una persona natural o jurídica acreditada ante el Ministerio de Salud.<sup><a href="#source-2">2</a></sup> El expediente debe incluir la autorización de funcionamiento de un laboratorio industrial o de una importadora boliviana y su Certificado de Empresa Vigente, que acredita la reinscripción e inspección anual.<sup><a href="#source-3">3</a></sup> La AGEMED indica que la empresa o laboratorio debe estar legalmente inscrito ante ella.<sup><a href="#source-8">8</a></sup>
-- **Representación legal:** la importadora debe presentar a la AGEMED la representación legal otorgada por el laboratorio fabricante, en original y legalizada, con su fecha de vigencia. De manera excepcional, mientras se tramita la representación en el país de origen, se admite un Contrato Privado de Comercialización en castellano.<sup><a href="#source-5">5</a></sup>
+- **Representación legal:** la importadora debe presentar a la AGEMED la representación legal otorgada por el laboratorio fabricante, en original y legalizada, con su fecha de vigencia. De manera excepcional, mientras se tramita la representación en el país de origen, se admite un Contrato Privado de Comercialización en castellano.<sup><a href="#source-5">5</a></sup> Esa excepción viene de una disposición transitoria de 2017, y no confirmamos que la AGEMED lo siga aceptando hoy.
 - **Regente farmacéutico:** el formulario de solicitud lo firman el regente farmacéutico acreditado y el representante legal de la empresa.<sup><a href="#source-2">2</a>, <a href="#source-3">3</a></sup>
 
-En la práctica, el fabricante extranjero necesita una importadora boliviana inscrita en la AGEMED. Abrir una importadora es un trámite aparte: el formulario de la AGEMED pide documentos de la empresa, un regente farmacéutico, fotos y video del almacén y un pago de Bs 12.410.<sup><a href="#source-7">7</a></sup> En nuestra [guía sobre el titular del registro](/resources/what-is-a-registration-holder) explicamos por qué importa elegir bien al socio local.
+Según las normas que revisamos, el expediente debe incluir la autorización de un laboratorio o una importadora boliviana inscrita en la AGEMED, así que el fabricante extranjero tramita a través de una, por lo general una importadora. Abrir una importadora es un trámite aparte: el formulario de la AGEMED pide documentos de la empresa, un regente farmacéutico, fotos y video del almacén y un pago de Bs 12.410.<sup><a href="#source-7">7</a></sup> En nuestra [guía sobre el titular del registro](/resources/what-is-a-registration-holder) explicamos por qué importa elegir bien al socio local.
 
 ## Paso a paso
 
@@ -122,7 +126,7 @@ El resumen de requisitos de la AGEMED para expedientes de medicamentos incluye, 
 
 - Formulario de solicitud para registro y control de calidad (Form. 005), firmado por el regente y el representante legal.
 - Una hoja con quién otorgó la representación legal y su vigencia, el propietario o licenciante del producto, el fabricante del principio activo y cada planta del producto terminado.
-- Certificación del director técnico del fabricante.
+- Certificación del director técnico sobre la responsabilidad técnica del producto (para productos importados se acepta fotocopia simple).
 - Certificado de Buenas Prácticas de Manufactura, original o fotocopia legalizada por la autoridad sanitaria (no necesariamente consularizado), de todas las plantas que intervienen, con antigüedad no mayor a dos años. Basta el Certificado de Producto Farmacéutico si este declara el cumplimiento de BPM.
 - Certificado de Producto Farmacéutico según el modelo de la OMS, emitido por la autoridad del país de origen y legalizado por el Consulado de Bolivia.<sup><a href="#source-2">2</a></sup>
 - Contrato de fabricación o de control de calidad cuando interviene un tercero.
@@ -136,12 +140,12 @@ El resumen de requisitos de la AGEMED para expedientes de medicamentos incluye, 
 Tres reglas condicionan estos documentos:
 
 - **Español.** La solicitud se presenta en idioma español.<sup><a href="#source-2">2</a></sup> Las etiquetas deben ser originales en español, o en varios idiomas siempre que uno sea el español. Los productos importados pueden llevar un autoadhesivo con el número de registro boliviano. Los estudios clínicos pueden presentarse en inglés.<sup><a href="#source-3">3</a></sup>
-- **Legalización consular.** Si el país de origen no tiene consulado boliviano, el manual pide la certificación del Ministerio de Relaciones Exteriores de Bolivia junto con el documento original.<sup><a href="#source-3">3</a></sup>
+- **Legalización consular.** Si el país de origen no tiene consulado boliviano, el manual pide la certificación del Ministerio de Relaciones Exteriores de Bolivia junto con el documento original.<sup><a href="#source-3">3</a></sup> Estas reglas son de 1998, 2005 y 2017. Bolivia se adhirió al Convenio de La Haya sobre la Apostilla en 2017, y el convenio entró en vigor para Bolivia el 7 de mayo de 2018.<sup><a href="#source-10">10</a></sup> No encontramos un aviso de la AGEMED sobre si la apostilla reemplaza hoy a la legalización consular, así que verifíquelo para su país antes de enviar los documentos.
 - **Estabilidad.** Los estudios cubren al menos dos lotes, y Bolivia se clasifica como zona climática IV.<sup><a href="#source-3">3</a></sup>
 
 ## Cambios, plantas y origen
 
-Bolivia no usa la figura del fabricante alterno dentro de un mismo registro. Todo cambio de nombre, fórmula, origen o laboratorio productor obliga a un nuevo registro sanitario.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> Los medicamentos deben importarse desde el país de origen que figura en el registro.<sup><a href="#source-2">2</a></sup> El manual sí permite fuentes alternas de empaque bajo el mismo número de registro, si se declara cada una.<sup><a href="#source-3">3</a></sup>
+Las normas que revisamos no prevén la figura del fabricante alterno dentro de un mismo registro. Todo cambio de nombre, fórmula, origen o laboratorio productor obliga a un nuevo registro sanitario.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> El manual permite pedir que se mantenga el número de registro anterior como alternativa junto al nuevo, y que la AGEMED conserve el número cuando verifica que el cambio no es sustancial.<sup><a href="#source-3">3</a></sup> Los medicamentos deben importarse desde el país de origen que figura en el registro.<sup><a href="#source-2">2</a></sup> El manual sí permite fuentes alternas de empaque bajo el mismo número de registro, si se declara cada una.<sup><a href="#source-3">3</a></sup>
 
 ## Reconocimiento de aprobaciones extranjeras
 
@@ -167,6 +171,6 @@ La resolución aclara que el grupo de medicamentos importados comprende también
 
 El registro dura cinco años desde su emisión.<sup><a href="#source-1">1</a>, <a href="#source-3">3</a></sup> La ley pide solicitar la reinscripción por escrito antes del vencimiento, con información científica actualizada y el registro anterior.<sup><a href="#source-1">1</a></sup> El manual pide presentarla, en lo posible, dentro de los tres meses previos al vencimiento, y la reinscripción requiere un certificado de control de calidad del laboratorio oficial.<sup><a href="#source-2">2</a>, <a href="#source-3">3</a></sup>
 
-Una reinscripción presentada antes del vencimiento, o hasta 30 días hábiles después, se considera en trámite y el producto puede seguir importándose y vendiéndose mientras tanto. Si se presenta dentro de esos 30 días, se paga el arancel de una inscripción, pero se conserva el número de registro.<sup><a href="#source-3">3</a></sup> Un producto que no se comercializó durante los cinco años también paga el arancel de inscripción para reinscribirse.<sup><a href="#source-3">3</a></sup>
+Una reinscripción presentada antes del vencimiento, o hasta 30 días hábiles después, se considera en trámite y el producto puede seguir importándose y vendiéndose mientras tanto. Si se presenta dentro de esos 30 días, se paga el arancel de una inscripción, pero se conserva el número de registro.<sup><a href="#source-3">3</a></sup> Un producto que no se comercializó durante los cinco años también paga el arancel de inscripción para reinscribirse.<sup><a href="#source-3">3</a></sup> La ley es más estricta que el manual: dice que una reinscripción presentada después del vencimiento debe cumplir todos los requisitos exigidos para la primera inscripción.<sup><a href="#source-1">1</a></sup> No dependa de la tolerancia de 30 días; presente la reinscripción antes del vencimiento.
 
 La autoridad puede cancelar o suspender el registro si no se cumplen los requisitos del reglamento o las normas técnicas.<sup><a href="#source-1">1</a></sup>

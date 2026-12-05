@@ -8,17 +8,17 @@ countries:
   - Costa Rica
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "Is Decree 28466-S still the medicine registration regulation in Costa Rica?"
     a: "No. Decree 39294-S (RTCR 470:2014) repealed Decree 28466-S, the old Reglamento de Inscripción, Control, Importación y Publicidad de Medicamentos, and took effect on 26 November 2015. Today the requirements come from RTCA 11.03.59:18, published in Costa Rica by Decree 43259-COMEX-S-MEIC, together with Decree 39294-S and the other national rules it lists."
   - q: "How long is a medicine registration in Costa Rica valid?"
     a: "Five years. RTCA 11.03.59:18 (section 6.2) sets a five year validity. Renewal can be filed at any time before expiry and keeps the registration number. Once the registration expires, the product cannot be marketed and must be filed as a new registration."
   - q: "Can a foreign manufacturer be the registration holder?"
-    a: "The RTCA defines the holder as the person or company that owns the product, and it does not require the holder to be based in Costa Rica. The holder still needs people on the ground: a legal representative who resides in Costa Rica, a pharmacist (profesional responsable) who signs the filing, and an authorized importer (droguería) designated in the registration."
+    a: "The RTCA defines the holder as the person or company that owns the product and sets no residence rule for the holder. The residence rule applies to the legal representative. The holder still needs people on the ground: a legal representative who resides in Costa Rica, a pharmacist (profesional responsable) who signs the filing, and an authorized importer (droguería) designated in the registration."
   - q: "How long does registration take?"
-    a: "The Regístrelo decree sets legal maximum terms: up to 99 business days for a multisource (generic) medicine, and up to eight months for chemical innovators, biologics and generics that must show therapeutic equivalence. The Ministry itself reported a backlog of several hundred pending files in 2025, so ask us for a current estimate for your product."
+    a: "The Regístrelo decree sets legal maximum terms: up to 99 business days for a multisource (generic) medicine, and up to eight months for chemical innovators, for new registrations and renewals of biologics, and for new registrations and renewals of generics that must show therapeutic equivalence. The Ministry itself reported a backlog of 703 and 1,462 files (chemical synthesis and biological products) as of June 2025, so ask us for a current estimate for your product."
   - q: "Is there a faster route for products approved by the FDA, EMA or other strong regulators?"
     a: "Yes. Ministerial Resolution MS-DM-3979-2025 gives an expedited review to medicines registered by a WHO Listed Authority with all functions for that product type, with a target of six calendar months. The applicant must send a manifestation of interest signed by the holder or its legal representative. A separate decree, 39433-S, lets the Ministry rely on clinical evaluations made by reference authorities."
   - q: "How much does it cost?"
@@ -76,7 +76,7 @@ related:
 | Who can hold it | The person or company that owns the product, with a legal representative residing in Costa Rica and a pharmacist (profesional responsable)<sup><a href="#source-1">1</a></sup> |
 | Language | Spanish, or with an official translation<sup><a href="#source-1">1</a>, <a href="#source-3">3</a></sup> |
 | Official fee | USD 500 or its equivalent in colones<sup><a href="#source-4">4</a></sup> |
-| Legal maximum review time | 99 business days for multisource medicines; 8 months for chemical innovators, biologics and generics that need therapeutic equivalence<sup><a href="#source-3">3</a></sup> |
+| Legal maximum review time | 99 business days for multisource medicines; 8 months for chemical innovators, and for new registrations and renewals of biologics and of generics that need therapeutic equivalence<sup><a href="#source-3">3</a></sup> |
 | Fast track | Six calendar months for medicines registered by a WHO Listed Authority<sup><a href="#source-6">6</a></sup> |
 
 ## Who regulates medicines in Costa Rica
@@ -109,7 +109,7 @@ Costa Rica adds two practical requirements:
 - **An authorized importer.** Imports must be handled by an importer authorized by the holder and designated in the registration process. The importer must be a droguería (pharmaceutical wholesaler) authorized by the Ministry.<sup><a href="#source-2">2</a></sup>
 - **A Costa Rican digital signature.** Every legal act in Regístrelo must be signed with a certified digital signature issued under Costa Rica's digital signature law, and only registered users with a digital certificate can file.<sup><a href="#source-3">3</a></sup>
 
-In practice, this means a foreign company can own the registration, but it needs a local team: a legal representative, a profesional responsable and an importer. We can act as that local team. Ask us how we set it up.
+The RTCA sets no residence rule for the holder; the residence rule applies to the legal representative. So, as we read these rules, a foreign company can own the registration, but it needs a local team: a legal representative, a profesional responsable and an importer. We can act as that local team. Ask us how we set it up.
 
 ## Step by step
 
@@ -123,7 +123,7 @@ In practice, this means a foreign company can own the registration, but it needs
 
 ## Documents from the foreign manufacturer
 
-Section 7 of RTCA 11.03.59:18 lists what a registration file must contain:<sup><a href="#source-1">1</a></sup>
+The main items that section 7 of RTCA 11.03.59:18 requires in a registration file are:<sup><a href="#source-1">1</a></sup>
 
 - Application signed and sealed by the profesional responsable.
 - Powers of attorney showing the legal and technical representation granted by the holder.
@@ -153,9 +153,9 @@ The RTCA says that if the same product is made in different subsidiaries or coun
 
 Costa Rica has several routes that use approvals from other regulators. None of them removes the need to file a dossier.
 
-**WHO Listed Authority fast track.** Ministerial Resolution MS-DM-3979-2025, in force since 19 August 2025, gives an expedited review to first registrations of medicines already registered by a WHO Listed Authority (WLA) that has all regulatory functions approved for that product type. It also covers later changes to those registrations. The Regístrelo filing must show the same country of origin and holder as the CPP issued by that authority. The Ministry must resolve registrations within **six calendar months** and changes within 45 calendar days. It does not apply to homeopathic medicines, radiopharmaceuticals or natural medicinal products. This resolution replaced MS-5917-2024.<sup><a href="#source-6">6</a></sup>
+**WHO Listed Authority fast track.** Ministerial Resolution MS-DM-3979-2025, in force since 19 August 2025, gives an expedited review to first registrations of medicines already registered by a WHO Listed Authority (WLA) that has all regulatory functions approved for that product type. It also covers later changes to registrations that were approved through this route, where the change has equivalent requirements in the RTCA. The Regístrelo filing must show the same country of origin and holder as the CPP issued by that authority. The Ministry must resolve registrations within **six calendar months** and changes within 45 calendar days. It does not apply to homeopathic medicines, radiopharmaceuticals or natural medicinal products. This resolution replaced MS-5917-2024.<sup><a href="#source-6">6</a></sup>
 
-**Recognition of clinical evaluations.** Decree 39433-S, amended in 2023, lets the Ministry recognize the evaluation of clinical and non clinical studies, bioequivalence or biosimilarity done by a reference authority. Reference authorities include WLAs, authorities at WHO maturity level 4, and authorities on WHO's transitional WLA list that are either long established (such as the FDA, EMA and EU national agencies, Health Canada, MHRA, PMDA, Swissmedic and TGA) or regional reference authorities for the Americas (ANMAT, ANVISA, CECMED, COFEPRIS, INVIMA and ISP). The reports must be the same as those approved, shown by a document from that authority or a sworn statement signed by the holder or its legal representative. When recognition applies to a chemical innovator, a biologic or a generic that needs therapeutic equivalence, the decree sets a term of 99 business days.<sup><a href="#source-5">5</a></sup>
+**Recognition of clinical evaluations.** Decree 39433-S, amended in 2023, lets the Ministry recognize the evaluation of clinical and non clinical studies, bioequivalence or biosimilarity done by a reference authority. Reference authorities include WLAs, authorities at WHO maturity level 4 (for medicines they registered after reaching that level), and authorities on WHO's transitional WLA list that are either long established (such as the FDA, EMA and EU national agencies, Health Canada, MHRA, PMDA, Swissmedic and TGA) or regional reference authorities for the Americas (ANMAT, ANVISA, CECMED, COFEPRIS, INVIMA and ISP). The reports must be the same as those approved, shown by a document from that authority or a sworn statement signed by the holder or its legal representative. When recognition applies to a chemical innovator, a biologic or a generic that needs therapeutic equivalence, the decree sets a term of 99 business days.<sup><a href="#source-5">5</a></sup>
 
 **CPP from a strict authority.** For the first registration of a product whose safety and efficacy are not documented in the official literature, the RTCA lets Costa Rica accept a CPP issued by a strict regulatory authority that approved the product, even if it is not the country of origin or of the holder.<sup><a href="#source-1">1</a></sup>
 
@@ -170,12 +170,12 @@ Decree 37988-S sets the maximum terms for the Ministry to approve or reject a me
 | Procedure | Legal maximum |
 |---|---|
 | New registration, multisource medicine | 99 business days |
-| New registration, chemical innovator, biologic, or generic that must show therapeutic equivalence | 8 months |
-| Renewal without changes (sworn statement) | 15 business days |
-| Renewal with changes, no clinical review | 44 business days |
-| Renewal with changes needing clinical review | 88 business days |
+| New registration of a chemical innovator; new registration or renewal of a biologic or of a generic that must show therapeutic equivalence | 8 months |
+| Renewal without changes (sworn statement), other medicines | 15 business days |
+| Renewal with changes, no clinical review, other medicines | 44 business days |
+| Renewal with changes needing clinical review, other medicines | 88 business days |
 
-These are legal maximums, not averages. In MS-DM-3979-2025 the Ministry itself said that, as of June 2025, several hundred medicine registration files were waiting for evaluation.<sup><a href="#source-6">6</a></sup> Ask us for a current estimate before you plan a launch.
+These are legal maximums, not averages. In MS-DM-3979-2025 the Ministry itself said that, as of June 2025, the backlog in the evaluation of medicine registration files was 703 and 1,462 (chemical synthesis and biological products).<sup><a href="#source-6">6</a></sup> Ask us for a current estimate before you plan a launch.
 
 ## Fees
 

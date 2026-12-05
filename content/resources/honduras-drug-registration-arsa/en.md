@@ -8,15 +8,15 @@ countries:
   - Honduras
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "Which authority registers medicines in Honduras?"
     a: "The Agencia de Regulación Sanitaria (ARSA). It was created in 2017 by Executive Decree PCM-032-2017 and ratified by Legislative Decree 7-2021, the Ley de la ARSA. ARSA grants, renews, modifies, suspends and cancels sanitary registrations."
   - q: "How long is a medicine registration valid in Honduras?"
-    a: "Five years. Article 65 of ARSA's Reglamento for pharmaceutical products sets the five year validity, in line with RTCA 11.03.59:18. A late renewal can be filed up to six months after expiry, with fees and sanctions; after that the product needs a new registration."
+    a: "Five years. Article 65 of ARSA's Reglamento for pharmaceutical products sets the five year validity, in line with RTCA 11.03.59:18. On late renewal the two texts differ: the Reglamento allows a late renewal up to six months after expiry, with fees and sanctions, while the RTCA says an expired registration must be filed as new and the product cannot be sold while it is expired. Renew before expiry."
   - q: "Can a foreign manufacturer be the registration holder?"
-    a: "The application asks for the name and country of the holder, so the holder can be a company abroad. The filing is made by a Honduran pharmacist (profesional responsable) empowered by the holder, any legal representative must reside in Honduras, and the holder stays responsible for the product."
+    a: "The application asks for the name and country of the holder, which suggests the holder can be a company abroad. The filing is made by a pharmacist (profesional responsable) empowered by the holder, any legal representative must reside in Honduras, and the holder stays responsible for the product."
   - q: "Is there a faster route for products approved by the FDA, the EMA or another reference agency?"
     a: "ARSA published a reliance regulation in La Gaceta on 26 January 2026 that lets it rely on decisions of reference authorities it recognizes. ARSA still has to issue its annual list of authorities and the operating procedures, and we did not find that list published. Ask us how the route is working today."
   - q: "How much does registration cost?"
@@ -68,10 +68,10 @@ related:
 | Authority | Agencia de Regulación Sanitaria (ARSA)<sup><a href="#source-3">3</a></sup> |
 | Legal basis | Reglamento for pharmaceutical products (Acuerdo 0418-ARSA-2023) and RTCA 11.03.59:18<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
 | Validity | Five years, renewable<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
-| Who can hold it | The owner of the product, which can be based abroad, acting through a Honduran pharmacist (profesional responsable)<sup><a href="#source-1">1</a></sup> |
+| Who can hold it | The owner of the product, which the application suggests can be based abroad, acting through a pharmacist (profesional responsable)<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
 | Language | Spanish, or with a translation<sup><a href="#source-2">2</a></sup> |
 | Official fee | From L 3,496.29 for a chemically synthesized medicine filed online, per ARSA's calculator<sup><a href="#source-4">4</a></sup> |
-| Resolution period | 30, 60, 90 or 120 business days, chosen and paid for by the applicant<sup><a href="#source-4">4</a>, <a href="#source-5">5</a></sup> |
+| Resolution period | 30, 60, 90 or 120 business days, requested and paid for by the applicant; the shorter periods are extraordinary and subject to ARSA's availability<sup><a href="#source-4">4</a>, <a href="#source-5">5</a></sup> |
 
 ## Who regulates medicines in Honduras
 
@@ -92,9 +92,9 @@ ARSA's Reglamento also lists FDA guidance, EMA guidelines, ICH guidelines and WH
 
 ## Who can hold the registration
 
-ARSA's Reglamento defines the people involved:<sup><a href="#source-1">1</a></sup>
+ARSA's Reglamento and the RTCA define the people involved:<sup><a href="#source-1">1</a></sup>
 
-- **Holder (titular):** the owner of the product. The application asks for the "name and country of the holder", so the holder can be a foreign company. The holder is responsible for everything that arises from the registration, and appointing a legal representative does not remove that responsibility.
+- **Holder (titular):** the RTCA defines it as the owner of the product.<sup><a href="#source-2">2</a></sup> ARSA's application asks for the "name and country of the holder", which suggests the holder can be a foreign company. The holder is responsible for everything that arises from the registration, and appointing a legal representative does not remove that responsibility.
 - **Profesional responsable:** a pharmacist or chemist-pharmacist responsible for the authorization before ARSA, authorized by the holder or its legal representative through a power of attorney (poder).
 - **Legal representative (representante legal):** a natural or legal person residing in Honduras, authorized by the holder through a legalized power of attorney to answer to ARSA.
 
@@ -112,7 +112,7 @@ The RTCA uses the same three roles.<sup><a href="#source-2">2</a></sup> The appl
 
 ## Documents from the foreign manufacturer
 
-Section 7 of RTCA 11.03.59:18 lists the technical file:<sup><a href="#source-2">2</a></sup>
+The main items that section 7 of RTCA 11.03.59:18 requires in the technical file are:<sup><a href="#source-2">2</a></sup>
 
 - Application signed and sealed by the profesional responsable, and the powers of attorney from the holder.
 - WHO-type Certificate of Pharmaceutical Product (CPP). If it is not issued, a Certificate of Free Sale plus a GMP certificate for each site involved.
@@ -139,7 +139,7 @@ ARSA's Reglamento requires a separate registration for each country or manufactu
 
 ## Mutual recognition for Central American products
 
-A medicine registered in another Central American State Party can be recognized in Honduras under Annex II of Resolution 446-2021.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> ARSA's requirements include a legalized power of representation to a person in Honduras, the legalized CPP and GMP certificate, and a Certificate of Free Sale apostilled and translated where it applies.<sup><a href="#source-1">1</a></sup> When the sales category in the country of origin differs from Honduras, the CPP and the labels must show the Honduran category, and the holder signs a note confirming that is the only difference.<sup><a href="#source-6">6</a></sup> ARSA's calculator lists L 41,955.48 for a recognition of a chemically synthesized medicine.<sup><a href="#source-4">4</a></sup>
+A medicine registered in another Central American State Party can be recognized in Honduras under Annex II of Resolution 446-2021.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> ARSA's requirements include a legalized power of representation to a person in Honduras, the legalized CPP and GMP certificate, and a Certificate of Free Sale apostilled and translated where it applies.<sup><a href="#source-1">1</a></sup> When the sales category in the country of origin differs from Honduras, the CPP and the labels must show the Honduran category, and the holder signs a note confirming that is the only difference.<sup><a href="#source-6">6</a></sup> ARSA's calculator lists L 41,955.48 for a recognition of a chemically synthesized medicine, tied to an 8 day resolution period, and shows no other period for recognition.<sup><a href="#source-4">4</a></sup>
 
 ## Reliance on reference authorities
 
@@ -161,10 +161,10 @@ ARSA's fee calculator lists these amounts in lempiras for a new registration or 
 | Human medicine, new molecule | L 111,881.28 | L 55,940.64 | L 27,970.32 | L 13,985.16 |
 | Biologics, biotechnological products, biosimilars | L 125,866.44 | L 83,910.96 | L 76,918.38 | L 69,925.80 |
 
-In person filing costs more for the shorter periods. For a chemically synthesized medicine the calculator lists L 20,977.74 for 30 days and L 3,496.29 for 120 days. A modification costs L 1,398.52 online.<sup><a href="#source-4">4</a></sup> Under Acuerdo 037-2020 you can pay the difference to have an application resolved in a shorter period.<sup><a href="#source-5">5</a></sup> Confirm the current amount with ARSA before paying.
+In person filing costs more for the shorter periods. For a chemically synthesized medicine the calculator lists L 20,977.74 for 30 days and L 3,496.29 for 120 days. A modification costs L 1,398.52 online.<sup><a href="#source-4">4</a></sup> Under Acuerdo 037-2020, ARSA may, at the applicant's request and subject to its availability, resolve an application in a shorter, extraordinary period if the applicant pays the difference.<sup><a href="#source-5">5</a></sup> Confirm the current amount with ARSA before paying.
 
 ## Validity and renewal
 
-The registration lasts five years.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> ARSA's Reglamento says the renewal must be requested at most six months before expiry. A late renewal can be filed up to six months after expiry, paying the renewal fee plus sanctions for each month without a valid registration. After that, the product needs a new registration.<sup><a href="#source-1">1</a></sup>
+The registration lasts five years.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> ARSA's Reglamento says the renewal must be requested at most six months before expiry. It also allows a late renewal up to six months after expiry, paying the renewal fee plus sanctions for each month without a valid registration; after that, the product needs a new registration.<sup><a href="#source-1">1</a></sup> The RTCA is stricter: once the registration has expired, a renewal is not accepted and the product must be filed as new. In the six months after expiry the authority keeps the original number, but the product cannot be sold during that time.<sup><a href="#source-2">2</a></sup> We did not confirm which of the two rules ARSA applies to medicines, so renew before expiry.
 
-A change of active ingredient, strength, dosage form, route of administration or an excipient that changes the nature of the product is treated as a new registration. Other changes, such as a change of holder, manufacturer, legal representative or profesional responsable, are filed as modifications.<sup><a href="#source-1">1</a></sup>
+Changes to a registered medicine follow Annex 1 of RTCA 11.03.59:18 on post registration changes.<sup><a href="#source-2">2</a></sup> ARSA's own list of modifications in Articles 78 to 80 of its Reglamento does not apply to products that have an RTCA, such as chemically synthesized medicines for human use.<sup><a href="#source-1">1</a></sup>
