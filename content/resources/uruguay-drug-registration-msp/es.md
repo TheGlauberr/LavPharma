@@ -8,17 +8,17 @@ countries:
   - Uruguay
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "¿El Decreto 521/984 sigue regulando el registro de medicamentos en Uruguay?"
     a: "No en materia de registro. El Decreto 324/999 dejó sin efecto el Título IV del Decreto 521/984, que era el capítulo de registro, y luego el Decreto 18/020 derogó el Decreto 324/999. Hoy los requisitos están en el Reglamento aprobado por el Decreto 18/020, que se aplica a los trámites ingresados desde su vigencia."
   - q: "¿Puede un fabricante extranjero ser titular del registro en Uruguay?"
-    a: "No de forma directa. La empresa solicitante debe estar habilitada por el MSP, y el importador debe ser representante exclusivo, para los productos que registra, de la empresa titular del registro en el país de origen. Además, el MSP solo autoriza transferir un registro a otro laboratorio de plaza habilitado."
+    a: "No de forma directa. La empresa solicitante debe estar habilitada por el MSP, y el importador debe ser representante exclusivo, para los productos que registra, de la empresa titular del registro en el país de origen. Además, el trámite del MSP para transferir un registro es a otro laboratorio de plaza habilitado."
   - q: "¿Cuánto dura un registro de medicamento en Uruguay?"
     a: "Cinco años desde su aprobación. La renovación debe pedirse antes del vencimiento, con una antelación máxima de 90 días. Si no se solicita en tiempo y forma, el registro se da de baja."
   - q: "¿Cuánto tarda el registro?"
-    a: "El reglamento no fija un plazo total. Las solicitudes se evalúan por orden de ingreso. Si el MSP pide aclaraciones, hay 30 días corridos para responder, hasta tres veces, y el MSP tiene hasta 120 días corridos para analizar cada respuesta. Existe un trámite urgente opcional de hasta 40 días hábiles para ciertos medicamentos intercambiables."
+    a: "El reglamento no fija un plazo total. Las solicitudes se evalúan por orden de ingreso. Si el MSP pide aclaraciones, hay 30 días corridos para responder, hasta tres veces, y el MSP tiene hasta 120 días corridos para analizar cada respuesta. Existe un trámite urgente opcional de hasta 40 días hábiles para ciertos medicamentos intercambiables. La misma ordenanza menciona un trámite urgente general anterior, pero no confirmamos que siga vigente."
   - q: "¿Cuánto cuesta?"
     a: "La página oficial del trámite indica 30 UR más 5 UR por principio activo para una solicitud de registro nuevo. La UR (Unidad Reajustable) es una unidad indexada, por lo que el monto en pesos cambia con el tiempo. Consúltenos por la cifra vigente."
   - q: "¿Los documentos deben estar en español?"
@@ -36,11 +36,11 @@ sources:
     publisher: "Ministerio de Salud Pública, gub.uy"
     url: "https://www.gub.uy/tramites/ingreso-solicitud-registro-especialidad-farmaceutica"
     accessed: "2026-11-28"
-  - title: "IN-13221-002 Instructivo para Ingreso de Solicitud de Registro de Especialidad Farmacéutica, versión 3"
+  - title: "IN-13221-002 Instructivo para Ingreso de Solicitud de Registro de Especialidad Farmacéutica, versión 3 (archivo rotulado como propuesta en la página del MSP)"
     publisher: "Ministerio de Salud Pública, Departamento de Medicamentos"
     url: "https://www.gub.uy/tramites/sites/catalogo-tramites/files/2025-05/IN-13221-002%20Instructivo%20para%20Ingreso%20de%20Solicitud%20de%20Registro%20de%20Especialidad%20Farmac%C3%A9utica%20propuesta%20Versi%C3%B3n%203.pdf"
     accessed: "2026-11-28"
-  - title: "FO-13221-024 Lista de verificación para solicitud de registro, versión 3"
+  - title: "FO-13221-024 Lista de verificación para solicitud de registro, versión 3 (archivo rotulado como propuesta en la página del MSP)"
     publisher: "Ministerio de Salud Pública, Departamento de Medicamentos"
     url: "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2025-05/FO-13221-024%20Lista%20verificaci%C3%B3n%20para%20solicitud%20de%20registro%20propuesta%20Versi%C3%B3n%203.docx"
     accessed: "2026-11-28"
@@ -68,7 +68,7 @@ related:
 
 | Tema | Detalle |
 |---|---|
-| Autoridad | Departamento de Medicamentos, División Evaluación Sanitaria, Dirección General de la Salud, Ministerio de Salud Pública (MSP)<sup><a href="#source-2">2</a></sup> |
+| Autoridad | Departamento de Medicamentos, División Evaluación Sanitaria, Dirección General de la Salud, Ministerio de Salud Pública (MSP), o el órgano que lo sustituya<sup><a href="#source-2">2</a></sup> |
 | Base legal | Decreto-Ley 15.443 y el Reglamento aprobado por el Decreto 18/020<sup><a href="#source-1">1</a>, <a href="#source-2">2</a>, <a href="#source-3">3</a></sup> |
 | Vigencia | Cinco años desde la aprobación, renovable<sup><a href="#source-2">2</a></sup> |
 | Quién puede ser titular | Una empresa habilitada por el MSP; el importador debe ser representante exclusivo del dueño del producto<sup><a href="#source-2">2</a></sup> |
@@ -90,7 +90,7 @@ Muchas guías todavía citan el Decreto 521/984. Ese decreto reglamentó el Decr
 Las normas vigentes son:
 
 1. **Reglamento para el registro, producción, exportación, importación y comercialización de medicamentos de uso humano**, aprobado por el Decreto 18/020. Fija los requisitos generales de registro para todos los medicamentos de uso humano. Normas específicas agregan requisitos para productos como intercambiables, biotecnológicos, biológicos, homeopáticos, fitoterápicos y vacunas.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> Entró en vigencia a los 90 días de su publicación y se aplica a los trámites nuevos.<sup><a href="#source-2">2</a></sup>
-2. **Decretos por tipo de producto**, como el Decreto 38/015 para medicamentos biotecnológicos y el Decreto 403/016 para fitoterápicos, que el MSP incluye en el marco normativo del trámite.<sup><a href="#source-3">3</a></sup>
+2. **Decretos por tipo de producto**, como el Decreto 38/015 y el Decreto 403/016, que el MSP incluye en el marco normativo del trámite.<sup><a href="#source-3">3</a></sup>
 3. **Normas de bioequivalencia.** La lista de verificación del MSP pide estudios de equivalencia biofarmacéutica para productos con principios activos del Anexo III del Decreto 12/007 y la Ordenanza 672/016, y para productos no orales y no parenterales de absorción sistémica, como los parches.<sup><a href="#source-5">5</a></sup>
 
 El Decreto 18/020 mantuvo la internalización de la Resolución GMC 23/95 del Mercosur.<sup><a href="#source-1">1</a></sup> Esa resolución trata el registro de productos registrados y elaborados en un Estado Parte del Mercosur que son similares a productos ya registrados en el Estado receptor.<sup><a href="#source-9">9</a></sup> Solo interesa a productos fabricados en un país del Mercosur.
@@ -147,7 +147,7 @@ El reglamento no prevé una vía de registro por confianza (reliance) propiament
 
 - **Indicaciones terapéuticas.** El MSP puede reconocer indicaciones aprobadas, mediante la evaluación de estudios clínicos, por autoridades de países miembros de ICH o por autoridades nacionales reconocidas por OPS/OMS como de referencia regional.<sup><a href="#source-2">2</a></sup>
 - **GMP.** Un certificado GMP de esas mismas autoridades evita la inspección de la planta por el MSP.<sup><a href="#source-2">2</a></sup>
-- **Trámite urgente para intercambiables.** La Ordenanza 366/2024 permite pagar 200 UR por un "Trámite Urgente" con evaluación en un plazo máximo de 40 días hábiles. Se aplica a medicamentos con principios activos del Anexo III del Decreto 12/007 y la Ordenanza 672/016 que requieren bioequivalencia in vivo y que cuentan con CPP de la FDA, de un país de la Unión Europea, de ANVISA o de ANMAT si son importados, o están precalificados por la OMS. El MSP puede excluir productos que no pueda evaluar en 40 días, y el plazo se suspende mientras el solicitante deba documentación.<sup><a href="#source-7">7</a></sup>
+- **Trámite urgente para intercambiables.** La Ordenanza 366/2024 permite pagar 200 UR por un "Trámite Urgente" con evaluación en un plazo máximo de 40 días hábiles, para solicitudes de registro y de modificación. La solicitud se presenta y paga primero como trámite común, luego se pide la evaluación urgente, y las 200 UR se pagan una vez que el Departamento de Medicamentos la acepta. Se aplica a medicamentos con principios activos del Anexo III del Decreto 12/007 y la Ordenanza 672/016 que requieren bioequivalencia in vivo y que cuentan con CPP de la FDA, de un país de la Unión Europea, de ANVISA o de ANMAT si son importados, o están precalificados por la OMS. El MSP puede excluir productos que no pueda evaluar en 40 días, y el plazo se suspende mientras el solicitante deba documentación.<sup><a href="#source-7">7</a></sup> La misma ordenanza recuerda un trámite urgente general anterior, creado por las Ordenanzas 126/2019 y 885/2019, de UR 50 para solicitudes de registro y modificaciones de todos los productos, con evaluación en 10 días. No confirmamos que ese trámite general siga vigente.<sup><a href="#source-7">7</a></sup>
 
 ## Fabricantes alternos
 

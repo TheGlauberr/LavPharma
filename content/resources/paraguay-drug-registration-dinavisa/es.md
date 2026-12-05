@@ -8,17 +8,17 @@ countries:
   - Paraguay
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "¿Quién registra los medicamentos en Paraguay?"
-    a: "La Dirección Nacional de Vigilancia Sanitaria (DINAVISA). La Ley 6788/2021 la constituyó como persona jurídica de derecho público con autonomía administrativa y le asignó la función de evaluar, autorizar y registrar los medicamentos de uso humano. El Decreto 2479 de 2024 confirma que DINAVISA otorga los certificados de registro sanitario."
+    a: "La Dirección Nacional de Vigilancia Sanitaria (DINAVISA). La Ley 6788/2021, en su texto original, la constituyó como persona jurídica de derecho público con autonomía administrativa y le asignó la función de evaluar, autorizar y registrar los medicamentos de uso humano. La Ley 7361 de 2024 modificó después varios de sus artículos. El Decreto 2479 de 2024 confirma que DINAVISA otorga los certificados de registro sanitario."
   - q: "¿Puede un fabricante extranjero presentar el trámite directamente ante DINAVISA?"
     a: "En la práctica, no. La Ley 1119/97 dice que los medicamentos se inscriben a solicitud de los fabricantes y representantes, y el instructivo de DINAVISA indica como solicitante de un producto importado a una importadora habilitada, con certificado de buenas prácticas de almacenamiento y distribución y poder de representación. Los representantes e importadores deben además contar con un regente farmacéutico."
   - q: "¿Cuánto dura un registro sanitario en Paraguay?"
     a: "Cinco años. La Ley 1119/97 (Art. 14) fija cinco años, renovables si no existen razones sanitarias en contra, y el Decreto 2479 de 2024 establece que el certificado se renueva cada cinco años y mantiene su numeración original. El registro que no se renueva en tiempo y forma caduca de pleno derecho."
   - q: "¿Existe una vía más rápida para productos aprobados por autoridades estrictas?"
-    a: "Las listas de requisitos de DINAVISA permiten que el registro en un país de su listado de referencia reemplace parte de la evidencia de BPF, y piden al solicitante indicar la autoridad de referencia y su número de autorización. Por separado, el procedimiento abreviado se aplica solo a medicamentos esenciales de la lista de la OMS. Ninguno de estos documentos publica un plazo de evaluación más corto."
+    a: "Las listas de requisitos de DINAVISA permiten que el registro en un país de su listado de referencia reemplace parte de la evidencia de BPF, y piden al solicitante indicar la autoridad de referencia y su número de autorización. Por separado, el procedimiento abreviado de DINAVISA para medicamentos de síntesis se aplica solo a medicamentos esenciales de la lista de la OMS, aunque el Decreto 2479 también permite abreviar el trámite para medicamentos de venta libre y para medicamentos ya conocidos. Ninguno de estos documentos publica un plazo de evaluación más corto."
   - q: "¿Cuánto tarda el registro?"
     a: "El Decreto 2479 de 2024 deja los plazos de evaluación a DINAVISA, y no los encontramos publicados. Lo que sí está publicado: puede haber hasta tres evaluaciones técnicas, y el solicitante tiene 90 días hábiles para subsanar observaciones, con una prórroga posible de hasta 60 días hábiles. Consúltenos para una estimación actual."
   - q: "¿Cuánto cuesta?"
@@ -52,6 +52,10 @@ sources:
     publisher: "Dirección Nacional de Vigilancia Sanitaria (DINAVISA)"
     url: "https://dinavisa.gov.py/wp-content/uploads/2026/07/ARANCELES-DINAVISA-2026-2027.pdf"
     accessed: "2026-11-28"
+  - title: "Facultades, deberes, funciones y/o atribuciones establecidas en la Ley N° 6788/2021 (aviso de DINAVISA sobre la Ley 7361/2024)"
+    publisher: "Dirección Nacional de Vigilancia Sanitaria (DINAVISA)"
+    url: "https://dinavisa.gov.py/wp-content/uploads/2025/05/Punto-B.pdf"
+    accessed: "2026-12-04"
 related:
   - what-is-a-registration-holder
 ---
@@ -64,7 +68,7 @@ related:
 | Base legal | Ley 6788/2021, Ley 1119/97, Decreto 2479 de 2024 y resoluciones de DINAVISA<sup><a href="#source-1">1</a>, <a href="#source-2">2</a>, <a href="#source-3">3</a>, <a href="#source-4">4</a></sup> |
 | Vigencia | Cinco años, renovable<sup><a href="#source-2">2</a>, <a href="#source-3">3</a></sup> |
 | Quién presenta | Un fabricante o representante paraguayo; para importados, una importadora habilitada con poder de representación y regente farmacéutico<sup><a href="#source-2">2</a>, <a href="#source-4">4</a></sup> |
-| Vías | Procedimiento ordinario (innovadores y medicamentos no esenciales) y procedimiento abreviado (medicamentos esenciales de la OMS)<sup><a href="#source-4">4</a></sup> |
+| Vías | Procedimiento ordinario (innovadores y medicamentos no esenciales) y procedimiento abreviado (medicamentos esenciales de la OMS, según la lista de requisitos de DINAVISA; el Decreto 2479 también menciona los de venta libre y los ya conocidos)<sup><a href="#source-3">3</a>, <a href="#source-4">4</a></sup> |
 | Idioma | Rótulos en castellano; poderes, contratos y CLV extranjeros traducidos por traductor público matriculado<sup><a href="#source-3">3</a>, <a href="#source-4">4</a></sup> |
 | Arancel oficial | 50 jornales mínimos para un producto extranjero, Gs. 5.853.850 en la tabla 2026 a 2027<sup><a href="#source-7">7</a></sup> |
 | Plazo de evaluación | No publicado oficialmente; consúltenos para una estimación actual |
@@ -80,7 +84,7 @@ Paraguay es miembro del Mercosur y no forma parte del sistema centroamericano de
 ## Las normas que aplican
 
 1. **Ley 1119/97 de productos para la salud y otros.** La fabricación, importación, comercialización y dispensación de especialidades farmacéuticas requiere autorización previa, y se prohíbe vender o entregar gratis productos no registrados (Art. 6). También fija la vigencia de cinco años (Art. 14).<sup><a href="#source-2">2</a></sup>
-2. **Ley 6788/2021**, que dio a DINAVISA su forma actual. Derogó los artículos 2, 12 y 31 de la Ley 1119/97, por lo que las guías antiguas que citan el artículo 12 sobre productos importados están desactualizadas.<sup><a href="#source-1">1</a></sup>
+2. **Ley 6788/2021**, que dio a DINAVISA su forma actual. Derogó los artículos 2, 12 y 31 de la Ley 1119/97, por lo que las guías antiguas que citan el artículo 12 sobre productos importados están desactualizadas.<sup><a href="#source-1">1</a></sup> La Ley 7361 de 2024 modificó los artículos 3, 5, 13, 17, 21, 27, 53, 54 y 55 de la Ley 6788.<sup><a href="#source-8">8</a></sup> Esta guía cita el texto original de 2021, y no leímos el texto modificado.
 3. **Decreto 2479 de 2024**, que reglamenta la Ley 1119/97 en materia de registro y renovación. Abrogó el anterior decreto de renovaciones 10.262/2012 y deja a DINAVISA los requisitos técnicos, los plazos de evaluación y el procedimiento de renovación.<sup><a href="#source-3">3</a></sup>
 4. **Resoluciones y listas de requisitos de DINAVISA.** Para medicamentos de síntesis, la Resolución DINAVISA 147/2025 establece el procedimiento ordinario y la Resolución 148/2025 el procedimiento abreviado.<sup><a href="#source-4">4</a></sup> Las listas publicadas INF-DGRS-001 e INF-DGRS-006 detallan los documentos.<sup><a href="#source-5">5</a>, <a href="#source-6">6</a></sup>
 
@@ -97,12 +101,12 @@ El instructivo de DINAVISA distingue dos figuras:<sup><a href="#source-4">4</a><
 
 Para un producto importado, el instructivo indica como solicitante a una **importadora**, con certificado vigente de buenas prácticas de almacenamiento y distribución (BPAyD) y poder de representación del titular del producto.<sup><a href="#source-4">4</a></sup> La ley exige que fabricantes, representantes, importadores y distribuidores cuenten con un **director técnico o regente** farmacéutico inscripto en el Ministerio.<sup><a href="#source-2">2</a></sup> Todos los documentos que se adjuntan al sistema deben llevar la firma digital del regente.<sup><a href="#source-4">4</a></sup>
 
-Por eso un fabricante extranjero necesita una empresa paraguaya habilitada que presente y detente el registro. El registro puede transferirse después a un nuevo titular que cumpla los requisitos, con documentos legalizados y traducidos.<sup><a href="#source-3">3</a></sup>
+En la práctica, un fabricante extranjero necesita una empresa paraguaya habilitada que presente y detente el registro. El registro puede transferirse después a un nuevo titular que cumpla los requisitos, con documentos legalizados y traducidos.<sup><a href="#source-3">3</a></sup>
 
 ## Paso a paso
 
 1. **Elegir el titular local.** Designe una importadora o representante paraguayo habilitado, con regente, y otórguele poder de representación.<sup><a href="#source-2">2</a>, <a href="#source-4">4</a></sup>
-2. **Definir la vía.** El procedimiento abreviado se aplica solo a medicamentos esenciales de la Lista Modelo de la OMS. Los innovadores (nueva entidad química, asociación, potencia, forma farmacéutica, vía de administración o tipo de liberación) y los medicamentos no esenciales van por el procedimiento ordinario.<sup><a href="#source-4">4</a>, <a href="#source-6">6</a></sup>
+2. **Definir la vía.** El procedimiento abreviado de DINAVISA para medicamentos de síntesis (Resolución 148/2025) se aplica solo a medicamentos esenciales de la Lista Modelo de la OMS. El Decreto 2479 también permite abreviar el trámite para medicamentos de venta libre y para medicamentos ya conocidos y suficientemente experimentados en el ámbito nacional o internacional; consúltenos cómo lo aplica hoy DINAVISA. Los innovadores (nueva entidad química, asociación, potencia, forma farmacéutica, vía de administración o tipo de liberación) y los medicamentos no esenciales van por el procedimiento ordinario.<sup><a href="#source-4">4</a>, <a href="#source-6">6</a></sup>
 3. **Asegurar la marca.** La lista del procedimiento ordinario pide título de marca vigente, o solicitud de registro o renovación de marca con mesa de entrada en la DINAPI.<sup><a href="#source-5">5</a></sup>
 4. **Obtener la constancia de farmacovigilancia.** Ambas listas piden la constancia de implementación de buenas prácticas de farmacovigilancia (BPFV), o el formulario de solicitud con mesa de entrada ante DINAVISA.<sup><a href="#source-5">5</a>, <a href="#source-6">6</a></sup>
 5. **Reunir los documentos del fabricante** que se listan abajo, apostillados o legalizados y con las traducciones exigidas.

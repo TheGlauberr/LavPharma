@@ -6,6 +6,8 @@ Researched on 2026-11-28 from official sources only (IMPO consolidated texts and
 
 Key finding: Decreto 521/984 Title IV (registration) was repealed by Decreto 324/999 art. 22, and Decreto 324/999 was repealed by Decreto 18/020 art. 2 (except the internalization of GMC Res. 23/95). The current rule is the Reglamento annexed to Decreto 18/020, art. 4 amended by Decreto 380/023 (the added paragraph concerns medicines ordered by a court, not relevant here).
 
+Updated on 2026-12-04 after the Fable fact check (reviews/fable-uruguay-drug-registration-msp.md). Rows 36 to 41 cover the changed claims; their quotes are as given in the fact check. Row 35 ("only") stays as the original research note; the FAQ no longer uses "only".
+
 ## Claims
 
 | # | Claim | Source | Source text |
@@ -45,6 +47,12 @@ Key finding: Decreto 521/984 Title IV (registration) was repealed by Decreto 324
 | 33 | Renewal filed in person with original last registration certificate. | [6] 4.2 | "original del último Certificado de Registro de la Especialidad Farmacéutica emitido por el Departamento de Medicamentos." |
 | 34 | Urgent track: 200 UR, max 40 business days, Annex III interchangeables with in vivo BE and CPP from FDA, EU, ANVISA or ANMAT if imported, or WHO PQ; exclusions; clock stops. | [7] Resuelve | "Autorízase el cobro de la suma de UR 200 ... en carácter de "Trámite Urgente" ... para los cuales es requisito el registro como "Medicamento Intercambiable" con estudios de bioequivalencia (in vivo), y que cuenten con certificado de producto farmacéutico emitido por FDA, países integrantes de la Unión Europea, ANVISA o ANMAT en el caso de productos importados, así como medicamentos precalificados por OMS." / "...su evaluación se realice en un plazo máximo de 40 días hábiles." / "La omisión del solicitante en proporcionar la documentación requerida ... suspende el plazo" (scan, OCR) |
 | 35 | Transfer only to another licensed local laboratory; notarized document signed by both companies' technical directors and legal reps; no cost. | [8] | "...solicitar la autorización de transferencia del registro sanitario de la/s especialidad/es farmacéutica/s propia/s a otro laboratorio de plaza habilitado." / "...firmado por las Direcciones técnicas y representante legales de ambas empresas, con la certificación de firmas correspondiente" / "No tiene costo" |
+| 36 | Ordenanza 366/2024 recites an earlier general urgent track (UR 50, Ordenanzas 126/2019 and 885/2019, all products, 10 days); article says it was not confirmed as still offered. | [7] Resultando II (scan) | "por Ordenanza Ministerial N° 126, de 29 de enero de 2019 y su modificatoria N° 885, de 19 de julio de 2019, se dispuso autorizar el cobro de la suma de UR 50 ... en carácter de 'Trámite Urgente', para las solicitudes de registro y modificaciones a datos de registro de todos los productos, quedando exceptuados ... aquellos casos en que el Departamento de Medicamentos considere que la solicitud no pueda ser evaluada en el plazo de 10 días" |
+| 37 | 200 UR urgent track covers registration and change requests; filed and paid as a normal application first; 200 UR paid once accepted. | [7] (scan) | "A estos efectos deberá presentarse la solicitud de ingreso del trámite con carácter de trámite común ... previo pago del arancel correspondiente ... Una vez aprobado por el Departamento de Medicamentos la evaluación del trámite con carácter de 'Trámite Urgente', se deberá abonar el precio" |
+| 38 | FAQ no longer says "only": the MSP procedure is a transfer to another licensed local laboratory. | [8] | "solicitar la autorización de transferencia del registro sanitario ... a otro laboratorio de plaza habilitado." |
+| 39 | Instructivo and checklist files are labelled "propuesta Versión 3" on the MSP page; noted in the source titles. | [4], [5] file names | "... propuesta Versión 3" |
+| 40 | Authority: Reglamento wording "or the body that replaces it" added to Key facts. | [2] | "o el órgano que lo sustituya" (see row on the authority definition) |
+| 41 | Decretos 38/015 and 403/016: descriptions of what they cover removed (not in any quote); only the numbers, as listed by the MSP. | [3] | "Decreto Ley N° 15443 / Decreto N° 018/020 / Decreto N° 38/015 / Decreto N° 403/016" |
 
 ## Not verified, so not stated as fact
 

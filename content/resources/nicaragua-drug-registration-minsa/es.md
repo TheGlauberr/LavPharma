@@ -8,8 +8,8 @@ countries:
   - Nicaragua
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "¿Qué autoridad registra los medicamentos en Nicaragua?"
     a: "La Autoridad Nacional de Regulación Sanitaria (ANRS), creada por la Ley 1068 de 2021 como entidad adscrita al Ministerio de Salud (MINSA). Es sucesora de la antigua Dirección General de Regulación Sanitaria, y su Dirección de Farmacia tramita los registros de medicamentos."
@@ -18,7 +18,7 @@ faq:
   - q: "¿Un fabricante extranjero necesita una empresa local en Nicaragua?"
     a: "El titular puede ser el dueño extranjero del producto, pero actúa por medio de personas en Nicaragua. El RTCA y la ANRS definen al representante legal como una persona que reside en el país, la solicitud la elabora un profesional farmacéutico, y la guía de la ANRS pide licencia sanitaria vigente del establecimiento y poder de comercialización a favor del distribuidor."
   - q: "¿Cuánto tarda el registro?"
-    a: "La guía de usuario de la ANRS para medicamentos de uso humano indica aproximadamente 30 a 60 días hábiles. Tras un rechazo hay 20 días hábiles para subsanar. Después del registro, el primer lote importado se muestrea y analiza antes de que la ANRS emita la carta de liberación de comercialización."
+    a: "La guía de usuario de la ANRS para medicamentos de uso humano indica aproximadamente 30 a 60 días hábiles. Esa guía es de octubre de 2024, antes de que el trámite pasara a ser totalmente en línea en julio de 2025. Hay 15 días hábiles para corregir un rechazo en la preevaluación y 20 días hábiles tras un rechazo en la evaluación. Después del registro, el primer lote importado se muestrea y analiza antes de que la ANRS emita la carta de liberación de comercialización."
   - q: "¿Cuánto cuesta?"
     a: "El listado de pagos de la ANRS publicado en octubre de 2024 fija C$ 8,057.42 por el registro sanitario de un medicamento de uso humano extranjero y el mismo monto por su renovación. El reconocimiento mutuo cuesta C$ 3,629.34. Confirme el monto vigente antes de pagar."
   - q: "¿Los documentos deben estar en español?"
@@ -74,9 +74,9 @@ related:
 | Vigencia | Cinco años; el número de registro es perpetuo<sup><a href="#source-2">2</a>, <a href="#source-4">4</a></sup> |
 | Quién puede ser titular | La persona natural o jurídica propietaria del producto, por medio de un representante legal que resida en Nicaragua y un profesional responsable<sup><a href="#source-4">4</a>, <a href="#source-7">7</a></sup> |
 | Idioma | Español, o con su traducción<sup><a href="#source-5">5</a></sup> |
-| Presentación | En línea en el sistema Karplus, sin expediente en papel<sup><a href="#source-6">6</a></sup> |
+| Presentación | En línea en el sistema Karplus. La ANRS puede pedir el expediente en físico, que debe entregarse en 5 días hábiles<sup><a href="#source-6">6</a></sup> |
 | Arancel oficial | C$ 8,057.42 por medicamento de uso humano extranjero (registro nuevo o renovación)<sup><a href="#source-8">8</a></sup> |
-| Plazo | Aproximadamente 30 a 60 días hábiles, según la guía de usuario de la ANRS<sup><a href="#source-5">5</a></sup> |
+| Plazo | Aproximadamente 30 a 60 días hábiles, según la guía de usuario de la ANRS de octubre de 2024, anterior al trámite totalmente en línea<sup><a href="#source-5">5</a></sup> |
 
 ## Quién regula los medicamentos en Nicaragua
 
@@ -86,7 +86,7 @@ La ANRS aplica la Ley 292 y su Reglamento, y entre sus funciones está evaluar, 
 
 ## Normas aplicables
 
-1. **Ley 292, Ley de Medicamentos y Farmacias (1998).** Nadie puede fabricar, importar, distribuir ni comercializar medicamentos sin autorización previa y registro sanitario. El registro dura cinco años calendario y debe renovarse, y el número asignado es perpetuo. No se registran en Nicaragua productos que no estén registrados y certificados en el país donde se elaboraron.<sup><a href="#source-2">2</a></sup>
+1. **Ley 292, Ley de Medicamentos y Farmacias (1998).** Los puntos siguientes vienen del texto original de 1998; no leímos un texto consolidado con sus reformas. Nadie puede fabricar, importar, distribuir ni comercializar medicamentos sin autorización previa y registro sanitario. El registro dura cinco años calendario y debe renovarse, y el número asignado es perpetuo. No se registran en Nicaragua productos que no estén registrados y certificados en el país donde se elaboraron.<sup><a href="#source-2">2</a></sup>
 2. **Reglamento de la Ley 292 (Decreto 6-99).** Su texto consolidado, con las reformas hasta el 27 de septiembre de 2023, se publicó en La Gaceta el 9 de enero de 2024.<sup><a href="#source-3">3</a></sup>
 3. **RTCA 11.03.59:18**, el reglamento centroamericano de requisitos de registro de medicamentos de uso humano, aprobado por la Resolución COMIECO 446-2021 y vigente desde el **3 de enero de 2022**. Nicaragua lo publicó en La Gaceta No. 145 del 5 de agosto de 2021.<sup><a href="#source-4">4</a></sup> El RTCA deja el procedimiento administrativo a cada país.<sup><a href="#source-4">4</a></sup>
 4. **Resoluciones administrativas y guías de la ANRS**, que fijan el trámite en línea, los poderes y el listado de pagos.<sup><a href="#source-5">5</a>, <a href="#source-6">6</a>, <a href="#source-7">7</a>, <a href="#source-8">8</a></sup>
@@ -109,11 +109,11 @@ En la práctica, la guía de la ANRS pide como requisitos previos: usuario Karpl
 2. **Obtener el usuario Karplus** del profesional responsable ante la Dirección de Farmacia.<sup><a href="#source-5">5</a>, <a href="#source-6">6</a></sup>
 3. **Pagar el derecho de registro** en línea, en Banpro o en la Caja Central del MINSA, usando el código del concepto. Los recibos valen seis meses.<sup><a href="#source-8">8</a></sup>
 4. **Ingresar la solicitud en Karplus** con el pago, los datos del producto y los documentos en PDF. Desde el 14 de julio de 2025 el registro es totalmente en línea, salvo la entrega de la muestra cuando aplica.<sup><a href="#source-6">6</a></sup>
-5. **Preevaluación.** El departamento de registro tiene 2 días hábiles para preevaluar. Si rechaza, usted tiene 15 días hábiles para corregir.<sup><a href="#source-6">6</a></sup>
-6. **Entregar la muestra** dentro de los 3 días hábiles siguientes a la aprobación de la preevaluación, cuando el trámite la requiere.<sup><a href="#source-6">6</a></sup>
+5. **Preevaluación.** El departamento de registro tiene 2 días hábiles para preevaluar. Si rechaza, usted tiene 15 días hábiles para corregir. Un segundo rechazo, o no corregir a tiempo, cancela el trámite y hay que empezar de nuevo con otro pago.<sup><a href="#source-6">6</a></sup>
+6. **Entregar la muestra** dentro de los 3 días hábiles siguientes a la aprobación de la preevaluación, cuando el trámite la requiere. Si la muestra no se entrega a tiempo, se cancela el trámite.<sup><a href="#source-6">6</a></sup>
 7. **Evaluación.** Si hay no conformidades, usted tiene 20 días hábiles para subsanar; de lo contrario el sistema cancela el trámite y debe empezar de nuevo con otro pago.<sup><a href="#source-6">6</a></sup>
 8. **Recibir el certificado.** Una vez registrado, el certificado se emite en un máximo de 3 días hábiles y se retira en la ventanilla 4 de la Dirección de Farmacia.<sup><a href="#source-6">6</a></sup> La guía estima todo el procedimiento en aproximadamente 30 a 60 días hábiles.<sup><a href="#source-5">5</a></sup>
-9. **Análisis de primera importación.** Después del registro, el primer lote importado se analiza antes de venderse. La solicitud se hace en Karplus dentro de los 15 días hábiles posteriores a la nacionalización, la ANRS toma las muestras en el establecimiento en un máximo de 10 días hábiles, el producto queda retenido hasta tener resultados, y la carta de liberación de comercialización se emite en 3 días hábiles tras un resultado conforme. El regente entrega el certificado de análisis del lote, los estándares de referencia certificados y el recibo de pago.<sup><a href="#source-6">6</a></sup>
+9. **Análisis de primera importación.** Después del registro, el primer lote importado se analiza antes de venderse. La solicitud se hace en Karplus dentro de los 15 días hábiles posteriores a la nacionalización, la ANRS toma las muestras en el establecimiento en un máximo de 10 días hábiles, el producto queda retenido hasta tener resultados, y la carta de liberación de comercialización se emite en 3 días hábiles tras un resultado conforme. El regente entrega el certificado de análisis del lote, los estándares de referencia certificados y el recibo de pago. Si el resultado no es conforme, hay un máximo de 90 días hábiles para importar un nuevo lote, con un máximo de dos lotes adicionales al inicial.<sup><a href="#source-6">6</a></sup>
 
 ## Documentos del fabricante extranjero
 
@@ -143,9 +143,9 @@ Reglas generales para todo documento:<sup><a href="#source-4">4</a>, <a href="#s
 
 ## Particularidades de Nicaragua
 
-### Un registro por fabricante
+### Fabricación alterna
 
-Según el RTCA, un mismo producto fabricado en distintas filiales o países requiere un registro por país o laboratorio fabricante. La única excepción escrita en el RTCA es El Salvador.<sup><a href="#source-4">4</a></sup> Prevea un registro nicaragüense por sitio de fabricación, salvo que confirmemos otra cosa para su caso.
+Según el RTCA, un mismo producto fabricado en distintas filiales o países requiere un registro por país o laboratorio fabricante. La única excepción escrita en el RTCA es El Salvador.<sup><a href="#source-4">4</a></sup> La resolución de la ANRS sobre poderes de febrero de 2026 apunta en otra dirección: define la fabricación alterna como la fabricación de un mismo producto, con la misma fórmula, etiquetado, presentaciones, especificaciones y condiciones de fabricación, bajo el mismo titular en dos o más plantas, en el mismo o en distinto país, y dice que esos productos mantienen el mismo número de registro.<sup><a href="#source-7">7</a></sup> Los dos textos no coinciden, así que confirme cómo trata la ANRS una segunda planta de fabricación para su producto antes de planificar los registros.
 
 ### Reconocimiento y rutas de confianza
 
@@ -165,7 +165,7 @@ El listado de pagos de la ANRS anexo a la Circular ANRS-MLRG-0017-10-2024, que a
 | Renovación del reconocimiento mutuo | 3,629.24 |
 | Modificación o cambio posterior al registro | 3,629.24 |
 
-La autorización de un poder otorgado por un laboratorio extranjero titular del registro cuesta C$ 1,823.695 según la Resolución Ministerial 347-2023.<sup><a href="#source-9">9</a></sup> La Ley 292 dice que los aranceles de productos importados se pagan en córdobas con mantenimiento de valor.<sup><a href="#source-2">2</a></sup> Los pagos no tienen reversión, transferencia ni devolución, según la circular.<sup><a href="#source-8">8</a></sup> El análisis de control de calidad de la primera importación se paga aparte; no encontramos su monto para medicamentos en los listados publicados, así que pídanos una cotización actual.
+El listado de pagos de octubre de 2024 cobra C$ 1,814.62 por la autorización de cada poder otorgado por un titular extranjero: el poder al profesional responsable, el poder al representante legal y el poder de importación, distribución y comercialización al establecimiento son conceptos de pago separados.<sup><a href="#source-8">8</a></sup> La Resolución Ministerial 347-2023 indicaba C$ 1,823.695.<sup><a href="#source-9">9</a></sup> La Ley 292 dice que los aranceles de productos importados se pagan en córdobas con mantenimiento de valor.<sup><a href="#source-2">2</a></sup> Los pagos no tienen reversión, transferencia ni devolución, según la circular.<sup><a href="#source-8">8</a></sup> El análisis de control de calidad de la primera importación se paga aparte; no encontramos su monto para medicamentos en los listados publicados, así que pídanos una cotización actual.
 
 ### Vigencia y renovación
 

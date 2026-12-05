@@ -8,17 +8,17 @@ countries:
   - Paraguay
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "Who registers medicines in Paraguay?"
-    a: "The Dirección Nacional de Vigilancia Sanitaria (DINAVISA). Ley 6788/2021 made it a public law entity with administrative autonomy and gave it the function of evaluating, authorizing and registering medicines for human use. Decree 2479 of 2024 confirms that DINAVISA issues the registration certificates."
+    a: "The Dirección Nacional de Vigilancia Sanitaria (DINAVISA). Ley 6788/2021, in its original text, made it a public law entity with administrative autonomy and gave it the function of evaluating, authorizing and registering medicines for human use. Ley 7361 of 2024 later amended several of its articles. Decree 2479 of 2024 confirms that DINAVISA issues the registration certificates."
   - q: "Can a foreign manufacturer file directly with DINAVISA?"
     a: "In practice, no. Ley 1119/97 says medicines are registered at the request of manufacturers and representatives, and DINAVISA's instructions list a licensed importer, with a good storage and distribution certificate and a power of attorney, as the applicant for an imported product. Importers and representatives must also have a regent pharmacist."
   - q: "How long is a registration valid in Paraguay?"
     a: "Five years. Ley 1119/97 (Art. 14) sets five years, renewable if there are no health reasons against it, and Decree 2479 of 2024 says the certificate is renewed every five years and keeps its original number. A registration that is not renewed in time lapses automatically."
   - q: "Is there a faster route for products approved by strict regulators?"
-    a: "DINAVISA's checklists let a registration from a country on its reference list replace some GMP evidence, and they ask the applicant to name the reference authority and its marketing authorization number. Separately, the abbreviated procedure applies only to essential medicines on the WHO list. Neither document publishes a shorter review time."
+    a: "DINAVISA's checklists let a registration from a country on its reference list replace some GMP evidence, and they ask the applicant to name the reference authority and its marketing authorization number. Separately, DINAVISA's abbreviated procedure for synthetic medicines applies only to essential medicines on the WHO list, although Decree 2479 also allows abbreviated treatment for over the counter medicines and for well known medicines. Neither document publishes a shorter review time."
   - q: "How long does registration take?"
     a: "Decree 2479 of 2024 leaves the review timelines to DINAVISA, and we did not find them published. What is published: there can be up to three technical reviews, and the applicant has 90 business days to answer observations, with one possible extension of up to 60 business days. Ask us for a current estimate."
   - q: "How much does it cost?"
@@ -52,6 +52,10 @@ sources:
     publisher: "Dirección Nacional de Vigilancia Sanitaria (DINAVISA)"
     url: "https://dinavisa.gov.py/wp-content/uploads/2026/07/ARANCELES-DINAVISA-2026-2027.pdf"
     accessed: "2026-11-28"
+  - title: "Facultades, deberes, funciones y/o atribuciones establecidas en la Ley N° 6788/2021 (DINAVISA notice on Ley 7361/2024)"
+    publisher: "Dirección Nacional de Vigilancia Sanitaria (DINAVISA)"
+    url: "https://dinavisa.gov.py/wp-content/uploads/2025/05/Punto-B.pdf"
+    accessed: "2026-12-04"
 related:
   - what-is-a-registration-holder
 ---
@@ -64,7 +68,7 @@ related:
 | Legal basis | Ley 6788/2021, Ley 1119/97, Decree 2479 of 2024 and DINAVISA resolutions<sup><a href="#source-1">1</a>, <a href="#source-2">2</a>, <a href="#source-3">3</a>, <a href="#source-4">4</a></sup> |
 | Validity | Five years, renewable<sup><a href="#source-2">2</a>, <a href="#source-3">3</a></sup> |
 | Who files | A Paraguayan manufacturer or representative; for imports, a licensed importer with a power of attorney and a regent pharmacist<sup><a href="#source-2">2</a>, <a href="#source-4">4</a></sup> |
-| Routes | Ordinary procedure (innovators and non essential medicines) and abbreviated procedure (WHO essential medicines)<sup><a href="#source-4">4</a></sup> |
+| Routes | Ordinary procedure (innovators and non essential medicines) and abbreviated procedure (WHO essential medicines, per DINAVISA's checklist; Decree 2479 also lists over the counter and well known medicines)<sup><a href="#source-3">3</a>, <a href="#source-4">4</a></sup> |
 | Language | Labels in Spanish; foreign powers, contracts and free sale certificates translated by a sworn public translator<sup><a href="#source-3">3</a>, <a href="#source-4">4</a></sup> |
 | Official fee | 50 minimum daily wages for a foreign product, Gs. 5,853,850 in the 2026 to 2027 table<sup><a href="#source-7">7</a></sup> |
 | Review time | Not officially published; ask us for a current estimate |
@@ -80,7 +84,7 @@ Paraguay is a Mercosur member and is not part of the Central American RTCA syste
 ## The rules that apply
 
 1. **Ley 1119/97 de productos para la salud y otros.** Manufacturing, importing, selling and dispensing a pharmaceutical specialty needs prior authorization, and selling or giving away unregistered products is prohibited (Art. 6). It also sets the five year validity (Art. 14).<sup><a href="#source-2">2</a></sup>
-2. **Ley 6788/2021**, which created DINAVISA in its current form. It repealed Articles 2, 12 and 31 of Ley 1119/97, so older guides that quote Article 12 on imported products are out of date.<sup><a href="#source-1">1</a></sup>
+2. **Ley 6788/2021**, which created DINAVISA in its current form. It repealed Articles 2, 12 and 31 of Ley 1119/97, so older guides that quote Article 12 on imported products are out of date.<sup><a href="#source-1">1</a></sup> Ley 7361 of 2024 amended Articles 3, 5, 13, 17, 21, 27, 53, 54 and 55 of Ley 6788.<sup><a href="#source-8">8</a></sup> This guide quotes the original 2021 text, and we did not read the amended text.
 3. **Decree 2479 of 2024**, which regulates Ley 1119/97 on registration and renewal. It repealed the earlier renewal decree 10.262/2012 and leaves the technical requirements, review timelines and renewal procedure to DINAVISA.<sup><a href="#source-3">3</a></sup>
 4. **DINAVISA resolutions and checklists.** For synthetic (chemical) medicines, DINAVISA Resolution 147/2025 sets the ordinary procedure and Resolution 148/2025 the abbreviated procedure.<sup><a href="#source-4">4</a></sup> The published checklists INF-DGRS-001 and INF-DGRS-006 list the documents.<sup><a href="#source-5">5</a>, <a href="#source-6">6</a></sup>
 
@@ -97,12 +101,12 @@ DINAVISA's instructions separate two roles:<sup><a href="#source-4">4</a></sup>
 
 For an imported product, the instructions list an **importer** as the applicant, with a valid certificate of good storage and distribution practices (BPAyD) and a power of attorney from the product owner.<sup><a href="#source-4">4</a></sup> The law requires manufacturers, representatives, importers and distributors to have a **technical director or regent pharmacist** registered with the Ministry.<sup><a href="#source-2">2</a></sup> Every document uploaded to the system must carry the regent's digital signature.<sup><a href="#source-4">4</a></sup>
 
-So a foreign manufacturer needs a licensed Paraguayan company to file and hold the registration for it. The registration can later be transferred to a new holder that meets the requirements, with legalized and translated documents.<sup><a href="#source-3">3</a></sup>
+In practice, a foreign manufacturer needs a licensed Paraguayan company to file and hold the registration for it. The registration can later be transferred to a new holder that meets the requirements, with legalized and translated documents.<sup><a href="#source-3">3</a></sup>
 
 ## Step by step
 
 1. **Choose the local holder.** Appoint a licensed Paraguayan importer or representative with a regent pharmacist, and grant it a power of attorney.<sup><a href="#source-2">2</a>, <a href="#source-4">4</a></sup>
-2. **Pick the route.** The abbreviated procedure applies only to essential medicines on the WHO Model List. Innovators (new chemical entity, new association, strength, dosage form, route or release type) and non essential medicines go through the ordinary procedure.<sup><a href="#source-4">4</a>, <a href="#source-6">6</a></sup>
+2. **Pick the route.** DINAVISA's abbreviated procedure for synthetic medicines (Resolution 148/2025) applies only to essential medicines on the WHO Model List. Decree 2479 also allows abbreviated treatment for over the counter medicines and for well known medicines with enough experience nationally or internationally; ask us how DINAVISA applies that today. Innovators (new chemical entity, new association, strength, dosage form, route or release type) and non essential medicines go through the ordinary procedure.<sup><a href="#source-4">4</a>, <a href="#source-6">6</a></sup>
 3. **Secure the brand.** The ordinary checklist asks for a valid trademark title, or a trademark application or renewal filed with DINAPI, the national intellectual property office.<sup><a href="#source-5">5</a></sup>
 4. **Get the pharmacovigilance certificate.** Both checklists ask for a certificate of implementation of good pharmacovigilance practices (BPFV), or the request for it filed with DINAVISA.<sup><a href="#source-5">5</a>, <a href="#source-6">6</a></sup>
 5. **Collect the manufacturer's documents** listed below, apostilled or legalized, with the required translations.

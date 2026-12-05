@@ -9,6 +9,8 @@ Notes on the sources:
 - The Gaceta Oficial site itself (gacetaoficial.gob.pa) blocks automated access, so all decree texts were read from the copies posted by MINSA and the DNFD.
 - The fee table in DE 27 (source 2, pp. 18 to 19 of Gaceta 30028-C) was read with table-aware extraction; amounts match the DNFD fee page (source 7) for the items that page lists.
 
+Updated on 2026-12-04 after the Fable fact check (reviews/fable-panama-drug-registration-dnfd.md). Rows 52 to 57 cover the changed claims; their quotes are as given in the fact check.
+
 ## Claims
 
 | # | Claim | Source | Source text |
@@ -64,6 +66,12 @@ Notes on the sources:
 | 49 | Renew any time before expiry keeping the number; six months grace to keep number, no marketing. | [1] Law 419 Art. 53 (scan) | "podrá gestionarse en cualquier momento antes de su vencimiento, sin que pierda su número de registro. Una vez vencido ... deberá tramitarse como registro nuevo. Si durante los seis meses posteriores ... la autoridad reguladora le mantendrá el número original, sin embargo, durante este periodo, no podrá comercializarlo." |
 | 50 | No modifications in the six months before expiry. | [2] DE 27 Art. 219 | "No se aceptarán modificaciones seis meses antes del vencimiento del registro sanitario; las mismas deberán ser sometidas en el proceso de Renovación." |
 | 51 | Renewal observations: three months, can keep selling; else returned and no marketing. | [2] DE 27 Arts. 240 and 241 | "Durante los tres meses otorgados para subsanar, en el caso de renovación de registro, se podrá seguir comercializando el producto. Una vez vencido este término ... el producto no podrá ser comercializado." |
+| 52 | WLA route: number assigned within 10 business days from receipt of the application or its correction and the payment to the Ministry of Economy and Finance. | [3] DE 2 Art. 7 | "en el término máximo de diez (10) días hábiles a partir de la recepción de la solicitud o de su corrección y el pago del Ministerio de Economía y Finanzas, le asignará el número de registro sanitario de manera automática" |
+| 53 | "A lawyer" files (was "a Panamanian lawyer"); the source does not state nationality. | [1] Law 419 Art. 29 (scan) | "el fabricante o representante autorizado presentará la solicitud, mediante abogado" |
+| 54 | "The sources we read do not require the holder to be Panamanian, but they do require a legal representative residing in Panama" (was "The holder can be a foreign company"). | [5] DNFD Q&A | "para registrar se requiere contar con un representante legal que resida en Panamá, autorizada por el titular del producto a registrar" |
+| 55 | Opposition is heard by the courts, which can order the DNFD to suspend the procedure. | [1] Law 419 Art. 30 (scan) | "Corresponderá a los tribunales competentes conocer los procesos de oposición ... el tribunal emitirá un oficio a solicitud de la parte demandante, para que se suspenda el trámite de concesión del registro sanitario" |
+| 56 | Decree 2 of 2025 was amended by Decree 4 of 5 Feb 2025 and Decree 12 of 25 Jun 2025 (Decree 4 itself not opened). | [4] DE 12 title (scan) | "Que modifica los artículos 1,2, y 5 del Decreto Ejecutivo No.2 de 7 de enero de 2025 ... modificado por el Decreto Ejecutivo No.4 de 5 de febrero de 2025" |
+| 57 | Law 419 provides a yearly review of the service fees against the price index. | [1] Law 419 Art. 27 (scan) | "Se realizará una revisión anual sobre el monto de la tasa por servicio del año anterior, y de requerirse un ajuste se calculará en atención a la variación del índice de precios" |
 
 ## Not verified, so not stated as fact
 

@@ -10,6 +10,8 @@ Notes on sources:
 - The text of DINAVISA Resolutions 147/2025, 148/2025, 192/2025 and 344/2024 was not opened. They are cited only as named in DINAVISA's own instructivo and checklists (sources 4 to 6).
 - Paraguay is not in the RTCA system. No Mercosur GMC resolution was opened or cited.
 
+Updated on 2026-12-04 after the Fable fact check (reviews/fable-paraguay-drug-registration-dinavisa.md). Rows 40 to 42 cover the changed claims. Row 40 was opened directly (new source 8); the others are as given in the fact check.
+
 ## Claims
 
 | # | Claim | Source | Source text |
@@ -53,6 +55,9 @@ Notes on sources:
 | 37 | "Consideraciones para reconocimiento" section asks reference authority and MA number. | [5] p. 7 | "Consideraciones para reconocimiento ... Informar los nombres de la(s) autoridad(es) reguladora(s) que será(n) considerada(s) de referencia. Número de autorización de comercialización de la autoridad reguladora de referencia" |
 | 38 | Abbreviated route only for WHO essential medicines; BPFV also required. | [6] p. 1 | "El procedimiento abreviado para la obtención del Registro Sanitario de medicamentos de síntesis química es aplicable únicamente a medicamentos esenciales" / "Constancia de implementación de Buenas Prácticas de Farmacovigilancia (BPFV)" |
 | 39 | Fees: 50 jornales foreign, 25 national, 50 biologic foreign; jornal Gs. 117,077. | [7] Aranceles para registros | "Registros Sanitarios Nuevos/Renovación de especialidades farmacéuticas, fitoterapéuticos, sueros, vacunas... de procedencia extranjera. 50 117.077 5.853.850" / "...de procedencia nacional. 25 117.077 2.926.925" / "Registro Sanitario Nuevo/Renovación de productos biológicos de uso humano... de procedencia extranjera. 50 117.077 5.853.850". Text extraction; amounts check out (50 x 117,077 = 5,853,850). |
+| 40 | Ley 7361 of 2024 amended Arts. 3, 5, 13, 17, 21, 27, 53, 54 and 55 of Ley 6788; the guide quotes the original 2021 text (amended text not read). | [8] DINAVISA notice (opened 2026-12-04, text PDF) | "IMPLEMENTACIÓN DE LA NUEVA LEY Nº 7361 QUE MODIFICA Y AMPLÍA LAS DISPOSICIONES DE LA LEY Nº 6788/2021 ... FECHA 08 DE OCTUBRE DE 2024. ARTÍCULO 1º.- MODIFÍCANSE Y AMPLÍANSE LAS DISPOSICIONES DE LOS ARTICULOS 3', 5", 13, 17, 21 , 27, 53, 54 Y 55, DE LA LEY N' 6788/2021" |
+| 41 | Decree 2479 also allows an abbreviated procedure for over the counter medicines and well known medicines; DINAVISA's checklist (Res. 148/2025) limits its abbreviated procedure to WHO essential medicines. | [3] Decree 2479 Art. 29 (scan); [6] | "El trámite de obtención del registro sanitario podrá ser abreviado en los siguientes casos: 1. Los medicamentos cuya condición de venta sea 'VENTA LIBRE' ... 2. En el caso de medicamentos ya conocidos y suficientemente experimentados en el ámbito nacional y/o internacional ..." / "El procedimiento abreviado ... es aplicable únicamente a medicamentos esenciales" |
+| 42 | "In practice," added to the body line that a foreign manufacturer needs a licensed Paraguayan company (inference). | [2] Art. 6.1; [4] Tabla 9 | "serán las inscriptas a solicitud de los fabricantes y representantes" / "Importador BPAD Poder de representación - Establecimiento importador: Solicitante" |
 
 ## Not verified, so not stated as fact
 

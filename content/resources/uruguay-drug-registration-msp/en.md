@@ -8,17 +8,17 @@ countries:
   - Uruguay
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "Is Decreto 521/984 still the rule for registering medicines in Uruguay?"
     a: "Not for registration. Decreto 324/999 repealed Title IV of Decreto 521/984, the registration chapter, and Decreto 18/020 later repealed Decreto 324/999. Today the requirements are in the Reglamento approved by Decreto 18/020, which applies to applications filed since it took effect."
   - q: "Can a foreign manufacturer hold the registration in Uruguay?"
-    a: "Not directly. The applicant must be a company licensed (habilitada) by the MSP, and an importer must be the exclusive representative, for the products it registers, of the company that holds the registration in the country of origin. The MSP also allows a registration to be transferred only to another licensed local laboratory."
+    a: "Not directly. The applicant must be a company licensed (habilitada) by the MSP, and an importer must be the exclusive representative, for the products it registers, of the company that holds the registration in the country of origin. The MSP procedure for transferring a registration is to another licensed local laboratory."
   - q: "How long is a medicine registration in Uruguay valid?"
     a: "Five years from approval. Renewal must be requested before expiry, at most 90 days in advance. If it is not requested in time and in the correct form, the registration is cancelled."
   - q: "How long does registration take?"
-    a: "The regulation does not set a fixed total time. Applications are reviewed in order of filing. When the MSP asks questions, you have 30 calendar days to answer, up to three rounds, and the MSP has up to 120 calendar days to analyze each answer. An optional urgent track of up to 40 business days exists for certain interchangeable medicines."
+    a: "The regulation does not set a fixed total time. Applications are reviewed in order of filing. When the MSP asks questions, you have 30 calendar days to answer, up to three rounds, and the MSP has up to 120 calendar days to analyze each answer. An optional urgent track of up to 40 business days exists for certain interchangeable medicines. The same ordinance mentions an older general urgent track, but we did not confirm that it is still offered."
   - q: "How much does it cost?"
     a: "The official procedure page lists 30 UR plus 5 UR per active ingredient for a new registration application. UR (Unidad Reajustable) is an indexed unit of account, so the amount in pesos changes over time. Ask us for the current figure."
   - q: "Do the documents have to be in Spanish?"
@@ -36,11 +36,11 @@ sources:
     publisher: "Ministerio de Salud Pública, gub.uy"
     url: "https://www.gub.uy/tramites/ingreso-solicitud-registro-especialidad-farmaceutica"
     accessed: "2026-11-28"
-  - title: "IN-13221-002 Instructivo para Ingreso de Solicitud de Registro de Especialidad Farmacéutica, version 3"
+  - title: "IN-13221-002 Instructivo para Ingreso de Solicitud de Registro de Especialidad Farmacéutica, version 3 (file labelled as a proposed version on the MSP page)"
     publisher: "Ministerio de Salud Pública, Departamento de Medicamentos"
     url: "https://www.gub.uy/tramites/sites/catalogo-tramites/files/2025-05/IN-13221-002%20Instructivo%20para%20Ingreso%20de%20Solicitud%20de%20Registro%20de%20Especialidad%20Farmac%C3%A9utica%20propuesta%20Versi%C3%B3n%203.pdf"
     accessed: "2026-11-28"
-  - title: "FO-13221-024 Lista de verificación para solicitud de registro, version 3"
+  - title: "FO-13221-024 Lista de verificación para solicitud de registro, version 3 (file labelled as a proposed version on the MSP page)"
     publisher: "Ministerio de Salud Pública, Departamento de Medicamentos"
     url: "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2025-05/FO-13221-024%20Lista%20verificaci%C3%B3n%20para%20solicitud%20de%20registro%20propuesta%20Versi%C3%B3n%203.docx"
     accessed: "2026-11-28"
@@ -68,7 +68,7 @@ related:
 
 | Topic | Detail |
 |---|---|
-| Authority | Departamento de Medicamentos (Medicines Department), División Evaluación Sanitaria, Dirección General de la Salud, Ministerio de Salud Pública (MSP)<sup><a href="#source-2">2</a></sup> |
+| Authority | Departamento de Medicamentos (Medicines Department), División Evaluación Sanitaria, Dirección General de la Salud, Ministerio de Salud Pública (MSP), or the body that replaces it<sup><a href="#source-2">2</a></sup> |
 | Legal basis | Decreto-Ley 15.443 and the Reglamento approved by Decreto 18/020<sup><a href="#source-1">1</a>, <a href="#source-2">2</a>, <a href="#source-3">3</a></sup> |
 | Validity | Five years from approval, renewable<sup><a href="#source-2">2</a></sup> |
 | Who can hold it | A company licensed (habilitada) by the MSP; an importer must be the exclusive representative of the product's owner<sup><a href="#source-2">2</a></sup> |
@@ -90,7 +90,7 @@ Many older guides still cite Decreto 521/984. That decree regulated Decreto-Ley 
 The rules today are:
 
 1. **Reglamento para el registro, producción, exportación, importación y comercialización de medicamentos de uso humano**, approved by Decreto 18/020. It sets the general registration requirements for all human medicines. Specific rules add requirements for products such as interchangeable medicines, biotechnological products, biologics, homeopathics, herbal medicines and vaccines.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> It entered into force 90 days after publication and applies to new applications.<sup><a href="#source-2">2</a></sup>
-2. **Product specific decrees**, such as Decreto 38/015 for biotechnological medicines and Decreto 403/016 for herbal medicines, which the MSP lists as part of the legal framework for the procedure.<sup><a href="#source-3">3</a></sup>
+2. **Product specific decrees**, such as Decreto 38/015 and Decreto 403/016, which the MSP lists as part of the legal framework for the procedure.<sup><a href="#source-3">3</a></sup>
 3. **Bioequivalence rules.** The MSP checklist asks for biopharmaceutical equivalence studies for products whose active ingredients are listed in Annex III of Decreto 12/007 and Ordenanza 672/016, and for non oral, non parenteral products with systemic absorption, such as patches.<sup><a href="#source-5">5</a></sup>
 
 Decreto 18/020 kept in force the incorporation of Mercosur resolution GMC 23/95 into Uruguayan law.<sup><a href="#source-1">1</a></sup> That resolution covers products registered and made in one Mercosur state that are similar to products already registered in the receiving state.<sup><a href="#source-9">9</a></sup> It is relevant only to products made in a Mercosur country.
@@ -147,7 +147,7 @@ Uruguay does not have a separate reliance registration route in the regulation. 
 
 - **Therapeutic indications.** The MSP may recognize indications approved, on the basis of clinical studies, by regulators of ICH member countries or by national authorities that PAHO/WHO recognizes as regional references.<sup><a href="#source-2">2</a></sup>
 - **GMP.** A GMP certificate from those same authorities avoids an MSP inspection of the plant.<sup><a href="#source-2">2</a></sup>
-- **Urgent track for interchangeable medicines.** Ordenanza 366/2024 lets applicants pay 200 UR for a "Trámite Urgente" with a maximum review of 40 business days. It applies to medicines with active ingredients in Annex III of Decreto 12/007 and Ordenanza 672/016 that need in vivo bioequivalence, and that have a CPP from the FDA, a European Union country, ANVISA or ANMAT if imported, or are WHO prequalified. The MSP can exclude products it cannot review in 40 days, and the clock stops while the applicant owes documents.<sup><a href="#source-7">7</a></sup>
+- **Urgent track for interchangeable medicines.** Ordenanza 366/2024 lets applicants pay 200 UR for a "Trámite Urgente" with a maximum review of 40 business days, for registration and change requests. The request is filed and paid as a normal application first, then urgent review is asked for, and the 200 UR is paid once the Departamento de Medicamentos accepts it. It applies to medicines with active ingredients in Annex III of Decreto 12/007 and Ordenanza 672/016 that need in vivo bioequivalence, and that have a CPP from the FDA, a European Union country, ANVISA or ANMAT if imported, or are WHO prequalified. The MSP can exclude products it cannot review in 40 days, and the clock stops while the applicant owes documents.<sup><a href="#source-7">7</a></sup> The same ordinance recites an earlier general urgent track, set by Ordenanzas 126/2019 and 885/2019, of UR 50 for registration and change requests of all products, with a 10 day review. We did not confirm that this general track is still offered.<sup><a href="#source-7">7</a></sup>
 
 ## Alternate manufacturers
 

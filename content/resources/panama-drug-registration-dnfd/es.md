@@ -1,24 +1,24 @@
 ---
 title: "Cómo registrar un medicamento en Panamá: requisitos de la DNFD, vías rápidas, tasas y titular del registro"
 description: "Cómo registrar un medicamento de uso humano en Panamá ante la DNFD: Ley 419, documentos del fabricante, representante local, vías rápidas, tasas y vigencia."
-answer: "En Panamá, los medicamentos de uso humano se registran ante la Dirección Nacional de Farmacia y Drogas (DNFD) del Ministerio de Salud, conforme a la Ley 419 de 2024 y el Decreto Ejecutivo 27 de 2024. La solicitud la presenta un abogado panameño con el refrendo del farmacéutico responsable y del Colegio Nacional de Farmacéuticos, y un titular extranjero necesita un representante legal que resida en Panamá. El registro dura cinco años, y los productos ya registrados por una autoridad incluida en la lista WLA de la OMS pueden usar una vía de reconocimiento con respuesta en 10 días hábiles."
+answer: "En Panamá, los medicamentos de uso humano se registran ante la Dirección Nacional de Farmacia y Drogas (DNFD) del Ministerio de Salud, conforme a la Ley 419 de 2024 y el Decreto Ejecutivo 27 de 2024. La solicitud la presenta un abogado con el refrendo del farmacéutico responsable y del Colegio Nacional de Farmacéuticos, y el titular necesita un representante legal que resida en Panamá. El registro dura cinco años, y los productos ya registrados por una autoridad incluida en la lista WLA de la OMS pueden usar una vía de reconocimiento en la que la DNFD responde en 10 días hábiles desde que recibe la solicitud completa y el pago."
 targetQuery: "registro sanitario medicamentos Panamá DNFD"
 type: guide
 countries:
   - Panamá
 sector: human
 published: "2026-11-28"
-updated: "2026-11-28"
-lastVerified: "2026-11-28"
+updated: "2026-12-04"
+lastVerified: "2026-12-04"
 faq:
   - q: "¿Quién registra los medicamentos en Panamá?"
     a: "El Ministerio de Salud (MINSA), por medio de la Dirección Nacional de Farmacia y Drogas (DNFD). La Ley 419 de 1 de febrero de 2024 encarga a la DNFD la expedición, modificación, renovación y cancelación del registro sanitario, y el Decreto Ejecutivo 27 de 10 de mayo de 2024 reglamenta esa ley."
   - q: "¿Puede una empresa extranjera registrar un medicamento en Panamá sin tener oficina allí?"
-    a: "Puede ser la titular del registro, pero no puede tramitarlo sola. La DNFD indica que para registrar se requiere un representante legal que resida en Panamá, autorizado por el titular del producto. La solicitud la presenta un abogado panameño, con el refrendo del farmacéutico responsable y del Colegio Nacional de Farmacéuticos."
+    a: "Las fuentes que revisamos no exigen que el titular sea panameño, pero una empresa extranjera no puede tramitar sola. La DNFD indica que para registrar se requiere un representante legal que resida en Panamá, autorizado por el titular del producto. La solicitud la presenta un abogado, con el refrendo del farmacéutico responsable y del Colegio Nacional de Farmacéuticos."
   - q: "¿Cuánto dura un registro sanitario de medicamentos en Panamá?"
     a: "Cinco años, renovables al final de cada periodo (Ley 419, art. 48). Si la renovación se presenta con todos los requisitos al menos tres meses antes del vencimiento, el producto puede seguir importándose y vendiéndose mientras se tramita. Si el registro vence sin solicitud de renovación, pierde su vigencia y su número."
   - q: "¿Hay una vía más rápida para productos aprobados por la FDA, la EMA u otras autoridades estrictas?"
-    a: "Sí, dos. El Decreto Ejecutivo 2 de 2025, modificado en junio de 2025, crea un reconocimiento automático para medicamentos registrados en países cuya autoridad forma parte de la lista WLA de la OMS, con respuesta en 10 días hábiles y sin análisis de laboratorio previo. La Ley 419 mantiene además el procedimiento abreviado para productos registrados y comercializados en países con autoridades de alto estándar reconocidos por decreto ejecutivo."
+    a: "Sí, dos. El Decreto Ejecutivo 2 de 2025, modificado en junio de 2025, crea un reconocimiento automático para medicamentos registrados en países cuya autoridad forma parte de la lista WLA de la OMS, con respuesta en 10 días hábiles desde la recepción de la solicitud, o de su corrección, y del pago, y sin análisis de laboratorio previo. La Ley 419 mantiene además el procedimiento abreviado para productos registrados y comercializados en países con autoridades de alto estándar reconocidos por decreto ejecutivo."
   - q: "¿Cuánto cuesta el registro en Panamá?"
     a: "El Decreto Ejecutivo 27 fija las tasas de la DNFD: B/. 500 para un medicamento de síntesis química, B/. 750 para innovadores, biológicos, biotecnológicos y biosimilares, B/. 750 por trámite abreviado y B/. 500 por el certificado por reconocimiento mutuo. Las renovaciones cuestan lo mismo. El análisis de control de calidad lo cobra aparte el laboratorio de referencia."
   - q: "¿Las etiquetas deben estar en español?"
@@ -68,11 +68,11 @@ related:
 | Autoridad | Ministerio de Salud (MINSA), Dirección Nacional de Farmacia y Drogas (DNFD)<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
 | Base legal | Ley 419 de 2024, Decreto Ejecutivo 27 de 2024 y RTCA 11.03.59:18<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
 | Vigencia | Cinco años, renovable<sup><a href="#source-1">1</a></sup> |
-| Quién presenta | Un abogado panameño, con el refrendo del farmacéutico responsable y del Colegio Nacional de Farmacéuticos<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
+| Quién presenta | Un abogado, con el refrendo del farmacéutico responsable y del Colegio Nacional de Farmacéuticos<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
 | Presencia local | Un representante legal que resida en Panamá, autorizado por el titular<sup><a href="#source-5">5</a></sup> |
 | Idioma | Español, o traducción de un traductor público autorizado; la etiqueta debe incluir el español<sup><a href="#source-1">1</a></sup> |
 | Tasa oficial | De B/. 500 a 750 según la vía y el tipo de producto<sup><a href="#source-2">2</a></sup> |
-| Plazos legales | Reconocimiento WLA: 10 días hábiles. Vía regular: 20 días hábiles después del análisis satisfactorio, y hasta 60 días hábiles para el análisis<sup><a href="#source-1">1</a>, <a href="#source-3">3</a></sup> |
+| Plazos legales | Reconocimiento WLA: 10 días hábiles desde la recepción de la solicitud, o de su corrección, y del pago. Vía regular: 20 días hábiles después del análisis satisfactorio, y hasta 60 días hábiles para el análisis<sup><a href="#source-1">1</a>, <a href="#source-3">3</a></sup> |
 
 ## Quién regula los medicamentos en Panamá
 
@@ -85,11 +85,11 @@ La DNFD publica sus leyes, decretos, formularios y tasas en su propio sitio, dnf
 1. **Ley 419 de 1 de febrero de 2024**, que regula los medicamentos y otros productos para la salud humana. Subrogó la Ley 1 de 2001, la anterior ley de medicamentos.<sup><a href="#source-1">1</a>, <a href="#source-5">5</a></sup>
 2. **Decreto Ejecutivo 27 de 10 de mayo de 2024**, que reglamenta la Ley 419: procedimientos regular y abreviado, documentos, tasas y renovación.<sup><a href="#source-2">2</a></sup>
 3. **RTCA 11.03.59:18**, el reglamento centroamericano de requisitos de registro. La Ley 419 dispone que los requisitos se presentan conforme a las formalidades y salvedades acordadas por Panamá en ese RTCA.<sup><a href="#source-1">1</a></sup>
-4. **Decreto Ejecutivo 2 de 7 de enero de 2025**, modificado por el Decreto Ejecutivo 12 de 25 de junio de 2025, que crea la vía de reconocimiento para productos registrados por autoridades de la lista WLA de la OMS.<sup><a href="#source-3">3</a>, <a href="#source-4">4</a></sup>
+4. **Decreto Ejecutivo 2 de 7 de enero de 2025**, modificado por el Decreto Ejecutivo 4 de 5 de febrero de 2025 y por el Decreto Ejecutivo 12 de 25 de junio de 2025, que crea la vía de reconocimiento para productos registrados por autoridades de la lista WLA de la OMS.<sup><a href="#source-3">3</a>, <a href="#source-4">4</a></sup>
 
 ## Quién puede ser titular del registro
 
-La Ley 419 establece que el fabricante o su representante autorizado presenta la solicitud mediante abogado. El primer requisito es el poder que acredita la representación legal otorgada por el titular.<sup><a href="#source-1">1</a></sup> El titular puede ser una empresa extranjera.
+La Ley 419 establece que el fabricante o su representante autorizado presenta la solicitud mediante abogado. El primer requisito es el poder que acredita la representación legal otorgada por el titular.<sup><a href="#source-1">1</a></sup> Las fuentes que revisamos no exigen que el titular sea panameño, pero sí un representante legal que resida en Panamá.
 
 Lo que una empresa extranjera no puede hacer es tramitar sin personas en Panamá. La DNFD aclara que para registrar se requiere un representante legal que resida en Panamá, autorizado por el titular del producto, para que responda ante la autoridad.<sup><a href="#source-5">5</a></sup> El Decreto Ejecutivo 27 suma otras figuras:<sup><a href="#source-2">2</a></sup>
 
@@ -105,7 +105,7 @@ El Colegio Nacional de Farmacéuticos también refrenda cada solicitud, en sus o
 2. **Elija la vía.** Regular, abreviada, reconocimiento WLA o reconocimiento mutuo centroamericano. Las explicamos más abajo.
 3. **Reúna los documentos del fabricante**, legalizados o apostillados y en español.
 4. **Presente en línea.** El abogado ingresa el expediente digital en la plataforma de la DNFD, con los refrendos del farmacéutico y del Colegio y el comprobante de pago de la tasa.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup>
-5. **Publicación.** La DNFD publica la solicitud en la página web del MINSA o en su boletín, para que terceros puedan oponerse por uso no autorizado de datos de prueba.<sup><a href="#source-1">1</a></sup>
+5. **Publicación.** La DNFD publica la solicitud en la página web del MINSA o en su boletín, para que terceros puedan oponerse por uso no autorizado de datos de prueba. La oposición la conocen los tribunales, y el tribunal puede ordenar a la DNFD que suspenda el trámite del registro.<sup><a href="#source-1">1</a></sup>
 6. **Evaluación técnica y análisis.** En la vía regular, una vez aprobada la evaluación documental se necesitan resultados analíticos satisfactorios del laboratorio de referencia. La vía abreviada no exige ese análisis previo.<sup><a href="#source-2">2</a></sup>
 7. **Subsane las observaciones.** Tiene tres meses desde la comunicación de la DNFD. Vencido el plazo, se devuelve la solicitud y hay que empezar de nuevo.<sup><a href="#source-2">2</a></sup>
 8. **Pague y reciba el certificado.** La DNFD emite la orden de pago por derecho de registro, y la tasa al Ministerio de Economía y Finanzas se paga antes de que se otorgue el certificado.<sup><a href="#source-2">2</a></sup>
@@ -153,7 +153,7 @@ El Decreto Ejecutivo 2 de 2025, modificado por el Decreto Ejecutivo 12 de 2025, 
 - Copia legalizada o apostillada del registro sanitario, o documento equivalente, de la autoridad WLA.
 - Copia simple del certificado de buenas prácticas (legalizado o apostillado), estudios de estabilidad en zona IVb, fórmula, artes de etiqueta, certificado de análisis, especificaciones, monografía, inserto, muestra, metodología analítica y su validación. Los biológicos e innovadores agregan un resumen de los estudios de seguridad y eficacia y del proceso de fabricación.
 
-La DNFD debe responder en 10 días hábiles. Si hay observaciones, las notifica una sola vez, y el solicitante tiene 10 días hábiles para subsanarlas. La DNFD verifica que el tipo de producto esté cubierto por la inclusión de esa autoridad en la lista WLA antes de asignar el número.<sup><a href="#source-3">3</a>, <a href="#source-4">4</a></sup> Los productos que requieren bioequivalencia siguen la normativa nacional.<sup><a href="#source-4">4</a></sup> El MINSA remite a la lista de autoridades WLA publicada por la OMS; revise allí su autoridad de referencia y el tipo de producto.
+La DNFD debe asignar el número en un máximo de 10 días hábiles desde la recepción de la solicitud, o de su corrección, y del pago al Ministerio de Economía y Finanzas. Si hay observaciones, las notifica una sola vez, y el solicitante tiene 10 días hábiles para subsanarlas. La DNFD verifica que el tipo de producto esté cubierto por la inclusión de esa autoridad en la lista WLA antes de asignar el número.<sup><a href="#source-3">3</a>, <a href="#source-4">4</a></sup> Los productos que requieren bioequivalencia siguen la normativa nacional.<sup><a href="#source-4">4</a></sup> El MINSA remite a la lista de autoridades WLA publicada por la OMS; revise allí su autoridad de referencia y el tipo de producto.
 
 ### El procedimiento abreviado
 
@@ -185,7 +185,7 @@ El Decreto Ejecutivo 27 fija las tasas por servicio de la DNFD, en balboas (B/.)
 | Prioridad para innovadores (inicial, renovación y modificación) | 1,000 | |
 | Cambio de titular | 200 | |
 
-La página de tarifas de la DNFD muestra los mismos montos para los conceptos que incluye.<sup><a href="#source-7">7</a></sup> El análisis de control de calidad se paga aparte, según la tasa del laboratorio de referencia, y el Colegio Nacional de Farmacéuticos fija su propia tasa por el refrendo.<sup><a href="#source-2">2</a></sup> Para innovadores con tasa de prioridad, la DNFD estimó un plazo de respuesta de quince días hábiles.<sup><a href="#source-5">5</a></sup>
+La página de tarifas de la DNFD muestra los mismos montos para los conceptos que incluye.<sup><a href="#source-7">7</a></sup> La Ley 419 prevé una revisión anual de estas tasas según el índice de precios, así que los montos pueden cambiar.<sup><a href="#source-1">1</a></sup> El análisis de control de calidad se paga aparte, según la tasa del laboratorio de referencia, y el Colegio Nacional de Farmacéuticos fija su propia tasa por el refrendo.<sup><a href="#source-2">2</a></sup> Para innovadores con tasa de prioridad, la DNFD estimó un plazo de respuesta de quince días hábiles.<sup><a href="#source-5">5</a></sup>
 
 ## Vigencia y renovación
 
