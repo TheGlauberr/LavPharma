@@ -17,6 +17,8 @@ export interface ExpandingCardItem {
   imgAlt: string;
   width: number;
   height: number;
+  /** CSS object-position, to keep the subject in view when the card is narrow. */
+  focus?: string;
   icon?: ReactNode;
 }
 
@@ -66,6 +68,7 @@ export default function ExpandingCards({
                 height={item.height}
                 loading="lazy"
                 decoding="async"
+                style={item.focus ? { objectPosition: item.focus } : undefined}
                 className="absolute inset-0 h-full w-full scale-105 object-cover grayscale-[70%] transition-[transform,filter] duration-500 ease-out group-data-[active=true]:scale-100 group-data-[active=true]:grayscale-0"
               />
               <span
