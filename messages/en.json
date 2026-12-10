@@ -169,6 +169,16 @@
       "innovation": { "title": "Innovation", "description": "We continuously improve to adapt to the regulatory environment." }
     }
   },
+  "Facilities": {
+    "badge": "Facilities",
+    "heading": "A local presence <em>in El Salvador.</em>",
+    "lead": "Our team works from an office and a warehouse in San Juan Opico, El Salvador.",
+    "photos": {
+      "office": { "caption": "Our office in San Juan Opico", "alt": "LavPharma team working in the office" },
+      "storage": { "caption": "Separate areas for quarantined, expired and damaged product", "alt": "Shelving and a locked cabinet labeled Producto de cuarentena" },
+      "warehouse": { "caption": "Warehouse and loading yard", "alt": "Warehouse exterior with trucks in the loading yard" }
+    }
+  },
   "Contact": {
     "badge": "Contact",
     "title": "Ready to begin a market entry?",

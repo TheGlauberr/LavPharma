@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import International from "@/components/International";
 import About from "@/components/About";
+import Facilities from "@/components/Facilities";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -20,6 +21,7 @@ export default async function Home({
       <Services />
       <International />
       <About />
+      <Facilities />
       <Contact />
       <Footer />
     </main>
