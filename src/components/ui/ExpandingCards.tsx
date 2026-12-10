@@ -5,6 +5,7 @@ import { useState, type CSSProperties, type ReactNode } from "react";
 /*
  * Adapted from "Expanding Cards" by Vaibhav Kumar Singh (21st.dev/@vaib215).
  * One card opens on hover, focus or tap; the rest shrink to a slim strip.
+ * When the mouse leaves, the default card opens again.
  * Rows on mobile, columns from md up. Layout is pure CSS, so the server and
  * the browser render the same markup.
  */
@@ -46,6 +47,7 @@ export default function ExpandingCards({
     <ul
       className={`m-0 grid h-[560px] list-none grid-cols-1 grid-rows-[var(--cards)] gap-2 p-0 transition-[grid-template-columns,grid-template-rows] duration-500 ease-out md:h-[440px] md:grid-cols-[var(--cards)] md:grid-rows-1 lg:h-[480px] ${className}`}
       style={{ "--cards": template } as CSSProperties}
+      onMouseLeave={() => setActiveIndex(defaultActiveIndex)}
     >
       {items.map((item, i) => {
         const isActive = i === activeIndex;
