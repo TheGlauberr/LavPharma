@@ -8,7 +8,7 @@ countries:
   - Guatemala
 sector: human
 published: "2026-11-25"
-updated: "2026-11-25"
+updated: "2026-12-10"
 lastVerified: "2026-11-25"
 faq:
   - q: "¿Qué autoridad otorga el registro sanitario de medicamentos en Guatemala?"
@@ -18,7 +18,7 @@ faq:
   - q: "¿Hasta cuándo puedo pedir la renovación?"
     a: "La Norma Técnica 90 de 2023 permite presentar la solicitud de renovación hasta el último día de vigencia del registro. Una solicitud presentada después del vencimiento se trata como registro nuevo, según la Norma Técnica 27-2010."
   - q: "¿Hay una vía más corta para productos aprobados por la FDA o la EMA?"
-    a: "La Norma Técnica 77 regula la homologación del registro sanitario de especialidades farmacéuticas de síntesis química y vacunas que ya tienen registro de una autoridad reguladora de alta madurez y desempeño definida por la OMS, según los listados que publica el DRCPFA. Pregúntenos cómo está funcionando hoy esta vía antes de planificar sus plazos con ella."
+    a: "La Norma Técnica 77 regula la homologación del registro sanitario de especialidades farmacéuticas de síntesis química y vacunas que ya tienen registro de una autoridad reguladora de alta madurez y desempeño definida por la OMS, según los listados que publica el DRCPFA. Según nuestra experiencia, es una vía potencialmente más rápida que un registro ordinario, pero el MSPAS no publica un plazo. Pregúntenos cuánto está tardando hoy."
   - q: "¿Cuánto cuesta el registro?"
     a: "El Acuerdo Gubernativo 53-2022 fija Q130 por el registro sanitario de un medicamento y Q150 por la renovación, que se pagan al DRCPFA. Los análisis del Laboratorio Nacional de Salud se cobran aparte, por cada análisis. Confirme los montos vigentes antes de pagar."
   - q: "¿Cuánto tarda?"
@@ -126,9 +126,9 @@ El distribuidor también importa: la solicitud se deniega si el fabricante o el 
 2. **Confirme la licencia sanitaria de su distribuidor**, porque sin ella la solicitud se deniega.<sup><a href="#source-1">1</a></sup>
 3. **Reúna el expediente** con los documentos que se listan abajo.
 4. **Pague los aranceles** del DRCPFA y del LNS y obtenga los recibos 63-A2 que se adjuntan al expediente.<sup><a href="#source-8">8</a></sup>
-5. **Presente la solicitud.** El DRCPFA publica videotutoriales para crear un usuario y presentar la solicitud de registro sanitario en su plataforma SIAMED Web.<sup><a href="#source-11">11</a></sup> El Acuerdo Ministerial 263-2025 dispone que los expedientes físicos que ya estaban en trámite se siguen evaluando junto con los electrónicos, en el orden de ingreso.<sup><a href="#source-9">9</a></sup>
+5. **Presente la solicitud.** El DRCPFA publica videotutoriales para crear un usuario y presentar la solicitud de registro sanitario en su plataforma SIAMED Web.<sup><a href="#source-11">11</a></sup> El Acuerdo Ministerial 263-2025 dispone que los expedientes físicos que ya estaban en trámite se siguen evaluando junto con los electrónicos, en el orden de ingreso.<sup><a href="#source-9">9</a></sup> Que la solicitud se presente por SIAMED Web no significa necesariamente que se hayan eliminado todos los documentos o requisitos físicos. Pregúntenos qué documentación física complementaria se entrega hoy.
 6. **Atienda las notas de revisión.** Si el expediente no cumple, el DRCPFA emite una nota de reparo. La Ley para la Simplificación de Requisitos y Trámites Administrativos permite archivar los expedientes devueltos para correcciones que el usuario no impulse en más de tres meses.<sup><a href="#source-9">9</a></sup>
-7. **Análisis del LNS.** En el trámite ordinario, el LNS revisa el expediente, las muestras y los estándares, analiza las muestras y emite un certificado de análisis. El DRCPFA emite el certificado de registro cuando el análisis cumple.<sup><a href="#source-8">8</a></sup>
+7. **Análisis del LNS.** En el trámite ordinario, el LNS revisa el expediente, las muestras y los estándares, analiza las muestras y emite un certificado de análisis. El DRCPFA emite el certificado de registro cuando el análisis cumple.<sup><a href="#source-8">8</a></sup> El RTCA permite pedir las muestras y los estándares después del registro, según la legislación de cada país,<sup><a href="#source-2">2</a></sup> pero para una especialidad farmacéutica importada nueva Guatemala los sigue pidiendo antes de emitir el registro. Según nuestra experiencia, desde octubre de 2025 el LNS los pide después de que su Sección de Revisión de Métodos de Ensayo aprueba el expediente.
 8. **Reciba el certificado de registro**, con vigencia de cinco años.<sup><a href="#source-1">1</a></sup>
 
 ## Documentos del fabricante extranjero
@@ -149,7 +149,7 @@ Guatemala agrega requisitos propios del Acuerdo Gubernativo 712-99:<sup><a href=
 
 - **Declaración jurada sobre patentes.** Debe declarar si existen patentes vigentes en Guatemala que cubran el producto o sus usos. Si existen, debe acreditar que usted es el titular de la patente o que tiene su autorización por escrito. La solicitud no se tramita sin esta declaración.
 - **Protección de datos de prueba.** Para un producto nuevo, además del CPP, debe presentar el consentimiento escrito de quien obtuvo la aprobación en otro país, o evidencia de que esa aprobación entró en vigencia hace más de cinco años.
-- **Muestras y estándares** para el LNS, con el certificado de análisis de los estándares de materia prima. Según el cuadro resumen del DRCPFA, en un registro ordinario de especialidad farmacéutica el expediente también se entrega al LNS.<sup><a href="#source-7">7</a></sup>
+- **Muestras y estándares** para el LNS, con el certificado de análisis de los estándares de materia prima. Según el cuadro resumen del DRCPFA, en un registro ordinario de especialidad farmacéutica el expediente también se entrega al LNS.<sup><a href="#source-7">7</a></sup> Se entregan antes de que se emita el registro (vea el paso 7).
 
 Cuatro reglas generales del RTCA aplican a todo documento: cada certificado debe estar vigente al presentarse (dos años si no indica vigencia), los documentos van en original o copia legalizada, en español o con traducción, y no se aceptan correcciones salvo que las respalde quien emitió el documento.<sup><a href="#source-2">2</a></sup> En su norma de homologación, el DRCPFA pide traducción jurada y que los documentos del extranjero cumplan los artículos 37 y 38 de la Ley del Organismo Judicial.<sup><a href="#source-3">3</a></sup>
 
@@ -162,7 +162,7 @@ Cuatro reglas generales del RTCA aplican a todo documento: cada certificado debe
 - El representante legal debe notificar la importación del primer lote para que el LNS verifique su calidad, y el producto queda sujeto a muestreo en el mercado.<sup><a href="#source-3">3</a></sup>
 - Para los expedientes de homologación que ya estaban en trámite en papel, el Acuerdo Ministerial 263-2025 ordena una evaluación simplificada del CPP, el etiquetado y el estudio de estabilidad.<sup><a href="#source-9">9</a></sup>
 
-En El Salvador existe una vía de reconocimiento parecida en el papel que hoy no se aplica, así que no dé por hecho los plazos de esta vía. Pregúntenos cómo está funcionando en la práctica.
+Según nuestra experiencia, la homologación es una vía potencialmente más rápida que un registro ordinario. El MSPAS no publica un plazo para esta vía, así que pregúntenos cuánto está tardando hoy antes de planificar con ella.
 
 **Reconocimiento mutuo.** El procedimiento del Anexo II de la Resolución 446-2021 aplica a los registros de medicamentos originarios de los Estados Parte del RTCA.<sup><a href="#source-2">2</a></sup> El DRCPFA tiene un formulario propio para solicitarlo (F-AS-p-01).<sup><a href="#source-10">10</a></sup> Si su producto se fabrica fuera de Centroamérica, esta vía no aplica.
 
@@ -189,4 +189,4 @@ El registro sanitario de referencia dura cinco años y se renueva a petición de
 - **Si se vence.** El Acuerdo Gubernativo 712-99 dispone que, si no se presenta la renovación antes del vencimiento, el DRCPFA cancela el registro.<sup><a href="#source-1">1</a></sup> La Norma Técnica 27-2010 agrega que las solicitudes recibidas después del vencimiento se tramitan como registro nuevo.<sup><a href="#source-5">5</a></sup>
 - **Qué se presenta.** La Norma Técnica 27-2010 pide, entre otros, la solicitud firmada por el farmacéutico responsable y el titular o representante legal, una declaración jurada de que no hubo cambios en fórmula, especificaciones, empaques, inserto, fabricación ni sitio de fabricación, y un CPP o Certificado de Libre Venta vigente.<sup><a href="#source-5">5</a></sup>
 
-El RTCA permite pedir, en los seis meses posteriores al vencimiento, que se conserve el número de registro original con causa justificada.<sup><a href="#source-2">2</a></sup> Las normas guatemaltecas citadas arriba son más estrictas, así que no deje vencer su registro.
+El RTCA permite pedir, en los seis meses posteriores al vencimiento, que se conserve el número de registro original con causa justificada.<sup><a href="#source-2">2</a></sup> Las normas guatemaltecas citadas arriba no mencionan esa opción, pero eso no significa que Guatemala la haya eliminado. No cuente con ella al planificar: presente la renovación antes del vencimiento.

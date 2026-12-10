@@ -8,7 +8,7 @@ countries:
   - Centroamérica
 sector: vet
 published: "2026-11-25"
-updated: "2026-11-25"
+updated: "2026-12-10"
 lastVerified: "2026-11-25"
 faq:
   - q: "¿Cuál es la versión vigente del RTCA de medicamentos veterinarios?"
@@ -57,100 +57,144 @@ related:
 | Equipo local | Representante legal en el país y regente veterinario<sup><a href="#source-1">1</a></sup> |
 | Tarifas y plazos | Los fija cada país; el RTCA no los establece |
 
-## Qué es el RTCA 65.05.51:18
+## Introducción
 
-Es el reglamento técnico centroamericano que fija las reglas de registro sanitario y control de los medicamentos veterinarios, los productos afines y los establecimientos que los registran, fabrican, venden, fraccionan o almacenan.<sup><a href="#source-1">1</a></sup> El nombre completo es *Medicamentos Veterinarios, Productos Afines y sus Establecimientos. Requisitos de Registro Sanitario y Control*.
+El registro sanitario de medicamentos veterinarios y productos afines en Centroamérica se encuentra regulado por el Reglamento Técnico Centroamericano RTCA 65.05.51:18, denominado *Medicamentos Veterinarios, Productos Afines y sus Establecimientos. Requisitos de Registro Sanitario y Control*.<sup><a href="#source-1">1</a></sup>
 
-La Resolución 436-2020 del COMIECO, del 10 de diciembre de 2020, sustituyó por completo la versión anterior, el RTCA 65.05.51:08 de 2010, y derogó las resoluciones que la habían modificado. La nueva versión entró en vigor el **10 de agosto de 2021**.<sup><a href="#source-2">2</a></sup> La autoridad de Panamá confirma esa fecha en un comunicado de 2025.<sup><a href="#source-3">3</a></sup>
+Este reglamento armoniza los requisitos técnicos y documentales para el registro, renovación, modificación y control de medicamentos veterinarios y productos afines, así como para el registro de los establecimientos relacionados con estas actividades. Es aplicable en Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica y Panamá.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup>
 
-Quedan fuera del reglamento el registro de las materias primas y las formulaciones magistrales veterinarias, que siguen la ley de cada país.<sup><a href="#source-1">1</a></sup>
+Aunque los requisitos técnicos están armonizados a nivel regional, cada país mantiene su propia autoridad competente, procedimiento administrativo, tarifas y mecanismos de presentación de solicitudes. Por lo tanto, **no existe un registro sanitario único que permita comercializar automáticamente un producto en todos los países de Centroamérica.**
 
-## Quién registra en cada país
+## Marco normativo y vigencia
 
-El RTCA habla siempre de "la autoridad competente" de cada Estado Parte y no la nombra. En el comité que elaboró el reglamento participaron:<sup><a href="#source-1">1</a></sup>
+El RTCA 65.05.51:18 fue aprobado mediante la Resolución 436-2020 del Consejo de Ministros de Integración Económica Centroamericana (COMIECO), el 10 de diciembre de 2020, y entró en vigor el **10 de agosto de 2021**. Esta versión sustituyó al RTCA 65.05.51:08.<sup><a href="#source-2">2</a></sup> La autoridad de Panamá confirma esa fecha en un comunicado de 2025.<sup><a href="#source-3">3</a></sup>
 
-| País | Institución en el comité |
+El reglamento establece los requisitos para:<sup><a href="#source-1">1</a></sup>
+
+- Registro sanitario de medicamentos veterinarios y productos afines.
+- Renovación y modificación de registros sanitarios.
+- Registro y renovación de establecimientos veterinarios.
+- Reconocimiento de registros sanitarios entre Estados Parte.
+- Control de calidad, seguridad y eficacia de los productos.
+
+Quedan fuera de su ámbito de aplicación el registro sanitario de materias primas para elaborar medicamentos veterinarios y las formulaciones magistrales veterinarias, que se rigen por la legislación nacional de cada país.<sup><a href="#source-1">1</a></sup>
+
+## Autoridades competentes en Centroamérica
+
+La aplicación del RTCA corresponde a la autoridad competente de cada Estado Parte. En la elaboración del reglamento participaron:<sup><a href="#source-1">1</a></sup>
+
+| País | Institución participante en la elaboración del RTCA |
 |---|---|
 | Guatemala | Ministerio de Agricultura, Ganadería y Alimentación (MAGA-VISAR) |
 | El Salvador | Ministerio de Agricultura y Ganadería (MAG) |
-| Honduras | Secretaría de Agricultura y Ganadería (SENASA) |
+| Honduras | Secretaría de Agricultura y Ganadería (SAG-SENASA) |
 | Nicaragua | Instituto de Protección y Sanidad Agropecuaria (IPSA) |
 | Costa Rica | Ministerio de Agricultura y Ganadería (MAG-SENASA) |
 | Panamá | Ministerio de Desarrollo Agropecuario (MIDA) |
 
-Ojo con El Salvador. La ley de la Superintendencia de Regulación Sanitaria (SRS), vigente desde 2024, le da a la SRS la facultad de otorgar el registro sanitario de los productos farmacéuticos de uso humano y veterinario.<sup><a href="#source-4">4</a></sup> Confirme con nosotros ante qué institución se presenta hoy su tipo de producto.
+**Importante:** la tabla identifica las instituciones participantes en la elaboración del reglamento. Para determinar dónde presentar una solicitud actualmente, debe verificarse la competencia y el procedimiento vigente de cada país.
 
-## No hay un registro regional único
+En El Salvador, por ejemplo, deben considerarse las disposiciones posteriores relacionadas con la creación de la Superintendencia de Regulación Sanitaria (SRS) y sus competencias sobre productos farmacéuticos de uso veterinario.<sup><a href="#source-4">4</a></sup>
 
-Igual que en medicamentos de uso humano, el RTCA armoniza requisitos, pero cada país otorga su propio registro. Al aprobarlo, la autoridad inscribe el producto y le asigna un número según la codificación armonizada del Anexo H, y luego extiende el certificado de registro.<sup><a href="#source-1">1</a></sup> Sin registro vigente (o en proceso de renovación) no se autorizan importaciones con fines comerciales.<sup><a href="#source-1">1</a></sup>
+## ¿Existe un registro sanitario regional?
 
-## Los establecimientos también se registran
+No. El RTCA establece requisitos armonizados, pero cada país debe aprobar e inscribir individualmente el producto.
 
-El RTCA exige registrar a todo establecimiento veterinario. La lista incluye fabricantes, fraccionadores, comercializadores (importadores, exportadores, droguerías o distribuidoras), farmacias, almacenadores, **oficinas registrantes** y **titulares del registro no fabricantes**.<sup><a href="#source-1">1</a></sup>
+Una vez aprobado el registro, la autoridad competente asigna un número conforme al sistema de codificación armonizado establecido en el Anexo H y emite el certificado correspondiente.<sup><a href="#source-1">1</a></sup>
 
-Los requisitos generales para un establecimiento son:<sup><a href="#source-1">1</a></sup>
+Por consiguiente, un registro obtenido en Guatemala no autoriza por sí solo la comercialización del producto en El Salvador, Honduras, Nicaragua, Costa Rica o Panamá.
 
-- Autorización de funcionamiento según la norma de cada país.
-- Un **representante legal en el país** del registro.
-- Poder de representación otorgado por el titular. En Guatemala, Honduras y Panamá este poder no se pide para registrar el establecimiento, pero sí para registrar productos.
-- Un **regente veterinario**.
-- Documentos de constitución de la empresa o de identidad de la persona.
+## Registro sanitario de establecimientos veterinarios
 
-El registro de un establecimiento dura cinco años, y su renovación se presenta desde tres meses antes del vencimiento.<sup><a href="#source-1">1</a></sup>
+El RTCA establece que los establecimientos relacionados con la fabricación, comercialización, almacenamiento, fraccionamiento y gestión de registros de medicamentos veterinarios deben contar con el registro y autorización correspondientes de la autoridad competente. Entre ellos se encuentran:<sup><a href="#source-1">1</a></sup>
 
-## Quién es quién en un registro veterinario
+- Fabricantes.
+- Fraccionadores.
+- Comercializadores, importadores y exportadores.
+- Droguerías y distribuidoras.
+- Farmacias o expendios veterinarios.
+- Almacenadores.
+- Oficinas registrantes.
+- Titulares de registros que no sean fabricantes.
+- Maquiladores.
 
-El RTCA usa términos distintos a los del reglamento de medicamentos de uso humano:<sup><a href="#source-1">1</a></sup>
+Entre los requisitos generales se encuentran:<sup><a href="#source-1">1</a></sup>
 
-- **Titular o propietario del registro sanitario:** la persona física o jurídica que tiene a su favor el registro de un producto para comercializarlo.
-- **Registrante:** la persona física o jurídica autorizada por el titular para registrar el producto ante la autoridad. Puede ser el mismo titular.
-- **Representante legal:** quien representa al titular y responde ante la autoridad por el registro.
-- **Regente veterinario:** el médico veterinario autorizado para la dirección técnica de los establecimientos veterinarios.
+1. Autorización de funcionamiento conforme a la legislación nacional.
+2. Representante legal en el país donde se solicita el registro.
+3. Documentación que respalde la representación, cuando corresponda.
+4. Regente veterinario autorizado conforme a la legislación nacional.
+5. Documentación legal de constitución de la empresa o identificación del solicitante.
 
-La solicitud la firman y sellan el regente y el registrante, y se acompaña de un poder notariado del titular a favor del registrante.<sup><a href="#source-1">1</a></sup> Vea [qué es el titular del registro sanitario](/resources/what-is-a-registration-holder) para decidir a nombre de quién queda el registro.
+El registro sanitario del establecimiento tiene una vigencia de cinco años, y su renovación puede solicitarse desde tres meses antes hasta la fecha de vencimiento.<sup><a href="#source-1">1</a></sup>
 
-## Dos tipos de registro
+## Figuras que intervienen en el registro sanitario
 
-El RTCA clasifica los productos en cuatro grupos de riesgo, desde los de uso restringido con receta retenida hasta los de libre venta, y define dos tipos de registro:<sup><a href="#source-1">1</a></sup>
+Para comprender correctamente el procedimiento, es importante diferenciar las siguientes figuras:<sup><a href="#source-1">1</a></sup>
 
-- **Registro sanitario común**, para todos los medicamentos veterinarios y productos afines que no estén en el listado de registro simplificado.
-- **Registro sanitario simplificado**, para los productos del listado armonizado del Anexo J. Un registro simplificado no significa que el producto sea de libre venta.
+- **Titular o propietario del registro sanitario:** persona natural o jurídica a cuyo favor se concede el registro sanitario y que tiene la titularidad del producto.
+- **Registrante:** persona natural o jurídica autorizada por el titular para gestionar el registro, renovación o modificación ante la autoridad competente. Puede ser el mismo titular.
+- **Representante legal:** persona que representa al titular y responde ante la autoridad competente en los asuntos relacionados con el registro.
+- **Regente veterinario:** profesional médico veterinario autorizado conforme a la legislación nacional para ejercer la dirección técnica, científica y profesional del establecimiento.
 
-El Anexo K lista los productos de uso veterinario que no están sujetos a registro.<sup><a href="#source-1">1</a></sup>
+La solicitud de registro debe cumplir con las firmas y sellos establecidos en el RTCA. Asimismo, debe acompañarse del poder notariado correspondiente cuando el registrante actúe en representación del titular.<sup><a href="#source-1">1</a></sup> Vea [qué es el titular del registro sanitario](/resources/what-is-a-registration-holder) para decidir a nombre de quién queda el registro.
 
-## Documentos para un registro común
+## Tipos de registro sanitario
 
-El numeral 5.3.1 pide:<sup><a href="#source-1">1</a></sup>
+El RTCA contempla dos modalidades:<sup><a href="#source-1">1</a></sup>
 
-- Solicitud en el formulario A1 o A2 del Anexo A, firmada y sellada por el regente y el registrante.
-- Poder notariado del titular a favor del registrante. Si un poder vigente ya cubre registrar, renovar y modificar el producto, no hace falta presentarlo de nuevo.
-- **Certificado de Libre Venta (CLV)** original, emitido por la autoridad del país de origen según el Anexo B.
-- Fórmula cuali-cuantitativa completa, en original.
-- Métodos de análisis físico, químico y biológico, reconocidos internacionalmente o validados por el fabricante.
-- Certificado de análisis de un lote comercial (o de un lote piloto si el producto no se ha comercializado, salvo biológicos).
-- Proyecto de etiquetas, inserto y material de empaque.
-- Estudios científicos o literatura reconocida que respalden eficacia, estabilidad, seguridad y calidad para cada especie, según el Anexo C, con un resumen en español.
-- Muestra y estándar analítico, cuando los pida la autoridad.
-- Contrato de maquila cuando fabrica una empresa distinta al titular.
-- Comprobante de pago.
+- **Registro sanitario común.** Aplica a los medicamentos veterinarios y productos afines que no se encuentran incluidos en el listado armonizado de productos sujetos a registro simplificado.
+- **Registro sanitario simplificado.** Aplica únicamente a los productos incluidos en el listado del Anexo J del RTCA.
 
-El Anexo C detalla el respaldo técnico. Para fármacos incluye, entre otros, el proceso de elaboración, estudios de estabilidad y, cuando aplique, estudios de eliminación de residuos o de comprobación del período de retiro. Los genéricos agregan estudios de bioequivalencia, y las moléculas nuevas agregan pruebas de seguridad en la especie destino, estudios clínicos de eficacia y estudios de efectos no deseados.<sup><a href="#source-1">1</a></sup>
+Es importante aclarar que un registro simplificado no significa que el producto esté exento de registro sanitario ni que sea automáticamente de libre venta.
 
-Las combinaciones a dosis fijas deben demostrar una ventaja de la combinación frente a cada ingrediente por separado.<sup><a href="#source-1">1</a></sup>
+El Anexo K establece los productos que están exentos de registro sanitario, conforme a las condiciones y supuestos allí indicados.<sup><a href="#source-1">1</a></sup>
 
-## El Certificado de Libre Venta
+## Requisitos para el registro sanitario común
 
-El Anexo B fija el contenido del CLV: debe ser original, vigente y con el trámite consular correspondiente, y su texto indica el gobierno del país que lo solicita.<sup><a href="#source-1">1</a></sup> Por eso planifique un CLV para cada país de destino. Otras reglas del CLV:<sup><a href="#source-1">1</a></sup>
+De acuerdo con el numeral 5.3.1 del RTCA 65.05.51:18, la solicitud debe acompañarse de los siguientes documentos:<sup><a href="#source-1">1</a></sup>
 
-- Los países reconocen una validez máxima de dos años desde su emisión, o menos si el certificado lo dice. Debe estar vigente al presentar la solicitud.
-- Si el CLV de un país fuera de Centroamérica no trae toda la información del Anexo B, se agrega un documento complementario de la misma autoridad.
-- Si el producto no se vende en el país de origen, se presenta un certificado de producto para exportación que explique por qué no se comercializa allí.
+1. Formulario de solicitud A1 o A2 del Anexo A, según corresponda, firmado y sellado por el regente veterinario y el registrante.
+2. Poder notariado del titular a favor del registrante.
+3. Certificado de Libre Venta (CLV), original, emitido por la autoridad competente del país de origen, conforme al Anexo B.
+4. Fórmula de composición cualitativa y cuantitativa completa, emitida por el fabricante.
+5. Métodos y metodología de análisis físico, químico y biológico, según corresponda.
+6. Certificado de análisis de un lote comercial del producto terminado.
+7. Proyecto de etiquetas, etiquetas, inserto y material de empaque, cuando corresponda.
+8. Estudios científicos o literatura reconocida que respalden la eficacia, estabilidad, seguridad y calidad del producto para las especies de destino solicitadas.
+9. Muestra del producto terminado en su envase original, cuando la autoridad competente lo requiera.
+10. Estándar analítico primario o secundario, cuando lo requiera la autoridad competente.
+11. Contrato de maquila actualizado, cuando el producto sea fabricado por una empresa distinta del nuevo titular del registro.
+12. Comprobante de pago, cuando corresponda.
 
-Todos los documentos oficiales del país de origen y los poderes deben cumplir sus trámites legales y consulares.<sup><a href="#source-1">1</a></sup> Las etiquetas, estuches e insertos se presentan en español.<sup><a href="#source-1">1</a></sup>
+Los requisitos técnicos específicos se desarrollan en el Anexo C del reglamento. Para medicamentos genéricos y moléculas nuevas deben considerarse los estudios adicionales que correspondan según su naturaleza, composición, eficacia y seguridad.<sup><a href="#source-1">1</a></sup>
 
-## Período de retiro: el calendario por molécula
+En el caso de combinaciones de principios activos a dosis fijas, el RTCA exige demostrar que la combinación ofrece ventajas farmacológicas significativas frente a cada ingrediente por separado, sin incrementar de manera significativa los riesgos para la salud animal, la salud humana o el medio ambiente.<sup><a href="#source-1">1</a></sup>
 
-Para medicamentos que se usan en especies que producen alimentos, el Apéndice I del Anexo C exige comprobar el período de retiro o descarte una vez en la vida comercial de cada producto. Los estudios se piden por grupo de principio activo según un calendario gradual, con fechas distintas para Costa Rica y para los otros cinco países.<sup><a href="#source-1">1</a></sup> La comprobación se hace por producto, no por principio activo.<sup><a href="#source-1">1</a></sup>
+## Certificado de Libre Venta (CLV)
+
+El Certificado de Libre Venta es uno de los documentos fundamentales para el registro de productos veterinarios importados. Debe ser emitido por la autoridad competente del país de origen y cumplir con las condiciones establecidas en el Anexo B del RTCA.<sup><a href="#source-1">1</a></sup>
+
+Entre las consideraciones más importantes se encuentran:<sup><a href="#source-1">1</a></sup>
+
+- Debe presentarse en original.
+- Debe cumplir con los requisitos de legalización y autenticación aplicables.
+- Debe identificar el producto y contener la información exigida por el Anexo B.
+- Debe estar vigente al momento de presentar la solicitud.
+
+El RTCA establece que los Certificados de Libre Venta tienen una validez máxima de dos años desde su emisión, o el período menor que indique el propio certificado. El certificado de análisis también tiene una validez de dos años.<sup><a href="#source-1">1</a></sup>
+
+Si el producto no se comercializa en el país de origen, deberá presentarse un certificado de la autoridad competente para productos destinados a la exportación que explique las razones por las cuales no se comercializa.<sup><a href="#source-1">1</a></sup>
+
+Es recomendable revisar estos requisitos antes de solicitar el CLV al fabricante, para evitar documentos incompletos o que deban emitirse nuevamente.
+
+## Estudios de eficacia, seguridad, calidad y períodos de retiro
+
+El Anexo C establece los requisitos técnicos y científicos que deben respaldar el registro sanitario. Para los productos destinados a animales productores de alimentos, debe prestarse especial atención a la documentación relacionada con residuos y períodos de retiro.<sup><a href="#source-1">1</a></sup>
+
+El período de retiro corresponde al tiempo que debe transcurrir entre la última administración del medicamento y la obtención de tejidos comestibles o productos provenientes del animal tratado, de modo que los residuos en los alimentos se ajusten a los límites establecidos.<sup><a href="#source-1">1</a></sup>
+
+El Apéndice I del Anexo C exige comprobar el período de retiro o descarte una vez en la vida comercial de cada producto. Los estudios se piden por grupo de principio activo según un calendario gradual, con fechas distintas para Costa Rica y para los otros cinco países. La comprobación se hace por producto, no por principio activo.<sup><a href="#source-1">1</a></sup>
 
 La autoridad de Panamá recordó en 2025 que los usuarios no estaban aportando este estudio y publicó su calendario: por ejemplo, enrofloxacina y florfenicol desde 2023, y bencimidazoles (tiabendazol) y anfenicoles (tianfenicol) desde 2026.<sup><a href="#source-3">3</a></sup> Revise en qué año le toca a su molécula antes de presentar un registro o una renovación.
 

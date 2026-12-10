@@ -68,3 +68,15 @@ Note on scans: sources 3, 4, 6 and 9 are scanned PDFs with no text layer. Quotes
    ES: ¿Son Q130 (registro) y Q150 (renovación) lo que cobra hoy el DRCPFA, con los análisis del LNS cobrados aparte?
 
 When Laura confirms, add `reviewedBy: "Laura Vidal"` to both en.md and es.md.
+
+## Laura's review in the dashboard (2026-12-08): changes requested
+
+| Q | Answer | Her comment (short) | Change made |
+|---|---|---|---|
+| 1 SIAMED only | No | Electronic filing does not necessarily mean every physical document or requirement is gone | Step 5: added that SIAMED Web filing does not necessarily remove all paper documents; ask us what is delivered on paper today |
+| 2 Samples before registration | No (comment says yes) | Samples and standards are still required before the registration is issued; since October 2025 the LNS takes them after the Sección de Revisión de Métodos de Ensayo approves the dossier | Step 7 and the documents list: samples and standards before the registration is issued; the October 2025 change stated as "in our experience" |
+| 3 NT 77 faster | Yes | Potentially faster; MSPAS statements support a quicker track | FAQ and homologation section: "in our experience potentially faster", no timeline. Removed the El Salvador comparison |
+| 4 Number lost after expiry | No | Cannot say Guatemala removes the RTCA six-month option | Renewal section: the Guatemalan rules do not mention the option, which does not mean it was removed; still file before expiry |
+| 5 Fees Q130 / Q150 | Yes | Confirmed | No change |
+
+Open: the October 2025 LNS change has no official source we could find (web search on 2026-12-10 found nothing on medicamentos.mspas.gob.gt or agn.gt). If Laura has the LNS notice, add it as a source and drop "in our experience". Her answer to Q2 was "No" but the comment reads as "Yes"; the text follows the comment.

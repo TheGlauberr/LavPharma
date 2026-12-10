@@ -8,7 +8,7 @@ countries:
   - Central America
 sector: human
 published: "2026-11-24"
-updated: "2026-11-25"
+updated: "2026-12-10"
 lastVerified: "2026-11-24"
 faq:
   - q: "Is there a single drug registration valid in all of Central America?"
@@ -170,3 +170,7 @@ The five year validity comes from the RTCA, which applies in all six countries.<
 4. **Plan legalized originals.** Each authority needs originals or legalized copies, legalized under its own rules, and every certificate must still be valid when filed.<sup><a href="#source-1">1</a></sup>
 5. **Pick the route per country:** a national registration, mutual recognition if the product is made in the region, Panama's abbreviated route if your product is approved by a listed high standard authority, or the joint evaluation if your molecule is one it accepts.<sup><a href="#source-1">1</a>, <a href="#source-3">3</a>, <a href="#source-8">8</a></sup>
 6. **Keep the files in step after approval.** Post-registration changes follow Annex 1 of the RTCA in every country where you hold a registration, and changes must be approved before renewal is granted.<sup><a href="#source-1">1</a></sup>
+
+## In short
+
+Use RTCA 11.03.59:18 (Pharmaceutical Products. Medicines for Human Use. Registration Requirements) as the reference for the general registration requirements. Each country still has its own local rules with their own particulars, so we recommend checking the specific requirements with a local registrant before you start any filing.

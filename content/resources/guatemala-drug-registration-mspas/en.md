@@ -8,7 +8,7 @@ countries:
   - Guatemala
 sector: human
 published: "2026-11-25"
-updated: "2026-11-25"
+updated: "2026-12-10"
 lastVerified: "2026-11-25"
 faq:
   - q: "Which authority grants medicine registrations in Guatemala?"
@@ -18,7 +18,7 @@ faq:
   - q: "How late can I file the renewal?"
     a: "Technical Standard 90 of 2023 allows the renewal application to be filed up to the last day the registration is valid. An application filed after expiry is handled as a new registration, according to Technical Standard 27-2010."
   - q: "Is there a shorter route for products approved by the FDA or the EMA?"
-    a: "Technical Standard 77 governs the homologation of registrations for chemically synthesized pharmaceutical specialties and vaccines already registered by a regulatory authority of high maturity and performance as defined by the WHO, according to the lists the DRCPFA publishes. Ask us how this route is working today before you plan your timelines around it."
+    a: "Technical Standard 77 governs the homologation of registrations for chemically synthesized pharmaceutical specialties and vaccines already registered by a regulatory authority of high maturity and performance as defined by the WHO, according to the lists the DRCPFA publishes. In our experience it can be faster than a standard registration, but the MSPAS does not publish a timeline. Ask us how long it is taking today."
   - q: "How much does registration cost?"
     a: "Government Agreement 53-2022 sets Q130 for a medicine registration and Q150 for a renewal, paid to the DRCPFA. Tests by the National Health Laboratory are charged separately, per test. Confirm the current amounts before paying."
   - q: "How long does it take?"
@@ -126,9 +126,9 @@ The distributor matters too: the application is denied if the manufacturer or th
 2. **Confirm your distributor's sanitary licence**, because without it the application is denied.<sup><a href="#source-1">1</a></sup>
 3. **Assemble the dossier** with the documents listed below.
 4. **Pay the DRCPFA and LNS fees** and obtain the 63-A2 receipts that go into the dossier.<sup><a href="#source-8">8</a></sup>
-5. **File the application.** The DRCPFA publishes video tutorials on creating a user account and filing a registration application on its SIAMED Web platform.<sup><a href="#source-11">11</a></sup> Ministerial Agreement 263-2025 provides that paper files already in progress keep being reviewed alongside electronic ones, in order of filing.<sup><a href="#source-9">9</a></sup>
+5. **File the application.** The DRCPFA publishes video tutorials on creating a user account and filing a registration application on its SIAMED Web platform.<sup><a href="#source-11">11</a></sup> Ministerial Agreement 263-2025 provides that paper files already in progress keep being reviewed alongside electronic ones, in order of filing.<sup><a href="#source-9">9</a></sup> Filing the application through SIAMED Web does not necessarily mean every paper document or physical requirement has gone away. Ask us which supporting documents are delivered on paper today.
 6. **Answer the review notes.** If the dossier falls short, the DRCPFA issues a deficiency note (nota de reparo). The Law for the Simplification of Administrative Requirements and Procedures allows files returned for corrections to be archived if the applicant does not move them forward for more than three months.<sup><a href="#source-9">9</a></sup>
-7. **LNS testing.** In the standard route, the LNS reviews the dossier, samples and reference standards, tests the samples and issues a certificate of analysis. The DRCPFA issues the registration certificate once the analysis passes.<sup><a href="#source-8">8</a></sup>
+7. **LNS testing.** In the standard route, the LNS reviews the dossier, samples and reference standards, tests the samples and issues a certificate of analysis. The DRCPFA issues the registration certificate once the analysis passes.<sup><a href="#source-8">8</a></sup> The RTCA allows samples and reference standards to be requested after registration, under each country's law,<sup><a href="#source-2">2</a></sup> but for a new imported pharmaceutical specialty Guatemala still requires them before the registration is issued. In our experience, since October 2025 the LNS asks for them after its Test Methods Review Section (Sección de Revisión de Métodos de Ensayo) approves the dossier.
 8. **Receive the registration certificate**, valid for five years.<sup><a href="#source-1">1</a></sup>
 
 ## Documents from the foreign manufacturer
@@ -149,7 +149,7 @@ Guatemala adds its own requirements under Government Agreement 712-99:<sup><a hr
 
 - **Sworn statement on patents.** You must state whether any patents in force in Guatemala cover the product or its uses. If they do, you must show that you hold the patent or have the patent holder's written authorization. The application is not processed without this statement.
 - **Test data protection.** For a new product, in addition to the CPP, you must provide the written consent of whoever obtained the approval in another country, or evidence that the approval took effect more than five years ago.
-- **Samples and reference standards** for the LNS, with the certificate of analysis of the raw material standards. According to the DRCPFA summary table, in a standard registration of a pharmaceutical specialty the dossier is also delivered to the LNS.<sup><a href="#source-7">7</a></sup>
+- **Samples and reference standards** for the LNS, with the certificate of analysis of the raw material standards. According to the DRCPFA summary table, in a standard registration of a pharmaceutical specialty the dossier is also delivered to the LNS.<sup><a href="#source-7">7</a></sup> They are delivered before the registration is issued (see step 7).
 
 Four general RTCA rules apply to every document: each certificate must be valid when filed (two years if it states no validity), documents are filed as originals or legalized copies, in Spanish or translated, and corrections are not accepted unless backed by the issuer.<sup><a href="#source-2">2</a></sup> In its homologation standard, the DRCPFA asks for a sworn translation and for foreign documents to comply with Articles 37 and 38 of the Judiciary Law (Ley del Organismo Judicial).<sup><a href="#source-3">3</a></sup>
 
@@ -162,7 +162,7 @@ Four general RTCA rules apply to every document: each certificate must be valid 
 - The legal representative must notify the import of the first lot so the LNS can check its quality, and the product is subject to market sampling.<sup><a href="#source-3">3</a></sup>
 - For homologation files already pending on paper, Ministerial Agreement 263-2025 orders a simplified review of the CPP, the labelling and the stability study.<sup><a href="#source-9">9</a></sup>
 
-El Salvador has a similar recognition route on paper that is not applied today, so do not take this route's timelines for granted. Ask us how it is working in practice.
+In our experience, homologation can be faster than a standard registration. The MSPAS does not publish a timeline for this route, so ask us how long it is taking today before you plan around it.
 
 **Mutual recognition.** The procedure in Annex II of Resolution 446-2021 applies to registrations of medicines originating in the RTCA member states.<sup><a href="#source-2">2</a></sup> The DRCPFA has its own form to request it (F-AS-p-01).<sup><a href="#source-10">10</a></sup> If your product is made outside Central America, this route does not apply.
 
@@ -189,4 +189,4 @@ The registration lasts five years and is renewed at the holder's request, after 
 - **If it expires.** Government Agreement 712-99 provides that if the renewal is not filed before expiry, the DRCPFA cancels the registration.<sup><a href="#source-1">1</a></sup> Technical Standard 27-2010 adds that applications received after expiry are processed as new registrations.<sup><a href="#source-5">5</a></sup>
 - **What to file.** Technical Standard 27-2010 asks for, among other items, the application signed by the responsible pharmacist and the holder or legal representative, a sworn statement that the formula, specifications, packaging, insert, manufacturing and manufacturing site have not changed, and a current CPP or Certificate of Free Sale.<sup><a href="#source-5">5</a></sup>
 
-The RTCA allows a holder to ask, within six months after expiry and with justified cause, to keep the original registration number.<sup><a href="#source-2">2</a></sup> The Guatemalan rules cited above are stricter, so do not let your registration expire.
+The RTCA allows a holder to ask, within six months after expiry and with justified cause, to keep the original registration number.<sup><a href="#source-2">2</a></sup> The Guatemalan rules cited above do not mention that option, but that does not mean Guatemala has removed it. Do not count on it when you plan: file the renewal before expiry.

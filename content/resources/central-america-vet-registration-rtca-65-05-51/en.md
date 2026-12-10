@@ -8,7 +8,7 @@ countries:
   - Central America
 sector: vet
 published: "2026-11-25"
-updated: "2026-11-25"
+updated: "2026-12-10"
 lastVerified: "2026-11-25"
 faq:
   - q: "What is the current version of the Central American veterinary medicines RTCA?"
@@ -57,102 +57,146 @@ related:
 | Local team | A legal representative in the country and a veterinary technical director<sup><a href="#source-1">1</a></sup> |
 | Fees and review times | Set by each country; the RTCA does not set them |
 
-## What RTCA 65.05.51:18 is
+## Introduction
 
-It is the Central American technical regulation that sets the registration and control rules for veterinary medicines, related products, and the establishments that register, make, sell, split or store them.<sup><a href="#source-1">1</a></sup> Its full Spanish name is *Medicamentos Veterinarios, Productos Afines y sus Establecimientos. Requisitos de Registro Sanitario y Control*.
+The registration of veterinary medicines and related products in Central America is governed by the Central American Technical Regulation RTCA 65.05.51:18, *Medicamentos Veterinarios, Productos Afines y sus Establecimientos. Requisitos de Registro Sanitario y Control* (Veterinary Medicines, Related Products and their Establishments. Registration and Control Requirements).<sup><a href="#source-1">1</a></sup>
 
-COMIECO Resolution 436-2020, of 10 December 2020, fully replaced the previous version, RTCA 65.05.51:08 of 2010, and repealed the resolutions that had amended it. The new version entered into force on **10 August 2021**.<sup><a href="#source-2">2</a></sup> Panama's authority confirms that date in a 2025 notice.<sup><a href="#source-3">3</a></sup>
+The regulation harmonizes the technical and documentary requirements to register, renew, amend and control veterinary medicines and related products, and to register the establishments involved in these activities. It applies in Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup>
 
-The registration of raw materials and of veterinary compounded (magistral) preparations is outside the regulation and follows each country's law.<sup><a href="#source-1">1</a></sup>
+Although the technical requirements are harmonized across the region, each country keeps its own competent authority, administrative procedure, fees and filing channels. So **there is no single registration that automatically lets you sell a product in every Central American country.**
 
-## Who registers in each country
+## Legal basis and entry into force
 
-The RTCA always refers to "the competent authority" of each member state without naming it. The committee that drafted the regulation included:<sup><a href="#source-1">1</a></sup>
+RTCA 65.05.51:18 was approved by Resolution 436-2020 of the Council of Ministers of Central American Economic Integration (COMIECO) on 10 December 2020 and entered into force on **10 August 2021**. It replaced RTCA 65.05.51:08.<sup><a href="#source-2">2</a></sup> Panama's authority confirms that date in a 2025 notice.<sup><a href="#source-3">3</a></sup>
 
-| Country | Institution on the committee |
+The regulation sets the requirements for:<sup><a href="#source-1">1</a></sup>
+
+- Registration of veterinary medicines and related products.
+- Renewal and amendment of registrations.
+- Registration and renewal of veterinary establishments.
+- Recognition of registrations between member states.
+- Control of product quality, safety and efficacy.
+
+Outside its scope are the registration of raw materials used to make veterinary medicines and veterinary magistral formulations, which follow each country's national law.<sup><a href="#source-1">1</a></sup>
+
+## Competent authorities in Central America
+
+Each member state's competent authority applies the RTCA. These institutions took part in drafting the regulation:<sup><a href="#source-1">1</a></sup>
+
+| Country | Institution that took part in drafting the RTCA |
 |---|---|
 | Guatemala | Ministry of Agriculture, Livestock and Food (MAGA-VISAR) |
 | El Salvador | Ministry of Agriculture and Livestock (MAG) |
-| Honduras | Secretariat of Agriculture and Livestock (SENASA) |
+| Honduras | Secretariat of Agriculture and Livestock (SAG-SENASA) |
 | Nicaragua | Institute of Agricultural Protection and Health (IPSA) |
 | Costa Rica | Ministry of Agriculture and Livestock (MAG-SENASA) |
 | Panama | Ministry of Agricultural Development (MIDA) |
 
-Watch El Salvador. The law of the Superintendencia de Regulación Sanitaria (SRS), in force since 2024, gives the SRS the power to grant registrations for pharmaceutical products for both human and veterinary use.<sup><a href="#source-4">4</a></sup> Check with us which institution takes your type of product today.
+**Important:** the table lists the institutions that took part in drafting the regulation. To know where to file an application today, check each country's current competent authority and procedure.
 
-## There is no single regional registration
+In El Salvador, for example, take into account the later rules that created the Superintendencia de Regulación Sanitaria (SRS) and its powers over pharmaceutical products for veterinary use.<sup><a href="#source-4">4</a></sup>
 
-As with human medicines, the RTCA harmonizes requirements, but each country grants its own registration. On approval, the authority enters the product in its register, assigns a number under the harmonized coding in Annex H, and issues the registration certificate.<sup><a href="#source-1">1</a></sup> Commercial imports are only authorized for products with a current registration (or one being renewed).<sup><a href="#source-1">1</a></sup>
+## Is there a regional registration?
 
-## Establishments are registered too
+No. The RTCA sets harmonized requirements, but each country must approve and register the product on its own.
 
-The RTCA requires every veterinary establishment to be registered. The list includes manufacturers, splitters, traders (importers, exporters, wholesalers and distributors), pharmacies, warehouses, **registration offices** (oficinas registrantes) and **non-manufacturing registration holders**.<sup><a href="#source-1">1</a></sup>
+Once a registration is approved, the competent authority assigns a number under the harmonized coding system in Annex H and issues the matching certificate.<sup><a href="#source-1">1</a></sup>
 
-The general requirements for an establishment are:<sup><a href="#source-1">1</a></sup>
+So a registration obtained in Guatemala does not, on its own, allow the product to be sold in El Salvador, Honduras, Nicaragua, Costa Rica or Panama.
 
-- An operating authorization under each country's rules.
-- A **legal representative in the country** of registration.
-- A power of attorney granted by the registration holder. Guatemala, Honduras and Panama do not ask for this power to register the establishment, but they do ask for it to register products.
-- A **veterinary technical director** (regente veterinario).
-- Incorporation documents for a company, or identity documents for an individual.
+## Registration of veterinary establishments
 
-An establishment registration lasts five years, and its renewal is filed from three months before expiry.<sup><a href="#source-1">1</a></sup>
+The RTCA requires establishments involved in manufacturing, selling, storing, repackaging and managing registrations of veterinary medicines to hold the matching registration and authorization from the competent authority. They include:<sup><a href="#source-1">1</a></sup>
 
-## Who is who in a veterinary registration
+- Manufacturers.
+- Repackagers.
+- Traders, importers and exporters.
+- Wholesalers and distributors.
+- Veterinary pharmacies or outlets.
+- Warehouses.
+- Registration offices (oficinas registrantes).
+- Registration holders that are not manufacturers.
+- Contract manufacturers (maquiladores).
 
-The RTCA uses different terms from the human medicines regulation:<sup><a href="#source-1">1</a></sup>
+The general requirements include:<sup><a href="#source-1">1</a></sup>
 
-- **Holder or owner of the registration (titular o propietario):** the individual or company in whose favor a product's registration is granted, for marketing it.
-- **Registrant (registrante):** the individual or company authorized by the holder to register the product with the authority. It can be the holder itself.
-- **Legal representative:** whoever represents the holder and answers to the authority for the registration.
-- **Veterinary technical director (regente veterinario):** the veterinarian authorized to run the technical side of veterinary establishments.
+1. An operating authorization under national law.
+2. A legal representative in the country where registration is sought.
+3. Documents that support the representation, where applicable.
+4. A veterinary technical director (regente veterinario) authorized under national law.
+5. The company's incorporation documents or the applicant's identification.
 
-The application is signed and sealed by the regente and the registrant, with a notarized power of attorney from the holder in favor of the registrant.<sup><a href="#source-1">1</a></sup> See [what a registration holder is](/en/resources/what-is-a-registration-holder) to decide whose name the registration should be in.
+An establishment registration is valid for five years, and its renewal can be filed from three months before expiry up to the expiry date.<sup><a href="#source-1">1</a></sup>
 
-## Two types of registration
+## The parties in a registration
 
-The RTCA sorts products into four risk groups, from restricted products sold only on a retained prescription to over-the-counter products, and defines two types of registration:<sup><a href="#source-1">1</a></sup>
+To follow the procedure, it helps to tell these parties apart:<sup><a href="#source-1">1</a></sup>
 
-- **Standard registration (registro sanitario común)**, for all veterinary medicines and related products not on the simplified registration list.
-- **Simplified registration (registro sanitario simplificado)**, for products on the harmonized list in Annex J. A simplified registration does not mean the product can be sold over the counter.
+- **Registration holder or owner:** the natural or legal person in whose favor the registration is granted and who owns the product.
+- **Registrant:** the natural or legal person the holder authorizes to handle the registration, renewal or amendment before the competent authority. It can be the holder itself.
+- **Legal representative:** the person who represents the holder and answers to the competent authority on matters related to the registration.
+- **Veterinary technical director (regente veterinario):** a veterinarian authorized under national law to carry out the technical, scientific and professional direction of the establishment.
 
-Annex K lists veterinary products that do not need registration.<sup><a href="#source-1">1</a></sup>
+The application must carry the signatures and stamps the RTCA requires, and it must come with the matching notarized power of attorney when the registrant acts on behalf of the holder.<sup><a href="#source-1">1</a></sup> See [what a registration holder is](/en/resources/what-is-a-registration-holder) to decide whose name the registration goes in.
 
-## Documents for a standard registration
+## Types of registration
 
-Section 5.3.1 asks for:<sup><a href="#source-1">1</a></sup>
+The RTCA provides two types:<sup><a href="#source-1">1</a></sup>
 
-- Application on form A1 or A2 of Annex A, signed and sealed by the regente and the registrant.
-- Notarized power of attorney from the holder in favor of the registrant. If a current power already covers registering, renewing and changing the product, it does not need to be filed again.
-- Original **Certificate of Free Sale (CFS)** issued by the authority of the country of origin, following Annex B.
-- Complete qualitative and quantitative formula, as an original.
-- Physical, chemical and biological test methods, internationally recognized or validated by the manufacturer.
-- Certificate of analysis of a commercial batch (or a pilot batch if the product has not been marketed, except for biologics).
-- Draft labels, insert and packaging.
-- Scientific studies or recognized literature supporting efficacy, stability, safety and quality for each species, under Annex C, with a summary in Spanish.
-- A sample and an analytical standard, when the authority asks for them.
-- A contract manufacturing (maquila) agreement when a company other than the holder makes the product.
-- Proof of payment.
+- **Standard registration (registro sanitario común).** For veterinary medicines and related products that are not on the harmonized list of products eligible for simplified registration.
+- **Simplified registration (registro sanitario simplificado).** Only for products on the Annex J list of the RTCA.
 
-Annex C sets out the technical support. For drugs it includes, among other items, the manufacturing process, stability studies and, where applicable, residue depletion or withdrawal period verification studies. Generics add bioequivalence studies, and new molecules add safety tests in the target species, clinical efficacy studies and studies of unwanted effects.<sup><a href="#source-1">1</a></sup>
+A simplified registration does not mean the product is exempt from registration, nor that it is automatically sold over the counter.
 
-Fixed dose combinations must show an advantage of the combination over each ingredient on its own.<sup><a href="#source-1">1</a></sup>
+Annex K lists the products that are exempt from registration, under the conditions it sets out.<sup><a href="#source-1">1</a></sup>
 
-## The Certificate of Free Sale
+## Requirements for a standard registration
 
-Annex B sets the content of the CFS: it must be an original, current, with the corresponding consular formalities, and its text names the government of the country requesting it.<sup><a href="#source-1">1</a></sup> So plan one CFS for each destination country. Other CFS rules:<sup><a href="#source-1">1</a></sup>
+Under section 5.3.1 of RTCA 65.05.51:18, the application must come with these documents:<sup><a href="#source-1">1</a></sup>
 
-- The countries recognize a maximum validity of two years from issue, or less if the certificate says so. It must be valid when the application is filed.
-- If a CFS from a country outside Central America lacks any of the Annex B information, add a supplementary document from the same authority.
-- If the product is not sold in its country of origin, file a certificate for export products that explains why it is not sold there.
+1. Application form A1 or A2 of Annex A, as applicable, signed and stamped by the veterinary technical director and the registrant.
+2. Notarized power of attorney from the holder in favor of the registrant.
+3. Original Certificate of Free Sale (CFS), issued by the competent authority of the country of origin, following Annex B.
+4. Full qualitative and quantitative formula, issued by the manufacturer.
+5. Physical, chemical and biological test methods, as applicable.
+6. Certificate of analysis of a commercial batch of the finished product.
+7. Draft labels, labels, package insert and packaging material, as applicable.
+8. Scientific studies or recognized literature supporting the product's efficacy, stability, safety and quality for the target species requested.
+9. A sample of the finished product in its original packaging, when the competent authority asks for it.
+10. A primary or secondary analytical standard, when the competent authority asks for it.
+11. An up to date contract manufacturing agreement, when the product is made by a company other than the new registration holder.
+12. Proof of payment, where applicable.
 
-All official documents from the country of origin and all powers of attorney must complete their legal and consular formalities.<sup><a href="#source-1">1</a></sup> Labels, cartons and inserts are filed in Spanish.<sup><a href="#source-1">1</a></sup>
+Annex C of the regulation sets out the specific technical requirements. Generics and new molecules need the additional studies that fit their nature, composition, efficacy and safety.<sup><a href="#source-1">1</a></sup>
 
-## Withdrawal periods: a calendar by molecule
+For fixed dose combinations of active ingredients, the RTCA requires proof that the combination offers significant pharmacological advantages over each ingredient alone, without significantly increasing the risks to animal health, human health or the environment.<sup><a href="#source-1">1</a></sup>
 
-For medicines used in food-producing species, Appendix I of Annex C requires each product's withdrawal period to be verified once in its commercial life. The studies are phased in by active ingredient group under a calendar, with different years for Costa Rica and for the other five countries.<sup><a href="#source-1">1</a></sup> The verification is done per product, not per active ingredient.<sup><a href="#source-1">1</a></sup>
+## Certificate of Free Sale (CFS)
 
-In 2025 Panama's authority reminded applicants that they were not filing this study and published its calendar: for example, enrofloxacin and florfenicol from 2023, and benzimidazoles (thiabendazole) and amphenicols (thiamphenicol) from 2026.<sup><a href="#source-3">3</a></sup> Check which year applies to your molecule before you file a registration or a renewal.
+The Certificate of Free Sale is one of the key documents for registering imported veterinary products. It must be issued by the competent authority of the country of origin and meet the conditions in Annex B of the RTCA.<sup><a href="#source-1">1</a></sup>
+
+The main points:<sup><a href="#source-1">1</a></sup>
+
+- It must be filed as an original.
+- It must meet the applicable legalization and authentication requirements.
+- It must identify the product and contain the information Annex B requires.
+- It must be valid when the application is filed.
+
+The RTCA gives Certificates of Free Sale a maximum validity of two years from issue, or the shorter period the certificate itself states. The certificate of analysis is also valid for two years.<sup><a href="#source-1">1</a></sup>
+
+If the product is not sold in the country of origin, you must file a certificate from the competent authority for products intended for export that explains why it is not sold there.<sup><a href="#source-1">1</a></sup>
+
+Check these requirements before you ask the manufacturer for the CFS, so you do not end up with incomplete documents or ones that have to be issued again.
+
+## Efficacy, safety, quality and withdrawal period studies
+
+Annex C sets out the technical and scientific requirements that must support the registration. For products used in food producing animals, pay special attention to the documents on residues and withdrawal periods.<sup><a href="#source-1">1</a></sup>
+
+The withdrawal period is the time that must pass between the last dose of the medicine and the collection of edible tissue or products from the treated animal, so that residues in food stay within the set limits.<sup><a href="#source-1">1</a></sup>
+
+Appendix I of Annex C requires the withdrawal or discard period to be proven once in the commercial life of each product. The studies are required by active ingredient group on a phased calendar, with different dates for Costa Rica and for the other five countries. The proof is per product, not per active ingredient.<sup><a href="#source-1">1</a></sup>
+
+Panama's authority noted in 2025 that applicants were not submitting this study and published its calendar: for example, enrofloxacin and florfenicol from 2023, and benzimidazoles (thiabendazole) and amphenicols (thiamphenicol) from 2026.<sup><a href="#source-3">3</a></sup> Check which year applies to your molecule before you file a registration or a renewal.
 
 ## Good Manufacturing Practice
 

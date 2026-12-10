@@ -67,3 +67,21 @@ Note on sources: source 1 is a text PDF of the RTCA annex hosted by Guatemala's 
    ES: ¿Un fabricante extranjero necesita que su representante local esté registrado como establecimiento (oficina registrante o titular no fabricante) antes de registrar productos en cada país?
 
 When Laura confirms, add `reviewedBy: "Laura Vidal"` to both en.md and es.md.
+
+## Laura's review in the dashboard (2026-12-08): changes requested
+
+She did not answer the 5 questions. Instead her notes hold her own Spanish rewrite of the article, sections 1 to 10. The notes stop mid-word in section 10 ("tejidos comestible") at 9,959 characters: the dashboard's notes field caps at 10,000, so the rest was cut off.
+
+What was done:
+- Sections "Qué es" to "Período de retiro" were replaced with her text (sections 1 to 10), with source numbers added, as `##` headings without numbers. en.md is a translation.
+- Section 10 was completed from the RTCA 3.34 definition and the existing calendar paragraphs.
+- Sections after that (BPM, reconocimiento, vigencia, cómo ordenar) are unchanged, waiting for the rest of her text.
+
+Checked against the RTCA text (maga.gob.gt copy, 2026-12-10):
+- Establishment renewal: she wrote "hasta tres meses antes de su vencimiento". RTCA 4.4 says "desde tres meses antes hasta su fecha de vencimiento". Kept the RTCA wording.
+- Power of attorney: she wrote "del fabricante o titular". RTCA 5.3.1 b says "Poder notariado del titular". Kept "del titular".
+- Official name: she wrote "Medicamentos Veterinarios y Productos Afines. ...". The full name includes "y sus Establecimientos". Kept the full name.
+- Matches the text: Maquiladores in the establishments list (RTCA 4, h), CLV max two years and certificate of analysis two years (6 b), combinations without raising risks to animal health, human health and environment (5.3.2.1), Annex K exemption list, "Secretaría de Agricultura y Ganadería" for Honduras.
+- Her text drops the line that the CLV names the requesting government (Annex B model: "a solicitud del gobierno de (nombre del país)"), so the CLV section no longer says to plan one CLV per country. "Cómo ordenar el trabajo" step 3 still says it. Question 3 is still open.
+
+Still open: questions 1 to 5 above (unanswered), and the rest of her text after section 10.
