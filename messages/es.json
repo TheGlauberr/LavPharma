@@ -174,9 +174,9 @@
     "heading": "Presencia local <em>en El Salvador.</em>",
     "lead": "Nuestro equipo trabaja desde una oficina y una bodega en San Juan Opico, El Salvador.",
     "photos": {
-      "office": { "caption": "Oficina en San Juan Opico", "alt": "Equipo de LavPharma trabajando en la oficina" },
-      "storage": { "caption": "Áreas separadas para producto en cuarentena, vencido y dañado", "alt": "Estantería y gabinete con llave rotulado Producto de cuarentena" },
-      "warehouse": { "caption": "Bodega y patio de carga", "alt": "Exterior de la bodega con camiones en el patio de carga" }
+      "office": { "title": "Oficina", "caption": "Oficina en San Juan Opico", "alt": "Equipo de LavPharma trabajando en la oficina" },
+      "storage": { "title": "Almacenamiento", "caption": "Áreas separadas para producto en cuarentena, vencido y dañado", "alt": "Estantería y gabinete con llave rotulado Producto de cuarentena" },
+      "warehouse": { "title": "Bodega", "caption": "Bodega y patio de carga", "alt": "Exterior de la bodega con camiones en el patio de carga" }
     }
   },
   "Contact": {
