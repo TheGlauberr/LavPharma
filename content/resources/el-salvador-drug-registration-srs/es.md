@@ -1,6 +1,6 @@
 ---
-title: "Cómo registrar un medicamento en El Salvador: requisitos de la SRS, proceso y titular del registro"
-description: "Cómo registrar un medicamento de uso humano en El Salvador ante la SRS: base legal, documentos del fabricante, quién puede ser titular, vigencia y tarifas."
+title: "Registro de medicamentos en El Salvador: requisitos y tarifario SRS"
+description: "Tarifario SRS y requisitos para registrar un medicamento en El Salvador: USD 600 a 1,500 según el producto, documentos, titular del registro y vigencia."
 answer: "Los medicamentos de uso humano en El Salvador se registran ante la Superintendencia de Regulación Sanitaria (SRS), que sustituyó a la Dirección Nacional de Medicamentos (DNM) el 7 de agosto de 2024. El expediente sigue el reglamento centroamericano RTCA 11.03.59:18 y el Reglamento General de la Ley de Medicamentos, y lo presenta un profesional químico farmacéutico apoderado por el dueño del producto. El registro tiene una vigencia de cinco años y los documentos deben estar en español o con traducción oficial."
 targetQuery: "registro sanitario medicamentos El Salvador SRS"
 type: guide
@@ -145,7 +145,7 @@ La ley de la SRS le permite reconocer oficialmente decisiones regulatorias de ag
 
 Un reglamento de 2013, que sigue publicado en el sitio de la SRS, describe una vía de reconocimiento para medicamentos registrados por agencias de referencia como la FDA o la Agencia Europea de Medicamentos.<sup><a href="#source-5">5</a></sup> Según nuestra experiencia, la SRS no aplica hoy esa vía, así que no cuente con ella al planificar sus plazos. Una aprobación de una agencia de referencia sigue siendo útil en el expediente. Consúltenos por el estado actual.
 
-## Tarifas
+## Tarifario de la SRS
 
 El tarifario publicado en el sitio de la SRS fija estos precios para obtener el registro, renovarlo o agregar un fabricante alterno:<sup><a href="#source-6">6</a></sup>
 
