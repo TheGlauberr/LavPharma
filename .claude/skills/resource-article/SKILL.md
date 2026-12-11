@@ -9,7 +9,8 @@ description: Draft one Resources article (regulatory guide) for the LAV PHARMA s
 
 1. Read `docs/resources-plan.md` and `content/resources/_backlog.md`. Pick the next planned item.
 2. Read the country ledger in `content/resources/_facts/<country>.md`. Re-check any fact older than 90 days.
-3. Work on a branch `resources/<slug>`. Never commit to main.
+3. Read `lessons.md` in this folder: what Laura has corrected so far and the self-check to run before she sees a draft.
+4. Work on a branch `resources/<slug>`. Never commit to main.
 
 ## Research rules
 
@@ -54,7 +55,8 @@ REVIEW.md holds:
 
 1. A claims table: `| # | Claim | Source | Source text |`, with the quoted Spanish source text.
 2. A list of what could not be verified.
-3. Up to 5 yes/no questions for Laura.
+3. Up to 5 yes/no questions for Laura, written as `lessons.md` section 6 says.
+4. The self-check from `lessons.md`, ticked.
 
 The PR description repeats the claims table and the questions, plus the preview link for the Spanish article. When Laura confirms, apply her answers, add `reviewedBy: "Laura Vidal"` to both locales and update the ledger.
 
