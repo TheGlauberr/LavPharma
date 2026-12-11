@@ -1,14 +1,14 @@
 ---
 title: "How to Register a Medicine in Panama: DNFD Requirements, Fast Routes, Fees and Registration Holder"
 description: "How to register a human medicine in Panama with the DNFD: Law 419, documents from the manufacturer, local representative, fast routes, fees and validity."
-answer: "Human medicines in Panama are registered with the Dirección Nacional de Farmacia y Drogas (DNFD) of the Ministry of Health, under Law 419 of 2024 and Executive Decree 27 of 2024. A lawyer files the application with the endorsement of a responsible pharmacist and the Colegio Nacional de Farmacéuticos, and the holder needs a legal representative residing in Panama. A registration is valid for five years, and products already registered by a WHO Listed Authority can use a recognition route in which the DNFD answers within 10 business days of receiving a complete application and the payment."
+answer: "Human medicines in Panama are registered with the Dirección Nacional de Farmacia y Drogas (DNFD) of the Ministry of Health, under Law 419 of 2024 and Executive Decree 27 of 2024. A lawyer files the application with the endorsement of a responsible pharmacist and the Colegio Nacional de Farmacéuticos, and the holder needs a legal representative residing in Panama. A registration is valid for five years. A 2025 decree also creates a recognition route for products already registered by a WHO Listed Authority, and gives the DNFD 10 business days to assign the number."
 targetQuery: "panama drug registration DNFD"
 type: guide
 countries:
   - Panama
 sector: human
 published: "2026-11-28"
-updated: "2026-12-04"
+updated: "2026-12-10"
 lastVerified: "2026-12-04"
 faq:
   - q: "Who registers medicines in Panama?"
@@ -18,7 +18,7 @@ faq:
   - q: "How long is a medicine registration in Panama valid?"
     a: "Five years, renewable at the end of each period (Law 419, Art. 48). If you file the renewal with complete requirements at least three months before expiry, you can keep importing and selling while it is processed. If the registration expires without a renewal request, it loses its validity and its number."
   - q: "Is there a faster route for products approved by the FDA, EMA or other strict authorities?"
-    a: "Yes, two. Executive Decree 2 of 2025, as amended in June 2025, sets an automatic recognition route for medicines registered in countries whose regulator is a WHO Listed Authority (WLA), with a response within 10 business days of receiving the application, or its correction, and the payment, and no prior laboratory analysis. Law 419 also keeps an abbreviated procedure for products registered and marketed in countries with high standard authorities recognized by executive decree."
+    a: "The rules describe two. Executive Decree 2 of 2025, as amended in June 2025, creates an automatic recognition route, with no prior laboratory analysis, for medicines registered in countries whose regulator is a WHO Listed Authority (WLA); the decree gives the DNFD 10 business days to assign the number from receipt of the application, or its correction, and the payment. Law 419 also keeps an abbreviated procedure for products registered and marketed in countries with high standard authorities recognized by executive decree. Confirm with a local registrant how the DNFD applies each route to your product today."
   - q: "How much does registration cost in Panama?"
     a: "Executive Decree 27 sets the DNFD service fees: B/. 500 for a chemical synthesis medicine, B/. 750 for innovators, biologics, biotechnological products and biosimilars, B/. 750 for the abbreviated route and B/. 500 for a mutual recognition certificate. Renewals cost the same. Quality control analysis is charged separately by the reference laboratory."
   - q: "Do labels have to be in Spanish?"
@@ -72,7 +72,7 @@ related:
 | Local presence | A legal representative residing in Panama, authorized by the holder<sup><a href="#source-5">5</a></sup> |
 | Language | Spanish, or translated by an authorized public translator; labels must include Spanish<sup><a href="#source-1">1</a></sup> |
 | Official fee | B/. 500 to 750 depending on the route and product type<sup><a href="#source-2">2</a></sup> |
-| Legal time limits | WLA recognition: 10 business days from receipt of the application, or its correction, and the payment. Standard route: 20 business days after a satisfactory lab analysis, and up to 60 business days for the analysis<sup><a href="#source-1">1</a>, <a href="#source-3">3</a></sup> |
+| Time limits set by the rules | WLA recognition: 10 business days from receipt of the application, or its correction, and the payment. Standard route: 20 business days after a satisfactory lab analysis, and up to 60 business days for the analysis<sup><a href="#source-1">1</a>, <a href="#source-3">3</a></sup> |
 
 ## Who regulates medicines in Panama
 
@@ -102,7 +102,7 @@ The Colegio Nacional de Farmacéuticos also endorses (refrenda) every applicatio
 ## Step by step
 
 1. **Appoint your local team.** Grant the powers of attorney to the legal representative in Panama, the lawyer and the responsible pharmacist.<sup><a href="#source-2">2</a>, <a href="#source-5">5</a></sup>
-2. **Choose the route.** Regular, abbreviated, WLA recognition or Central American mutual recognition. See the routes below.
+2. **Choose the route.** The rules provide for the regular route, the abbreviated route, WLA recognition and Central American mutual recognition. See the routes below, and confirm with a local registrant which one applies to your product today.
 3. **Collect the manufacturer's documents**, legalized or apostilled and in Spanish.
 4. **File online.** The lawyer files the digital file on the DNFD platform, with the pharmacist's and the Colegio's endorsements and proof of payment of the service fee.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup>
 5. **Public notice.** The DNFD publishes the application on the MINSA website or in its bulletin, so that third parties can oppose it on the grounds of unauthorized use of test data. An opposition is heard by the courts, and the court can order the DNFD to suspend the registration procedure.<sup><a href="#source-1">1</a></sup>
@@ -153,7 +153,7 @@ Executive Decree 2 of 2025, as amended by Executive Decree 12 of 2025, sets an a
 - A legalized or apostilled copy of the registration, or equivalent document, from the WLA authority.
 - Simple copies of the GMP certificate (legalized or apostilled), zone IVb stability studies, formula, labels, certificate of analysis, specifications, monograph, insert, sample, analytical method and its validation. Biologics and innovators also need a summary of safety and efficacy studies and of the manufacturing process.
 
-The DNFD must assign the number within 10 business days of receiving the application, or its correction, and the payment to the Ministry of Economy and Finance. If it has observations, it notifies them once, and you have 10 business days to correct them. The DNFD checks that the product type is covered by the authority's WLA listing before assigning the number.<sup><a href="#source-3">3</a>, <a href="#source-4">4</a></sup> Products that need bioequivalence studies still follow the national rules.<sup><a href="#source-4">4</a></sup> MINSA points applicants to the WHO's published list of WLAs; check it for your reference authority and product type.
+Under the decree, the DNFD must assign the number within 10 business days of receiving the application, or its correction, and the payment to the Ministry of Economy and Finance. If it has observations, it notifies them once, and you have 10 business days to correct them. The DNFD checks that the product type is covered by the authority's WLA listing before assigning the number.<sup><a href="#source-3">3</a>, <a href="#source-4">4</a></sup> Products that need bioequivalence studies still follow the national rules.<sup><a href="#source-4">4</a></sup> MINSA points applicants to the WHO's published list of WLAs; check it for your reference authority and product type. The 10 business day limit is the one the decree sets; we found no official data on actual times. The decrees also do not say whether this route requires the first imported lot quality analysis that the abbreviated procedure requires.
 
 ### The abbreviated procedure
 
@@ -165,11 +165,11 @@ The latest list of high standard countries published on the DNFD site is in Exec
 
 ## Mutual recognition for Central American products
 
-Medicines manufactured in a Central American country register in Panama through mutual recognition, following the RTCA.<sup><a href="#source-5">5</a></sup> Under Annex II of Resolution 446-2021, Panama decides within 30 business days, and the application needs the Colegio Nacional de Farmacéuticos endorsement.<sup><a href="#source-8">8</a></sup> The DNFD fee for a certificate by mutual recognition is B/. 500.<sup><a href="#source-2">2</a></sup> Read our [RTCA 11.03.59 explainer](/en/resources/central-america-rtca-11-03-59) for how the regional rules work.
+According to the DNFD, medicines manufactured in a Central American country must register in Panama through mutual recognition, meeting the RTCA requirements.<sup><a href="#source-5">5</a></sup> Annex II of Resolution 446-2021 gives Panama 30 business days to decide and requires the Colegio Nacional de Farmacéuticos endorsement.<sup><a href="#source-8">8</a></sup> In Executive Decree 27, this route appears only in the fee table: B/. 500 for a certificate by mutual recognition.<sup><a href="#source-2">2</a></sup> Read our [RTCA 11.03.59 explainer](/en/resources/central-america-rtca-11-03-59) for how the regional rules work.
 
 ## Alternate manufacturing sources
 
-Panama allows a separate registration for an alternate manufacturing source. Manufacturers, affiliates, subsidiaries or companies with the same parent can obtain one when a valid registration already exists, for the same medicine made in another country or by labs authorized by the brand or patent owner. The legal representative files it through a lawyer, with its own documents and samples for prior analysis. The DNFD issues it within 30 calendar days after a satisfactory analysis.<sup><a href="#source-1">1</a></sup> The DNFD says the prior analysis applies in the regular route but not in the abbreviated route.<sup><a href="#source-5">5</a></sup>
+Law 419 allows a separate registration for an alternate manufacturing source. Manufacturers, affiliates, subsidiaries or companies with the same parent can obtain one when a valid registration already exists, for the same medicine made in another country or by labs authorized by the brand or patent owner. The legal representative files it through a lawyer, with its own documents and samples for prior analysis. The law gives the DNFD up to 30 calendar days after a satisfactory analysis to issue it.<sup><a href="#source-1">1</a></sup> The DNFD says the prior analysis applies in the regular route but not in the abbreviated route.<sup><a href="#source-5">5</a></sup>
 
 ## Fees
 
@@ -185,7 +185,7 @@ Executive Decree 27 sets the DNFD service fees, in balboas (B/.):<sup><a href="#
 | Priority processing for innovators (new, renewal and modification) | 1,000 | |
 | Change of holder | 200 | |
 
-The DNFD's own fee page shows the same amounts for the items it lists.<sup><a href="#source-7">7</a></sup> Law 419 provides for a yearly review of these fees against the price index, so the amounts can change.<sup><a href="#source-1">1</a></sup> Quality control analysis is charged separately, at the rate set by the reference laboratory, and the Colegio Nacional de Farmacéuticos sets its own fee for the endorsement.<sup><a href="#source-2">2</a></sup> For innovators with the priority fee, the DNFD gave an estimated response time of fifteen business days.<sup><a href="#source-5">5</a></sup>
+The DNFD's own fee page shows the same amounts for the items it lists.<sup><a href="#source-7">7</a></sup> Law 419 provides for a yearly review of these fees against the price index, so the amounts can change.<sup><a href="#source-1">1</a></sup> Quality control analysis is charged separately, at the rate set by the reference laboratory, and the Colegio Nacional de Farmacéuticos sets its own fee for the endorsement.<sup><a href="#source-2">2</a></sup> The decree does not say whether the priority fee is paid on top of the registration fee.
 
 ## Validity and renewal
 
@@ -196,5 +196,9 @@ A registration is valid for five years and can be renewed at the end of each per
 - If the registration expires without a renewal request, it loses its validity and its number, and you must file a new registration. Within six months after expiry, you can ask to keep the original number with a justified cause, but you cannot sell the product during that period.<sup><a href="#source-1">1</a></sup>
 - Changes are not accepted in the last six months before expiry; they must be filed with the renewal.<sup><a href="#source-2">2</a></sup>
 - If the DNFD has observations on a renewal, you have three months to correct them and can keep selling meanwhile. If you do not, the renewal is returned and the product cannot be sold.<sup><a href="#source-2">2</a></sup>
+
+## In short
+
+Use the official rules cited in this guide as your base, and confirm the DNFD's current requirements with a local registrant before you file, because the authority's practice can differ from the published text. If you need help with your product, ask us.
 
 General information, not regulatory advice. Rules and fees change; ask us to confirm the current requirements for your product.

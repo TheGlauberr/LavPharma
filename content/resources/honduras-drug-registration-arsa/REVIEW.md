@@ -46,6 +46,11 @@ Updated on 2026-12-04 after the Fable fact check (reviews/fable-honduras-drug-re
 | 34 | Shorter resolution periods are extraordinary, at the applicant's request, subject to ARSA's availability. | [5] Segundo | "podrá A SOLICITUD DEL PETICIONARIO, disminuir el Plazo de Resolución de las Autorizaciones Sanitarias de conformidad a la disponibilidad de la Institución ... se detallan los PLAZOS EXTRAORDINARIOS" |
 | 35 | Mutual recognition L 41,955.48 tied to an 8 day period; no other period shown. | [4] page source data | "Reconocimiento de Mutuo Registro Sanitario ... Medicamentos de uso humano (Sintesis Química) ... Nueva ... {"8 Dias":"41955.48"}" |
 | 36 | RTCA section 7 list introduced as "the main items" (7.12, 7.13, 7.15 not listed; country notes not checked). | [2] RTCA 7 | "7.12. Estándares analíticos" / "7.13. Muestras de producto terminado, según cantidad armonizada para realizar los análisis" |
+| 37 | (2026-12-10, lesson 3) Holder: the Reglamento does not say expressly whether the holder can be a foreign company with no presence in Honduras; the form only asks for name and country. Replaces "which suggests" in rows 11 and 32. | [1] Art. 71.1 d | "d. Nombre y país del titular del producto" (no other holder rule found in Arts. 4, 58, 71) |
+| 38 | (2026-12-10, lesson 2) The general list in Art. 71 does not include the CPP, GMP certificate or stability study; those come from the RTCA. Checked by re-reading Art. 71 in source 1 (CPP, GMP and stability appear in Art. 72 for orphan drugs and in Art. 77 for mutual recognition, not in Art. 71). | [1] Art. 71 | "Los requisitos generales para el registro sanitario, según el tipo de producto, en concordancia con los RTCA ... son: 1. Solicitud ... 2. Fórmula cuali-cuantitativa ... 3. Metodología analítica ... 4. Especificaciones técnicas ... 5. Descripción del proceso de fabricación ... 6. Contrato de fabricación ... 13. Cuota de recuperación ... 14. Otros que la ARSA considere" |
+| 39 | (2026-12-10, lesson 2) Reglamento sets no own alternate manufacturing rule for chemically synthesized medicines (Art. 67 lists other product types and defers to RTCAs that allow alternate manufacturing). Article now says "On these texts, plan for one registration per manufacturing site" instead of "unless we confirm otherwise". | [1] Art. 67; [2] 6.14 | See rows 15 and 16. |
+| 40 | (2026-12-10, lesson 2) The Reglamento defines "autoridad reguladora estricta" but does not repeat the RTCA rule on accepting a strict authority CPP (term found only in Art. 4 definitions when searching the text). | [1] Art. 4 | "Autoridad reguladora estricta: Son aquellas definidas en el proceso de precalificación de la herramienta mundial de la OMS/OPS ..." |
+| 41 | (2026-12-10, lessons 1 and 3) Reliance worded as "ARSA may rely" and "will issue" a list; online filing worded as the calculator's "online mode", not as a confirmed filing channel; shorter periods called extraordinary in the FAQ and steps; reliance removed as a step option. | [3] Art. 2, 9; [4]; [5] Segundo | See rows 20, 23, 27, 34. |
 
 ## Not verified, so not stated as fact
 
@@ -60,8 +65,11 @@ Updated on 2026-12-04 after the Fable fact check (reviews/fable-honduras-drug-re
 
 ## Questions for Laura (yes/no)
 
-1. Is ARSA already accepting reliance filings for medicines approved by FDA, EMA or other ML4 authorities under Acuerdo 0258-ARSA-2025?
-2. Can a foreign titular register a medicine in Honduras with only a local profesional responsable (no separate Honduran legal representative)?
-3. Are the calculator amounts (for example L 3,496.29 for 120 business days online, chemical synthesis) what ARSA charges today for a new registration?
-4. Are new medicine registrations filed online today, and does ARSA usually meet the resolution period that was paid for?
-5. For chemically synthesized medicines, does Honduras still require a separate registration for each manufacturing site?
+Updated 2026-12-10. Same list as reviews/laura-to-check-v2.md.
+
+1. Línea (FAQ): "No encontramos esa lista publicada, así que no planifique plazos con esta vía hasta confirmar con nosotros cómo la aplica hoy la ARSA."
+   ¿La ARSA recibe hoy solicitudes de registro de medicamentos por la vía de reliance del Acuerdo 0258-ARSA-2025?
+2. Línea: "No confirmamos cuál de las dos reglas aplica la ARSA a los medicamentos, así que renueve antes del vencimiento."
+   ¿La ARSA acepta hoy la renovación extemporánea de un medicamento hasta seis meses después del vencimiento, como dice el artículo 65 de su Reglamento?
+3. Línea: "pero el Reglamento no dice expresamente si el titular puede ser una empresa extranjera sin presencia en Honduras."
+   ¿La ARSA acepta como titular del registro a una empresa extranjera sin sociedad constituida en Honduras?

@@ -1,24 +1,24 @@
 ---
 title: "Cómo registrar un medicamento en Ecuador: requisitos de ARCSA, homologación y titular del registro"
 description: "Cómo registrar un medicamento de uso humano en Ecuador ante ARCSA: norma de 2025, homologación, documentos del fabricante, titular local, vigencia y tasas."
-answer: "Los medicamentos de uso humano en Ecuador se registran ante la Agencia Nacional de Regulación, Control y Vigilancia Sanitaria (ARCSA) según la Resolución ARCSA-DE-2024-058-DASP, que sustituyó al Acuerdo Ministerial 586. El solicitante presenta el trámite en línea por la Ventanilla Única Ecuatoriana y debe contar con RUC, permiso de funcionamiento de un establecimiento farmacéutico y un químico farmacéutico responsable. Los medicamentos aprobados por agencias de referencia pueden usar la homologación, y el registro tiene una vigencia de cinco años."
+answer: "Los medicamentos de uso humano en Ecuador se registran ante la Agencia Nacional de Regulación, Control y Vigilancia Sanitaria (ARCSA) según la Resolución ARCSA-DE-2024-058-DASP, que sustituyó al Acuerdo Ministerial 586. El solicitante presenta el trámite en línea por la Ventanilla Única Ecuatoriana y debe contar con RUC, permiso de funcionamiento de un establecimiento farmacéutico y un químico farmacéutico responsable. La norma prevé una vía de homologación para medicamentos aprobados por agencias de referencia, y el registro tiene una vigencia de cinco años."
 targetQuery: "registro sanitario medicamentos Ecuador ARCSA"
 type: guide
 countries:
   - Ecuador
 sector: human
 published: "2026-11-28"
-updated: "2026-12-04"
+updated: "2026-12-10"
 lastVerified: "2026-12-04"
 faq:
   - q: "¿Qué norma rige hoy el registro de medicamentos en Ecuador?"
     a: "La Resolución ARCSA-DE-2024-058-DASP, publicada en el Registro Oficial 731 del 28 de enero de 2025. Derogó expresamente el Acuerdo Ministerial 586 de 2010 y entró en vigencia seis meses después de su suscripción, el 30 de diciembre de 2024. El instructivo externo IE-B.3.2.1-MG-01, versión 5 (septiembre de 2026), detalla cómo aplicarla."
   - q: "¿Puede un fabricante extranjero ser titular del registro directamente?"
-    a: "El solicitante pasa a ser el titular cuando se otorga el registro. ARCSA verifica que el solicitante tenga RUC, permiso de funcionamiento vigente de un establecimiento farmacéutico y un químico farmacéutico responsable registrado en Ecuador. Según nuestra lectura de la norma, un fabricante sin establecimiento en Ecuador autoriza a una empresa local para que solicite y sea titular del registro."
+    a: "El solicitante pasa a ser el titular cuando se otorga el registro. ARCSA verifica que el solicitante tenga RUC, permiso de funcionamiento vigente con actividad relacionada a medicamentos de uso humano y un químico farmacéutico responsable registrado en Ecuador. Un fabricante que no cumpla esos requisitos en Ecuador autoriza a un solicitante que sí los cumpla, y ese solicitante será el titular del registro."
   - q: "¿Hay una vía más rápida para medicamentos aprobados por la FDA o la EMA?"
-    a: "Sí. La homologación reconoce los registros otorgados por autoridades catalogadas por la OMS y, durante el periodo de transición de la OMS, por las agencias del listado de alta vigilancia sanitaria de ARCSA, que incluye a la FDA, la EMA, la AEMPS de España, el MFDS de Corea y ANVISA de Brasil. La norma fija un plazo máximo de tres meses para emitir el registro, sin contar el tiempo que tarde el solicitante en responder observaciones."
+    a: "La norma prevé la homologación, que reconoce los registros otorgados por autoridades catalogadas por la OMS y, durante el periodo de transición de la OMS, por las agencias del listado de alta vigilancia sanitaria de ARCSA, que incluye a la FDA, la EMA, la AEMPS de España, el MFDS de Corea y ANVISA de Brasil. La norma fija un plazo máximo de tres meses para emitir el registro, sin contar el tiempo que tarde el solicitante en responder observaciones. No hemos confirmado cuánto tarda en la práctica."
   - q: "¿Cuánto dura un registro sanitario en Ecuador?"
-    a: "Cinco años. La reinscripción es automática si se solicita con al menos 90 días de anticipación al vencimiento y el producto no tuvo cambios ni suspensiones. Si el registro vence sin solicitud de reinscripción, hay que obtener un registro nuevo."
+    a: "Cinco años. Según la norma, la reinscripción es automática si se solicita con al menos 90 días de anticipación al vencimiento y el producto no tuvo cambios ni suspensiones. Si el registro vence sin solicitud de reinscripción, hay que obtener un registro nuevo."
   - q: "¿Cuánto tarda un registro por la vía regular?"
     a: "ARCSA no publica un plazo fijo de evaluación para la vía regular. El tiempo depende de la categoría de riesgo (alto, medio o bajo) que ARCSA asigna a cada trámite. Para productos importados, el solicitante tiene 60 días término para responder cada una de hasta dos rondas de objeciones. Consúltenos para una estimación actual para su producto."
   - q: "¿Cuánto cuesta?"
@@ -69,8 +69,8 @@ related:
 | Vigencia | Cinco años, renovable<sup><a href="#source-1">1</a></sup> |
 | Quién puede ser titular | El solicitante, que pasa a ser titular al aprobarse el registro. ARCSA verifica RUC, permiso de funcionamiento y químico farmacéutico responsable<sup><a href="#source-1">1</a></sup> |
 | Idioma | Documentación técnica en castellano o inglés; etiquetas y prospecto en castellano<sup><a href="#source-1">1</a>, <a href="#source-6">6</a></sup> |
-| Vía de confianza | Homologación de registros de agencias de referencia, emitida en un máximo de tres meses sin contar el tiempo de respuesta del solicitante<sup><a href="#source-1">1</a></sup> |
-| Tasa oficial | USD 2.258,41 para medicamento extranjero; USD 565,21 para genérico extranjero, según la ficha de gob.ec<sup><a href="#source-3">3</a></sup> |
+| Vía de confianza | Homologación de registros de agencias de referencia. La norma fija un máximo de tres meses, sin contar el tiempo de respuesta del solicitante<sup><a href="#source-1">1</a></sup> |
+| Tasa | USD 2.258,41 para medicamento extranjero; USD 565,21 para genérico extranjero, según la ficha de gob.ec<sup><a href="#source-3">3</a></sup> |
 | Plazo de evaluación | No publicado oficialmente para la vía regular; consúltenos para una estimación actual |
 
 ## Quién regula los medicamentos en Ecuador
@@ -105,11 +105,11 @@ En cada solicitud, ARCSA verifica en las bases de datos públicas que el solicit
 - En el caso de una empresa: su constitución, el nombramiento vigente del representante legal o poder inscrito en el Registro Mercantil, y el **RUC**.
 - El título del **químico farmacéutico o bioquímico farmacéutico responsable**, registrado en la SENESCYT.
 
-La ficha de gob.ec indica que puede solicitarlo una persona natural o jurídica, nacional o extranjera, con RUC.<sup><a href="#source-3">3</a></sup> La norma no dice que un fabricante extranjero no pueda ser titular, pero ARCSA verifica el permiso de funcionamiento del solicitante, así que, según nuestra lectura, un fabricante sin establecimiento en Ecuador autoriza a una empresa local para que solicite y sea titular del registro. Para los medicamentos nuevos, la norma agrega que el titular del producto solo puede autorizar a un único solicitante en el país.<sup><a href="#source-1">1</a></sup> Conviene elegir bien a ese socio.
+La ficha de gob.ec indica que puede solicitarlo una persona natural o jurídica, nacional o extranjera, con RUC.<sup><a href="#source-3">3</a></sup> La norma no dice que un fabricante extranjero no pueda ser titular, pero los requisitos de permiso de funcionamiento, RUC y químico farmacéutico responsable se aplican al solicitante, que es quien pasa a ser titular. Un fabricante que no cumpla esos requisitos en Ecuador autoriza a un solicitante que sí los cumpla, y ese solicitante será el titular del registro. Para los medicamentos nuevos, la norma agrega que el titular del producto solo puede autorizar a un único solicitante en el país.<sup><a href="#source-1">1</a></sup> Conviene elegir bien a ese socio.
 
 ## Paso a paso
 
-1. **Designe al solicitante local.** Firme una autorización del titular del producto, legalizada y apostillada, a favor de la empresa ecuatoriana que hará el trámite.<sup><a href="#source-1">1</a></sup>
+1. **Designe al solicitante.** Si el titular del producto no hace el trámite por sí mismo, firma una autorización a favor del solicitante, legalizada y apostillada o consularizada.<sup><a href="#source-1">1</a></sup>
 2. **Registre el certificado BPM extranjero.** ARCSA verifica un código del certificado de Buenas Prácticas de Manufactura (BPM) del laboratorio extranjero. Se obtiene en un trámite aparte y sin costo, y tiene la misma vigencia que el certificado BPM.<sup><a href="#source-1">1</a>, <a href="#source-7">7</a></sup>
 3. **Prepare el expediente** que se detalla abajo. Cada forma farmacéutica, dosis y concentración requiere su propia solicitud.<sup><a href="#source-1">1</a></sup>
 4. **Presente en línea.** El químico farmacéutico responsable completa el formulario en la Ventanilla Única Ecuatoriana (VUE) del portal ECUAPASS, adjunta los PDF y firma electrónicamente. Luego el representante legal la registra ante ARCSA.<sup><a href="#source-3">3</a></sup>
@@ -142,17 +142,17 @@ Los medicamentos nuevos, es decir, aquellos cuyo principio activo ingresa por pr
 
 Reglas generales para los documentos:<sup><a href="#source-1">1</a>, <a href="#source-6">6</a></sup>
 
-- Los documentos legales extranjeros deben estar apostillados o consularizados. ARCSA puede aceptarlos sin apostilla si su contenido se puede verificar en el portal oficial de la autoridad emisora.
+- Los documentos legales extranjeros deben estar apostillados o consularizados. La norma dice que ARCSA aceptará documentos sin apostilla ni consularización si su contenido se puede verificar en el portal oficial de la autoridad emisora.
 - El CPF, el certificado de exportación o el certificado de libre venta que no indique vigencia vale para Ecuador 24 meses desde su emisión.
 - La documentación técnica puede presentarse en castellano o inglés. Las etiquetas y el prospecto deben estar en castellano.
 
 ## Fabricante alterno
 
-El registro puede incluir un fabricante alterno además del principal. El alterno debe cumplir los mismos requisitos que el principal, y el solicitante debe presentar perfiles de disolución comparativos con factor de similitud F2 y estudios de estabilidad.<sup><a href="#source-1">1</a></sup>
+La norma permite incluir en el registro un fabricante alterno además del principal. El alterno debe cumplir los mismos requisitos que el principal, y el solicitante debe presentar perfiles de disolución comparativos con factor de similitud F2 y estudios de estabilidad.<sup><a href="#source-1">1</a></sup>
 
 ## Homologación de aprobaciones extranjeras
 
-La homologación es el reconocimiento oficial de un registro otorgado por una autoridad de referencia. Es una vía simplificada para medicamentos importados.<sup><a href="#source-1">1</a></sup>
+La norma define la homologación como el reconocimiento oficial de un registro otorgado por una autoridad de referencia. Es una vía simplificada para medicamentos importados. Lo que sigue es lo que dice la norma; no hemos confirmado cómo la aplica ARCSA hoy.<sup><a href="#source-1">1</a></sup>
 
 - **Qué agencias valen.** La norma se refiere a las autoridades catalogadas por la OMS. Mientras no termine el periodo de transición de la OMS, pueden usarse todas las agencias que encajan en la definición de agencias de alta vigilancia sanitaria.<sup><a href="#source-1">1</a></sup> El listado de ARCSA, actualizado al 12 de enero de 2026, tiene 46 entradas, entre ellas la FDA de Estados Unidos, la EMA, la AEMPS de España, el MFDS de Corea, ANVISA de Brasil, COFEPRIS de México, Health Canada y la PMDA de Japón.<sup><a href="#source-5">5</a></sup>
 - **Qué productos califican.** Los medicamentos del Cuadro Nacional de Medicamentos Básicos, los innovadores y los aprobados por una autoridad del listado, siempre que estén registrados y se comercialicen en ese país. También los precalificados por la OMS.<sup><a href="#source-1">1</a></sup>
@@ -161,7 +161,7 @@ La homologación es el reconocimiento oficial de un registro otorgado por una au
 - **Plazo.** La norma fija un máximo de **tres meses** para emitir el registro, sin contar el tiempo de respuesta del solicitante a las observaciones.<sup><a href="#source-1">1</a></sup>
 - **Vida útil.** Si el producto no tiene estudios de estabilidad para zona IV, la vida útil aprobada será de seis meses.<sup><a href="#source-1">1</a></sup>
 
-Si la agencia de referencia suspende o cancela el producto, ARCSA hará lo mismo en Ecuador.<sup><a href="#source-1">1</a></sup>
+Según la norma, si la agencia de referencia suspende o cancela el producto, se suspende o cancela también en Ecuador.<sup><a href="#source-1">1</a></sup>
 
 ## Tasas
 
@@ -177,7 +177,7 @@ La ficha de homologación indica los mismos montos.<sup><a href="#source-4">4</a
 
 ## Vigencia y reinscripción
 
-El registro tiene una vigencia de **cinco años**.<sup><a href="#source-1">1</a></sup> La reinscripción se solicita en línea y es automática cuando:<sup><a href="#source-1">1</a>, <a href="#source-6">6</a></sup>
+El registro tiene una vigencia de **cinco años**.<sup><a href="#source-1">1</a></sup> La reinscripción se solicita en línea y, según la norma, es automática cuando:<sup><a href="#source-1">1</a>, <a href="#source-6">6</a></sup>
 
 - se presenta con al menos 90 días de anticipación al vencimiento;
 - el producto no tuvo cambios en su uso previsto, calidad, seguridad o eficacia durante los cinco años; y
@@ -189,4 +189,8 @@ Dos reglas más importan a los titulares de productos extranjeros. El registro p
 
 ## Fijación de precios
 
-La Ley Orgánica de Salud encarga la fijación y revisión de precios de los medicamentos al consejo nacional correspondiente y prohíbe comercializarlos sin esa fijación o revisión.<sup><a href="#source-2">2</a></sup> Tenga en cuenta este paso después del registro. Consúltenos sobre el procedimiento vigente.
+La Ley Orgánica de Salud encarga la fijación y revisión de precios de los medicamentos al consejo nacional correspondiente y prohíbe comercializarlos sin esa fijación o revisión.<sup><a href="#source-2">2</a></sup> Tenga en cuenta este paso después del registro.
+
+## En conclusión
+
+Use como base las normas oficiales citadas en esta guía y confirme con un registrante local los requisitos vigentes de la ARCSA antes de presentar el expediente, porque la práctica de la autoridad puede diferir del texto publicado. Si necesita ayuda con su producto, consúltenos.

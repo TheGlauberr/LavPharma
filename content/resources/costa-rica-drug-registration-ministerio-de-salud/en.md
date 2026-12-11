@@ -1,14 +1,14 @@
 ---
 title: "How to Register a Medicine in Costa Rica: Ministerio de Salud Requirements, Regístrelo, Fast Track and Fees"
 description: "How to register a human medicine in Costa Rica: Ministerio de Salud rules, Regístrelo filing, documents, local representative, WHO-listed fast track and fees."
-answer: "Human medicines in Costa Rica are registered with the Ministerio de Salud through its Dirección de Regulación de Productos de Interés Sanitario, and every filing goes through the online Regístrelo portal. The dossier follows the Central American regulation RTCA 11.03.59:18 plus the national Decree 39294-S, which repealed the old Decree 28466-S in 2015. A registration lasts five years and the official fee is USD 500. Medicines already registered by a WHO Listed Authority can ask for a faster route with a six month target."
+answer: "Human medicines in Costa Rica are registered with the Ministerio de Salud through its Dirección de Regulación de Productos de Interés Sanitario, and the application is filed online through the Regístrelo portal. The dossier follows the Central American regulation RTCA 11.03.59:18 plus the national Decree 39294-S, which repealed the old Decree 28466-S in 2015. A registration lasts five years and Decree 28510-S sets a fee of USD 500. A 2025 resolution provides a faster route for medicines already registered by a WHO Listed Authority and gives the Ministry six months to decide."
 targetQuery: "costa rica drug registration ministerio de salud"
 type: guide
 countries:
   - Costa Rica
 sector: human
 published: "2026-11-28"
-updated: "2026-12-04"
+updated: "2026-12-10"
 lastVerified: "2026-12-04"
 faq:
   - q: "Is Decree 28466-S still the medicine registration regulation in Costa Rica?"
@@ -16,13 +16,13 @@ faq:
   - q: "How long is a medicine registration in Costa Rica valid?"
     a: "Five years. RTCA 11.03.59:18 (section 6.2) sets a five year validity. Renewal can be filed at any time before expiry and keeps the registration number. Once the registration expires, the product cannot be marketed and must be filed as a new registration."
   - q: "Can a foreign manufacturer be the registration holder?"
-    a: "The RTCA defines the holder as the person or company that owns the product and sets no residence rule for the holder. The residence rule applies to the legal representative. The holder still needs people on the ground: a legal representative who resides in Costa Rica, a pharmacist (profesional responsable) who signs the filing, and an authorized importer (droguería) designated in the registration."
+    a: "The RTCA, in force in Costa Rica through Decree 43259-COMEX-S-MEIC, defines the holder as the person or company that owns the product and sets no residence rule for the holder. The residence rule applies to the legal representative, and in the national rules we read we found no different rule for the holder. Either way, the holder needs people on the ground: a legal representative who resides in Costa Rica, a pharmacist (profesional responsable) who signs the filing, and an authorized importer (droguería) designated in the registration."
   - q: "How long does registration take?"
     a: "The Regístrelo decree sets legal maximum terms: up to 99 business days for a multisource (generic) medicine, and up to eight months for chemical innovators, for new registrations and renewals of biologics, and for new registrations and renewals of generics that must show therapeutic equivalence. The Ministry itself reported a backlog of 703 and 1,462 files (chemical synthesis and biological products) as of June 2025, so ask us for a current estimate for your product."
   - q: "Is there a faster route for products approved by the FDA, EMA or other strong regulators?"
-    a: "Yes. Ministerial Resolution MS-DM-3979-2025 gives an expedited review to medicines registered by a WHO Listed Authority with all functions for that product type, with a target of six calendar months. The applicant must send a manifestation of interest signed by the holder or its legal representative. A separate decree, 39433-S, lets the Ministry rely on clinical evaluations made by reference authorities."
+    a: "The rules provide one. Ministerial Resolution MS-DM-3979-2025 sets up an expedited review for medicines registered by a WHO Listed Authority with all functions for that product type, and gives the Ministry six calendar months to decide. The applicant must send a manifestation of interest signed by the holder or its legal representative. A separate decree, 39433-S, lets the Ministry rely on clinical evaluations made by reference authorities. Confirm with a local registrant how these routes work today before you count on them."
   - q: "How much does it cost?"
-    a: "Decree 28510-S sets the fee for medicine registration procedures at USD 500 or its equivalent in colones, paid into the Ministry of Health trust accounts at Banco Nacional de Costa Rica. The decree does not give a separate amount for renewals or changes, so confirm the amount for your procedure before paying."
+    a: "Decree 28510-S, last amended in 2005, sets the fee for medicine registration procedures at USD 500 or its equivalent in colones, paid into the Ministry of Health trust accounts at Banco Nacional de Costa Rica. The decree does not give a separate amount for renewals or changes, so confirm the amount for your procedure before paying."
 sources:
   - title: "Decreto Ejecutivo 43259-COMEX-S-MEIC: publishes Resolución 446-2021 (COMIECO-XCIV), RTCA 11.03.59:18 and Annex II mutual recognition (La Gaceta 232, Alcance 245, 2 December 2021)"
     publisher: "Procuraduría General de la República, SINALEVI"
@@ -75,9 +75,9 @@ related:
 | Validity | Five years, renewable<sup><a href="#source-1">1</a></sup> |
 | Who can hold it | The person or company that owns the product, with a legal representative residing in Costa Rica and a pharmacist (profesional responsable)<sup><a href="#source-1">1</a></sup> |
 | Language | Spanish, or with an official translation<sup><a href="#source-1">1</a>, <a href="#source-3">3</a></sup> |
-| Official fee | USD 500 or its equivalent in colones<sup><a href="#source-4">4</a></sup> |
+| Official fee | USD 500 or its equivalent in colones, under Decree 28510-S<sup><a href="#source-4">4</a></sup> |
 | Legal maximum review time | 99 business days for multisource medicines; 8 months for chemical innovators, and for new registrations and renewals of biologics and of generics that need therapeutic equivalence<sup><a href="#source-3">3</a></sup> |
-| Fast track | Six calendar months for medicines registered by a WHO Listed Authority<sup><a href="#source-6">6</a></sup> |
+| Fast track | Resolution MS-DM-3979-2025 sets six calendar months to decide on medicines registered by a WHO Listed Authority<sup><a href="#source-6">6</a></sup> |
 
 ## Who regulates medicines in Costa Rica
 
@@ -104,21 +104,21 @@ RTCA 11.03.59:18 defines the roles:<sup><a href="#source-1">1</a></sup>
 - **Profesional responsable:** a pharmacist or chemist-pharmacist responsible for the registration before the authority, authorized by the holder or its legal representative through a power of attorney.
 - **Legal representative (representante legal):** a natural or legal person that **resides in the country** where the registration is filed, authorized by the holder to answer to the authority.
 
-Costa Rica adds two practical requirements:
+The national rules add two requirements:
 
 - **An authorized importer.** Imports must be handled by an importer authorized by the holder and designated in the registration process. The importer must be a droguería (pharmaceutical wholesaler) authorized by the Ministry.<sup><a href="#source-2">2</a></sup>
 - **A Costa Rican digital signature.** Every legal act in Regístrelo must be signed with a certified digital signature issued under Costa Rica's digital signature law, and only registered users with a digital certificate can file.<sup><a href="#source-3">3</a></sup>
 
-The RTCA sets no residence rule for the holder; the residence rule applies to the legal representative. So, as we read these rules, a foreign company can own the registration, but it needs a local team: a legal representative, a profesional responsable and an importer. We can act as that local team. Ask us how we set it up.
+The RTCA sets no residence rule for the holder; the residence rule applies to the legal representative. In the national rules we read we found no different rule for the holder. So, as we read these rules, a foreign company can own the registration, but it needs a local team: a legal representative, a profesional responsable and an importer.
 
 ## Step by step
 
 1. **Appoint your local team.** Grant powers of attorney to the legal representative and the profesional responsable, and choose the importer that will be designated in the registration.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup>
-2. **Pick the route.** Check whether the product is registered by a WHO Listed Authority (fast track), whether its clinical evaluation can be recognized from a reference authority, and whether its active ingredient is on the therapeutic equivalence list.<sup><a href="#source-2">2</a>, <a href="#source-5">5</a>, <a href="#source-6">6</a></sup>
+2. **Check what your product needs.** See whether its active ingredient is on the therapeutic equivalence list.<sup><a href="#source-2">2</a></sup> If the product is registered by a WHO Listed Authority or a reference authority, read the routes described below and confirm with a local registrant how they work today before you plan around them.<sup><a href="#source-5">5</a>, <a href="#source-6">6</a></sup>
 3. **Collect the manufacturer's documents** listed below, legalized and in Spanish.
 4. **Prepare the sworn statements.** The applicant or its legal representative must declare before a notary public whether any patent in force in Costa Rica covers the product, and new products must identify the test data to be protected.<sup><a href="#source-2">2</a></sup>
-5. **Pay the fee** of USD 500, or its equivalent in colones, into the Ministry of Health trust accounts (Fideicomiso 872) at Banco Nacional de Costa Rica.<sup><a href="#source-4">4</a></sup>
-6. **File in Regístrelo.** The electronic form is signed by the profesional responsable and the documents are attached digitally.<sup><a href="#source-2">2</a>, <a href="#source-3">3</a></sup> For the fast track, also email a manifestation of interest signed digitally by the holder or its legal representative.<sup><a href="#source-6">6</a></sup>
+5. **Pay the fee** set by Decree 28510-S, USD 500 or its equivalent in colones, into the Ministry of Health trust accounts (Fideicomiso 872) at Banco Nacional de Costa Rica.<sup><a href="#source-4">4</a></sup>
+6. **File in Regístrelo.** The electronic form is signed by the profesional responsable and the documents are attached digitally.<sup><a href="#source-2">2</a>, <a href="#source-3">3</a></sup> If you use the fast track, Resolution MS-DM-3979-2025 also asks you to email a manifestation of interest signed digitally by the holder or its legal representative.<sup><a href="#source-6">6</a></sup>
 7. **Answer the Ministry's observations** and receive the registration, valid for five years.<sup><a href="#source-1">1</a></sup>
 
 ## Documents from the foreign manufacturer
@@ -147,17 +147,17 @@ Costa Rica adds these points:
 
 ## Alternate manufacturers
 
-The RTCA says that if the same product is made in different subsidiaries or countries, a separate registration is needed for each country or manufacturing laboratory. Its only exception is El Salvador, which uses the figure of alternate manufacturing.<sup><a href="#source-1">1</a></sup> Plan one Costa Rican registration per manufacturing site unless we confirm otherwise for your case.
+The RTCA says that if the same product is made in different subsidiaries or countries, a separate registration is needed for each country or manufacturing laboratory. Its only exception is El Salvador, which uses the figure of alternate manufacturing.<sup><a href="#source-1">1</a></sup> In the national rules we read we found no specific rule on a second manufacturing site. Confirm with a local registrant how the Ministry treats a second site before you plan your registrations.
 
 ## Recognition and reliance routes
 
-Costa Rica has several routes that use approvals from other regulators. None of them removes the need to file a dossier.
+Costa Rican rules describe several routes that use approvals from other regulators. None of them removes the need to file a dossier. What follows is what the texts say; confirm with a local registrant how each route works today.
 
-**WHO Listed Authority fast track.** Ministerial Resolution MS-DM-3979-2025, in force since 19 August 2025, gives an expedited review to first registrations of medicines already registered by a WHO Listed Authority (WLA) that has all regulatory functions approved for that product type. It also covers later changes to registrations that were approved through this route, where the change has equivalent requirements in the RTCA. The Regístrelo filing must show the same country of origin and holder as the CPP issued by that authority. The Ministry must resolve registrations within **six calendar months** and changes within 45 calendar days. It does not apply to homeopathic medicines, radiopharmaceuticals or natural medicinal products. This resolution replaced MS-5917-2024.<sup><a href="#source-6">6</a></sup>
+**WHO Listed Authority fast track.** Ministerial Resolution MS-DM-3979-2025, in force since 19 August 2025, provides an expedited review for first registrations of medicines already registered by a WHO Listed Authority (WLA) that has all regulatory functions approved for that product type. It also covers later changes to registrations that were approved through this route, where the change has equivalent requirements in the RTCA. The Regístrelo filing must show the same country of origin and holder as the CPP issued by that authority. The resolution gives the Ministry **six calendar months** to decide on registrations and 45 calendar days for changes. We found no official data on how long this route takes in practice today. It does not apply to homeopathic medicines, radiopharmaceuticals or natural medicinal products. This resolution replaced MS-5917-2024.<sup><a href="#source-6">6</a></sup>
 
-**Recognition of clinical evaluations.** Decree 39433-S, amended in 2023, lets the Ministry recognize the evaluation of clinical and non clinical studies, bioequivalence or biosimilarity done by a reference authority. Reference authorities include WLAs, authorities at WHO maturity level 4 (for medicines they registered after reaching that level), and authorities on WHO's transitional WLA list that are either long established (such as the FDA, EMA and EU national agencies, Health Canada, MHRA, PMDA, Swissmedic and TGA) or regional reference authorities for the Americas (ANMAT, ANVISA, CECMED, COFEPRIS, INVIMA and ISP). The reports must be the same as those approved, shown by a document from that authority or a sworn statement signed by the holder or its legal representative. When recognition applies to a chemical innovator, a biologic or a generic that needs therapeutic equivalence, the decree sets a term of 99 business days.<sup><a href="#source-5">5</a></sup>
+**Recognition of clinical evaluations.** Decree 39433-S, amended in 2023, lets the Ministry recognize the evaluation of clinical and non clinical studies, bioequivalence or biosimilarity done by a reference authority. Reference authorities include WLAs, authorities at WHO maturity level 4 (for medicines they registered after reaching that level), and authorities on WHO's transitional WLA list that are either long established (such as the FDA, EMA and EU national agencies, Health Canada, MHRA, PMDA, Swissmedic and TGA) or regional reference authorities for the Americas (ANMAT, ANVISA, CECMED, COFEPRIS, INVIMA and ISP). The reports must be the same as those approved, shown by a document from that authority or a sworn statement signed by the holder or its legal representative. When recognition applies to a chemical innovator, a biologic or a generic that needs therapeutic equivalence, the decree sets a term of 99 business days. We have not confirmed how the Ministry applies this recognition today.<sup><a href="#source-5">5</a></sup>
 
-**CPP from a strict authority.** For the first registration of a product whose safety and efficacy are not documented in the official literature, the RTCA lets Costa Rica accept a CPP issued by a strict regulatory authority that approved the product, even if it is not the country of origin or of the holder.<sup><a href="#source-1">1</a></sup>
+**CPP from a strict authority.** For the first registration of a product whose safety and efficacy are not documented in the official literature, the RTCA provides that Costa Rica may accept a CPP issued by a strict regulatory authority that approved the product, even if it is not the country of origin or of the holder.<sup><a href="#source-1">1</a></sup>
 
 **Mutual recognition.** Annex II of Resolution 446-2021 provides mutual recognition for medicines originating in the Central American member states. It does not help a product made outside the region.<sup><a href="#source-1">1</a></sup>
 
@@ -179,12 +179,16 @@ These are legal maximums, not averages. In MS-DM-3979-2025 the Ministry itself s
 
 ## Fees
 
-Decree 28510-S sets the fee provided for in Article 112 of the Ley General de Salud, for medicine registration procedures, at **USD 500** or its equivalent in colones. It is paid into the Ministry of Health trust accounts (Fideicomiso 872) at Banco Nacional de Costa Rica.<sup><a href="#source-4">4</a></sup> The decree does not list separate amounts for renewals or changes. Confirm the amount for your procedure with us before paying.
+Decree 28510-S, last amended in 2005, sets the fee provided for in Article 112 of the Ley General de Salud, for medicine registration procedures, at **USD 500** or its equivalent in colones. It is paid into the Ministry of Health trust accounts (Fideicomiso 872) at Banco Nacional de Costa Rica.<sup><a href="#source-4">4</a></sup> The decree does not list separate amounts for renewals or changes, and we found no newer official tariff. Confirm the amount for your procedure with us before paying.
 
 ## Validity and renewal
 
-The registration lasts five years.<sup><a href="#source-1">1</a></sup> Under the RTCA, renewal can be filed at any time before expiry without losing the registration number. After expiry, the product must be filed as a new registration. Within six months after expiry, the holder can ask to keep the original number with a justified cause, but cannot market the product during that period. A renewal is not granted until all pending post registration changes are approved.<sup><a href="#source-1">1</a></sup>
+The registration lasts five years.<sup><a href="#source-1">1</a></sup> Under the RTCA, renewal can be filed at any time before expiry without losing the registration number. After expiry, the product must be filed as a new registration. The RTCA also provides that, within six months after expiry, the holder may ask to keep the original number with a justified cause, without marketing the product during that period. In the national rules we read we found no mention of this option, so file the renewal before expiry. A renewal is not granted until all pending post registration changes are approved.<sup><a href="#source-1">1</a></sup>
 
 The Regístrelo decree reminds applicants that once the registration expires, the product cannot be marketed.<sup><a href="#source-3">3</a></sup> In November 2025 the Ministry extended by one year the registrations of medicines subject to therapeutic equivalence that expired between May and November 2025 and whose renewal had been filed on time, as a temporary response to its review backlog.<sup><a href="#source-8">8</a></sup> Do not count on such extensions: file renewals early.
 
 New pharmaceutical products also get five years of protection for their test data, counted from the first registration in Costa Rica.<sup><a href="#source-2">2</a></sup>
+
+## In short
+
+Use the official rules cited in this guide as your base, and confirm the Ministry of Health's current requirements with a local registrant before you file, because the authority's practice can differ from the published text. If you need help with your product, ask us.

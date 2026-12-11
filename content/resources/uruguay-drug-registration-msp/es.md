@@ -1,26 +1,26 @@
 ---
 title: "Cómo registrar un medicamento en Uruguay: requisitos del MSP, proceso y titular del registro"
 description: "Cómo registrar un medicamento de uso humano en Uruguay ante el MSP: reglas del Decreto 18/020, documentos del fabricante, titular local, plazos y aranceles."
-answer: "Los medicamentos de uso humano en Uruguay se registran ante el Departamento de Medicamentos del Ministerio de Salud Pública (MSP), según el reglamento aprobado por el Decreto 18/020. La solicitud debe presentarla una empresa habilitada por el MSP, y el importador debe ser representante exclusivo del dueño del producto, por lo que un fabricante extranjero necesita una empresa uruguaya como titular. El expediente va en formato CTD con CPP y certificado GMP, y el registro dura cinco años."
+answer: "Los medicamentos de uso humano en Uruguay se registran ante el Departamento de Medicamentos del Ministerio de Salud Pública (MSP), según el reglamento aprobado por el Decreto 18/020. El reglamento exige que la empresa solicitante esté habilitada por el MSP y que el importador sea representante exclusivo del dueño del producto, por lo que un fabricante extranjero presenta el registro por medio de una empresa uruguaya habilitada. El expediente va en formato CTD con CPP y certificado GMP, y el registro dura cinco años."
 targetQuery: "registro de medicamentos Uruguay MSP"
 type: guide
 countries:
   - Uruguay
 sector: human
 published: "2026-11-28"
-updated: "2026-12-04"
+updated: "2026-12-10"
 lastVerified: "2026-12-04"
 faq:
   - q: "¿El Decreto 521/984 sigue regulando el registro de medicamentos en Uruguay?"
     a: "No en materia de registro. El Decreto 324/999 dejó sin efecto el Título IV del Decreto 521/984, que era el capítulo de registro, y luego el Decreto 18/020 derogó el Decreto 324/999. Hoy los requisitos están en el Reglamento aprobado por el Decreto 18/020, que se aplica a los trámites ingresados desde su vigencia."
   - q: "¿Puede un fabricante extranjero ser titular del registro en Uruguay?"
-    a: "No de forma directa. La empresa solicitante debe estar habilitada por el MSP, y el importador debe ser representante exclusivo, para los productos que registra, de la empresa titular del registro en el país de origen. Además, el trámite del MSP para transferir un registro es a otro laboratorio de plaza habilitado."
+    a: "No de forma directa, según el reglamento. La empresa solicitante debe estar habilitada por el MSP, y el importador debe ser representante exclusivo, para los productos que registra, de la empresa titular del registro en el país de origen. Además, el trámite del MSP para transferir un registro es a otro laboratorio de plaza habilitado."
   - q: "¿Cuánto dura un registro de medicamento en Uruguay?"
     a: "Cinco años desde su aprobación. La renovación debe pedirse antes del vencimiento, con una antelación máxima de 90 días. Si no se solicita en tiempo y forma, el registro se da de baja."
   - q: "¿Cuánto tarda el registro?"
-    a: "El reglamento no fija un plazo total. Las solicitudes se evalúan por orden de ingreso. Si el MSP pide aclaraciones, hay 30 días corridos para responder, hasta tres veces, y el MSP tiene hasta 120 días corridos para analizar cada respuesta. Existe un trámite urgente opcional de hasta 40 días hábiles para ciertos medicamentos intercambiables. La misma ordenanza menciona un trámite urgente general anterior, pero no confirmamos que siga vigente."
+    a: "El reglamento no fija un plazo total. Las solicitudes se evalúan por orden de ingreso. Si el MSP pide aclaraciones, hay 30 días corridos para responder, hasta tres veces, y el MSP tiene hasta 120 días corridos para analizar cada respuesta. La Ordenanza 366/2024 prevé un trámite urgente opcional, con evaluación en un plazo máximo de 40 días hábiles, para ciertos medicamentos intercambiables."
   - q: "¿Cuánto cuesta?"
-    a: "La página oficial del trámite indica 30 UR más 5 UR por principio activo para una solicitud de registro nuevo. La UR (Unidad Reajustable) es una unidad indexada, por lo que el monto en pesos cambia con el tiempo. Consúltenos por la cifra vigente."
+    a: "La página oficial del trámite, actualizada en mayo de 2025, indica 30 UR más 5 UR por principio activo para una solicitud de registro nuevo. La UR (Unidad Reajustable) es una unidad indexada, por lo que el monto en pesos cambia con el tiempo. Consúltenos por la cifra vigente."
   - q: "¿Los documentos deben estar en español?"
     a: "Sí, como regla general. El reglamento exige documentación en español, aunque el MSP puede autorizar que la documentación científico técnica, total o parcialmente, se presente en otro idioma. Los documentos emitidos en el extranjero, incluidos el CPP y el certificado GMP, deben venir legalizados o apostillados."
 sources:
@@ -71,7 +71,7 @@ related:
 | Autoridad | Departamento de Medicamentos, División Evaluación Sanitaria, Dirección General de la Salud, Ministerio de Salud Pública (MSP), o el órgano que lo sustituya<sup><a href="#source-2">2</a></sup> |
 | Base legal | Decreto-Ley 15.443 y el Reglamento aprobado por el Decreto 18/020<sup><a href="#source-1">1</a>, <a href="#source-2">2</a>, <a href="#source-3">3</a></sup> |
 | Vigencia | Cinco años desde la aprobación, renovable<sup><a href="#source-2">2</a></sup> |
-| Quién puede ser titular | Una empresa habilitada por el MSP; el importador debe ser representante exclusivo del dueño del producto<sup><a href="#source-2">2</a></sup> |
+| Quién puede ser titular | Según el reglamento, la empresa solicitante debe estar habilitada por el MSP y el importador debe ser representante exclusivo del dueño del producto<sup><a href="#source-2">2</a></sup> |
 | Formato del expediente | CTD (Documento Técnico Común), según la guía M4 de ICH<sup><a href="#source-2">2</a></sup> |
 | Idioma | Español; el MSP puede aceptar documentación científico técnica en otro idioma<sup><a href="#source-2">2</a></sup> |
 | Arancel oficial | 30 UR más 5 UR por principio activo para una solicitud nueva<sup><a href="#source-3">3</a></sup> |
@@ -81,11 +81,11 @@ related:
 
 El reglamento define a la Autoridad Reguladora Nacional de Medicamentos como el Departamento de Medicamentos de la División Evaluación Sanitaria, dentro de la Dirección General de la Salud del Ministerio de Salud Pública (MSP), o el órgano que lo sustituya.<sup><a href="#source-2">2</a></sup>
 
-La regla de base es clara: todo medicamento debe registrarse en el MSP antes de usarse o comercializarse en el país.<sup><a href="#source-2">2</a></sup>
+La regla de base: todo medicamento debe registrarse en el MSP antes de usarse o comercializarse en el país.<sup><a href="#source-2">2</a></sup>
 
 ## Normas aplicables
 
-Muchas guías todavía citan el Decreto 521/984. Ese decreto reglamentó el Decreto-Ley 15.443, pero su Título IV, el capítulo de registro, quedó sin efecto por el Decreto 324/999 en 1999.<sup><a href="#source-9">9</a></sup> A su vez, el **Decreto 18/020** del 13 de enero de 2020 dejó sin efecto el Decreto 324/999, con una excepción que explicamos más abajo.<sup><a href="#source-1">1</a></sup>
+El Decreto 521/984 reglamentó el Decreto-Ley 15.443, pero su Título IV, el capítulo de registro, quedó sin efecto por el Decreto 324/999 en 1999.<sup><a href="#source-9">9</a></sup> A su vez, el **Decreto 18/020** del 13 de enero de 2020 dejó sin efecto el Decreto 324/999, con una excepción que explicamos más abajo.<sup><a href="#source-1">1</a></sup>
 
 Las normas vigentes son:
 
@@ -93,7 +93,7 @@ Las normas vigentes son:
 2. **Decretos por tipo de producto**, como el Decreto 38/015 y el Decreto 403/016, que el MSP incluye en el marco normativo del trámite.<sup><a href="#source-3">3</a></sup>
 3. **Normas de bioequivalencia.** La lista de verificación del MSP pide estudios de equivalencia biofarmacéutica para productos con principios activos del Anexo III del Decreto 12/007 y la Ordenanza 672/016, y para productos no orales y no parenterales de absorción sistémica, como los parches.<sup><a href="#source-5">5</a></sup>
 
-El Decreto 18/020 mantuvo la internalización de la Resolución GMC 23/95 del Mercosur.<sup><a href="#source-1">1</a></sup> Esa resolución trata el registro de productos registrados y elaborados en un Estado Parte del Mercosur que son similares a productos ya registrados en el Estado receptor.<sup><a href="#source-9">9</a></sup> Solo interesa a productos fabricados en un país del Mercosur.
+El Decreto 18/020 mantuvo la internalización de la Resolución GMC 23/95 del Mercosur.<sup><a href="#source-1">1</a></sup> Esa resolución trata el registro de productos registrados y elaborados en un Estado Parte del Mercosur que son similares a productos ya registrados en el Estado receptor.<sup><a href="#source-9">9</a></sup>
 
 ## Quién puede ser titular del registro
 
@@ -104,22 +104,22 @@ El reglamento deja el registro en manos locales:<sup><a href="#source-2">2</a></
 - **La Dirección Técnica responde por el expediente.** La información presentada tiene carácter de declaración jurada y es responsabilidad de la Dirección Técnica y del Representante Legal de la empresa responsable.
 - **Farmacovigilancia.** El laboratorio titular del registro debe nombrar un responsable de farmacovigilancia como interlocutor ante el MSP.
 
-El trámite de transferencia de registro del MSP confirma este modelo: permite a un laboratorio transferir sus registros a otro laboratorio de plaza habilitado, con una certificación notarial firmada por las Direcciones Técnicas y los representantes legales de ambas empresas.<sup><a href="#source-8">8</a></sup> En la práctica, el fabricante extranjero trabaja con una empresa uruguaya habilitada, por ejemplo un importador, que es titular del registro en su nombre.
+El trámite de transferencia de registro del MSP confirma este modelo: permite a un laboratorio transferir sus registros a otro laboratorio de plaza habilitado, con una certificación notarial firmada por las Direcciones Técnicas y los representantes legales de ambas empresas.<sup><a href="#source-8">8</a></sup> Según estas reglas, el fabricante extranjero presenta el registro por medio de una empresa uruguaya habilitada, por ejemplo un importador que sea su representante exclusivo.
 
 ## Paso a paso
 
-1. **Elija su titular en Uruguay.** Debe ser una empresa habilitada por el MSP y, en productos importados, su representante exclusivo para ese producto.<sup><a href="#source-2">2</a></sup>
+1. **Elija la empresa solicitante en Uruguay.** Debe ser una empresa habilitada por el MSP y, en productos importados, su representante exclusivo para ese producto.<sup><a href="#source-2">2</a></sup>
 2. **Reúna los documentos del fabricante** que listamos abajo, legalizados o apostillados, y arme el expediente en formato CTD.<sup><a href="#source-2">2</a></sup>
 3. **Pague el arancel en línea** en la Tesorería del MSP, que sella el formulario de solicitud FO-13221-002.<sup><a href="#source-3">3</a>, <a href="#source-4">4</a></sup>
-4. **Pida agenda.** El laboratorio solicitante agenda una cita por correo electrónico con la administración del Departamento de Medicamentos.<sup><a href="#source-3">3</a>, <a href="#source-4">4</a></sup>
-5. **Presente en ventanilla.** En la fecha agendada, el laboratorio entrega el formulario sellado, el recibo de pago, la lista de verificación según el tipo de producto, la documentación legal original (certificado de libre venta y GMP) si corresponde, el diseño gráfico completo del rotulado impreso a color y todo el expediente en DVD o pendrive.<sup><a href="#source-4">4</a></sup> El trámite se ingresa solo si la documentación está completa, y entonces recibe su número.<sup><a href="#source-2">2</a>, <a href="#source-4">4</a></sup>
+4. **Pida agenda.** Según la página oficial del trámite, el trámite se inicia con una agenda por correo electrónico con la administración del Departamento de Medicamentos y luego continúa en forma presencial.<sup><a href="#source-3">3</a>, <a href="#source-4">4</a></sup>
+5. **Presente la solicitud.** Según el instructivo del MSP (versión rotulada como propuesta), en la fecha agendada el laboratorio entrega el formulario sellado, el recibo de pago, la lista de verificación según el tipo de producto, la documentación legal original (certificado de libre venta y GMP) si corresponde, el diseño gráfico completo del rotulado impreso a color y todo el expediente en DVD o pendrive.<sup><a href="#source-4">4</a></sup> El trámite se ingresa solo si la documentación está completa, y entonces recibe su número.<sup><a href="#source-2">2</a>, <a href="#source-4">4</a></sup>
 6. **Responda las vistas.** El MSP evalúa por orden de ingreso. Puede pedir aclaraciones o información adicional, que deben responderse dentro de 30 días corridos. Esto puede repetirse hasta tres veces, y tras cada respuesta el MSP tiene hasta 120 días corridos para analizarla. Los plazos pueden extenderse para biotecnológicos, intercambiables o cuando hay consulta externa.<sup><a href="#source-2">2</a></sup>
 7. **Reciba la resolución.** Si en la evaluación se constata que la documentación no cumple la normativa, la solicitud se deniega sin permitir agregar lo que falta. Tras una denegación, solo se puede volver a solicitar pasados 180 días.<sup><a href="#source-2">2</a></sup>
 8. **Comunique el lanzamiento.** Aprobado el registro, la empresa debe comunicar al MSP el lanzamiento del producto con 10 días hábiles de antelación.<sup><a href="#source-2">2</a></sup>
 
 ## Documentos del fabricante extranjero
 
-La lista de verificación FO-13221-024 del MSP indica qué debe contener el expediente. Lo que normalmente aporta el fabricante extranjero es:<sup><a href="#source-5">5</a></sup>
+La lista de verificación FO-13221-024 que enlaza la página del MSP (versión 3, rotulada como propuesta) indica qué debe contener el expediente. Lo que normalmente aporta el fabricante extranjero es:<sup><a href="#source-5">5</a></sup>
 
 - **Certificado de Producto Farmacéutico (CPP)** que acredite que el producto está autorizado para venderse en el país de origen. Debe incluir la fórmula cuali-cuantitativa completa y el nombre del laboratorio que elabora el producto terminado.<sup><a href="#source-2">2</a></sup>
 - **Certificado de cumplimiento de GMP** de la planta elaboradora, emitido por una autoridad de un país miembro de ICH o por una autoridad nacional reconocida por OPS/OMS como de referencia regional. Si no se cuenta con ese certificado, el MSP inspecciona la planta a costo del interesado.<sup><a href="#source-2">2</a></sup>
@@ -143,11 +143,11 @@ Tres reglas generales:<sup><a href="#source-2">2</a></sup>
 
 ## Reconocimiento de aprobaciones extranjeras
 
-El reglamento no prevé una vía de registro por confianza (reliance) propiamente dicha. Sí ofrece tres herramientas más acotadas:
+El reglamento no prevé una vía de registro por confianza (reliance) propiamente dicha. Las normas que revisamos describen tres mecanismos más acotados. Aquí resumimos lo que dicen los textos; no confirmamos cómo los aplica hoy el MSP:
 
-- **Indicaciones terapéuticas.** El MSP puede reconocer indicaciones aprobadas, mediante la evaluación de estudios clínicos, por autoridades de países miembros de ICH o por autoridades nacionales reconocidas por OPS/OMS como de referencia regional.<sup><a href="#source-2">2</a></sup>
-- **GMP.** Un certificado GMP de esas mismas autoridades evita la inspección de la planta por el MSP.<sup><a href="#source-2">2</a></sup>
-- **Trámite urgente para intercambiables.** La Ordenanza 366/2024 permite pagar 200 UR por un "Trámite Urgente" con evaluación en un plazo máximo de 40 días hábiles, para solicitudes de registro y de modificación. La solicitud se presenta y paga primero como trámite común, luego se pide la evaluación urgente, y las 200 UR se pagan una vez que el Departamento de Medicamentos la acepta. Se aplica a medicamentos con principios activos del Anexo III del Decreto 12/007 y la Ordenanza 672/016 que requieren bioequivalencia in vivo y que cuentan con CPP de la FDA, de un país de la Unión Europea, de ANVISA o de ANMAT si son importados, o están precalificados por la OMS. El MSP puede excluir productos que no pueda evaluar en 40 días, y el plazo se suspende mientras el solicitante deba documentación.<sup><a href="#source-7">7</a></sup> La misma ordenanza recuerda un trámite urgente general anterior, creado por las Ordenanzas 126/2019 y 885/2019, de UR 50 para solicitudes de registro y modificaciones de todos los productos, con evaluación en 10 días. No confirmamos que ese trámite general siga vigente.<sup><a href="#source-7">7</a></sup>
+- **Indicaciones terapéuticas.** El reglamento permite que el MSP reconozca indicaciones aprobadas, mediante la evaluación de estudios clínicos, por autoridades de países miembros de ICH o por autoridades nacionales reconocidas por OPS/OMS como de referencia regional.<sup><a href="#source-2">2</a></sup>
+- **GMP.** El reglamento acepta un certificado GMP de esas mismas autoridades; sin ese certificado, prevé que el MSP inspeccione la planta a costo del interesado.<sup><a href="#source-2">2</a></sup>
+- **Trámite urgente para intercambiables.** La Ordenanza 366/2024 autoriza cobrar 200 UR por un "Trámite Urgente" con evaluación en un plazo máximo de 40 días hábiles, para solicitudes de registro y de modificación. La solicitud se presenta y paga primero como trámite común, luego se pide la evaluación urgente, y las 200 UR se pagan una vez que el Departamento de Medicamentos la acepta. Se aplica a medicamentos con principios activos del Anexo III del Decreto 12/007 y la Ordenanza 672/016 que requieren bioequivalencia in vivo y que cuentan con CPP de la FDA, de un país de la Unión Europea, de ANVISA o de ANMAT si son importados, o están precalificados por la OMS. El MSP puede excluir productos que no pueda evaluar en 40 días, y el plazo se suspende mientras el solicitante deba documentación.<sup><a href="#source-7">7</a></sup> La misma ordenanza recuerda un trámite urgente general anterior, creado por las Ordenanzas 126/2019 y 885/2019, de UR 50 para solicitudes de registro y modificaciones de todos los productos, con evaluación en 10 días. No encontramos un aviso oficial que confirme que ese trámite general se ofrece hoy.<sup><a href="#source-7">7</a></sup>
 
 ## Fabricantes alternos
 
@@ -155,14 +155,18 @@ El reglamento no describe un trámite propio para agregar un fabricante alterno 
 
 ## Aranceles
 
-La página oficial del trámite fija el costo de una solicitud de registro nuevo en **30 UR más 5 UR por principio activo**, que se paga en línea por adelantado en la Tesorería del MSP.<sup><a href="#source-3">3</a></sup> La UR (Unidad Reajustable) es una unidad indexada, así que consúltenos por el monto vigente en pesos. El trámite urgente opcional para intercambiables cuesta 200 UR adicionales.<sup><a href="#source-7">7</a></sup>
+La página oficial del trámite, actualizada en mayo de 2025, indica que una solicitud de registro nuevo cuesta **30 UR más 5 UR por principio activo**, que se paga en línea por adelantado en la Tesorería del MSP.<sup><a href="#source-3">3</a></sup> La UR (Unidad Reajustable) es una unidad indexada, así que consúltenos por el monto vigente en pesos. Para el trámite urgente de intercambiables, la Ordenanza 366/2024 fija 200 UR adicionales.<sup><a href="#source-7">7</a></sup>
 
 También hay un costo si registra y no lanza. El titular tiene un año desde el otorgamiento del número de registro para comercializar, prorrogable seis meses con causa fundada. Después, mantener el registro cuesta cinco veces el arancel inicial por cada prórroga anual, hasta un máximo de cinco años, y luego el registro se anula.<sup><a href="#source-2">2</a></sup>
 
 ## Vigencia y renovación
 
-El registro tiene una vigencia de **cinco años** desde su aprobación. La renovación debe pedirse antes del vencimiento, con una antelación máxima de 90 días. La renovación implica una revisión de todos los aspectos del producto según el estado de la ciencia, por lo que el MSP puede observar cualquier aspecto. En productos importados, el certificado GMP y el CPP deben volver a cumplir los requisitos del reglamento. Si la renovación no se pide en tiempo y forma, el registro se da de baja y se aplican las sanciones que correspondan.<sup><a href="#source-2">2</a></sup> La renovación se presenta en ventanilla con el original del último certificado de registro.<sup><a href="#source-6">6</a></sup>
+El registro tiene una vigencia de **cinco años** desde su aprobación. La renovación debe pedirse antes del vencimiento, con una antelación máxima de 90 días. La renovación implica una revisión de todos los aspectos del producto según el estado de la ciencia, por lo que el MSP puede observar cualquier aspecto. En productos importados, el certificado GMP y el CPP deben volver a cumplir los requisitos del reglamento. Si la renovación no se pide en tiempo y forma, el registro se da de baja y se aplican las sanciones que correspondan.<sup><a href="#source-2">2</a></sup> Según el instructivo de renovación del MSP, se presenta con el original del último certificado de registro.<sup><a href="#source-6">6</a></sup>
 
 Dos reglas más mantienen vivo el registro. Una vez en el mercado, la comercialización solo puede interrumpirse hasta 30 días, con aviso al MSP. Y si un medicamento con registro vigente no está disponible para la venta durante tres años consecutivos, el registro caduca automáticamente.<sup><a href="#source-2">2</a></sup>
+
+## En conclusión
+
+Use como base las normas oficiales citadas en esta guía y confirme con un registrante local los requisitos vigentes del MSP antes de presentar el expediente, porque la práctica de la autoridad puede diferir del texto publicado. Si necesita ayuda con su producto, consúltenos.
 
 *Información general, no asesoramiento regulatorio. Las normas y los aranceles cambian; consúltenos antes de presentar.*

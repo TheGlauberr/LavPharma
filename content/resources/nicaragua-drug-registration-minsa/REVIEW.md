@@ -6,6 +6,8 @@ Researched on 2026-11-28. Source numbers match the `sources` list in the frontma
 
 Updated on 2026-12-04 after the Fable fact check (reviews/fable-nicaragua-drug-registration-minsa.md). Rows 41 to 48 cover the changed claims. Row 41 was opened directly; the other quotes are as given in the fact check.
 
+Updated on 2026-12-10 against lessons.md: deadlines the authority must meet are now worded as "the resolution gives/sets"; mutual recognition and first import analysis are worded as "the rule says"; the six month post-expiry window and the two-year certificate rule are attributed to the RTCA only, with the national texts silent; the renewal list now gives Reglamento Art. 90 next to RTCA 9.1; the CLV plus GMP sentence (row 17) and "plan a national registration" were cut; the 30 to 60 day figure was removed from `answer`. Rows 49 to 51 cover the new wording. Sources 2 and 3 were re-opened on 2026-12-10 (text extracted from the PDFs).
+
 ## Claims
 
 | # | Claim | Source | Source text |
@@ -26,12 +28,12 @@ Updated on 2026-12-04 after the Fable fact check (reviews/fable-nicaragua-drug-r
 | 14 | Holder, legal representative (resides in country), profesional responsable definitions. | [4] RTCA 4.41, 4.39, 4.37; [7] Anexo I Art. 4 | "Representante legal: persona natural o jurídica que reside en el país donde se tramita el registro, autorizada por el titular del medicamento"; "Titular del producto o titular del registro: persona natural o jurídica propietaria del producto." |
 | 15 | Procedure left to national law. | [4] RTCA 6.18 | "El procedimiento administrativo para el trámite de registro sanitario, renovación y modificaciones se hará de acuerdo a la legislación interna de cada Estado Parte." |
 | 16 | Product unit only Nicaragua and Panama. | [4] RTCA 7.14 Nota 1 | "7.14. Un ejemplar de producto terminado." / "NOTA l. Este requisito aplica sólo para Nicaragua y Panamá." |
-| 17 | CLV plus GMP if CPP not issued; standards and samples after registration. | [4] RTCA 7.3, 7.12/7.13 Nota 1 | "En caso de que no se emita este tipo de certificado, se admite la presentación de: 7.3.1. Certificado de Libre Venta ... 7.3.2. Certificado de Buenas Prácticas de Manufactura"; "Los requisitos 7.12 y 7.13 se solicitarán posterior al registro" |
+| 17 | Standards and samples after registration (the CLV plus GMP part was cut from the article on 2026-12-10: the ANRS guide lists "CPP o CLV" without the RTCA condition). | [4] RTCA 7.3, 7.12/7.13 Nota 1 | "En caso de que no se emita este tipo de certificado, se admite la presentación de: 7.3.1. Certificado de Libre Venta ... 7.3.2. Certificado de Buenas Prácticas de Manufactura"; "Los requisitos 7.12 y 7.13 se solicitarán posterior al registro" |
 | 18 | Certificates valid at filing; two years if not stated. | [4] RTCA 6.3 | "En los casos en los que no se indique la vigencia, ésta será de 2 años para efecto del trámite de registro" |
 | 19 | One registration per country or lab; exception only El Salvador. | [4] RTCA 6.14 and Nota 1 | "deberá de tramitar un Registro Sanitario por cada país o laboratorio fabricante. NOTA 1. En el caso de El Salvador no aplica esta disposición" |
-| 20 | Renewal rules (any time before expiry, six months grace, no marketing). | [4] RTCA 9 | "La renovación podrá gestionarse en cualquier momento antes de su vencimiento ... Si durante los 6 meses posteriores al vencimiento ... no podrá comercializarlo." |
+| 20 | RTCA renewal rules (any time before expiry, six months grace, no marketing); article now says the national texts do not mention the six months (row 50). | [4] RTCA 9 | "La renovación podrá gestionarse en cualquier momento antes de su vencimiento ... Si durante los 6 meses posteriores al vencimiento ... no podrá comercializarlo." |
 | 21 | Renewal without changes documents. | [4] RTCA 9.1.1 to 9.1.5 | "9.1.1 Comprobante de pago. 9.1.2 Solicitud de renovación ... 9.1.3 Declaración jurada ... 9.1.4 Certificado de Producto Farmacéutico tipo OMS o en su defecto ... 9.1.5 Etiquetado del producto tal y como se está comercializando" |
-| 22 | Mutual recognition: medicines originating in States Parties, 10 business days, power to person residing permanently. | [4] Anexo II | "El Reconocimiento aplica a todo registro sanitario de medicamentos originarios de los Estados Parte."; "resuelve en un término de 1O días hábiles"; "a la persona física o jurídica que resida en forma permanente en el país donde se solicite el reconocimiento mutuo" |
+| 22 | Mutual recognition as described in Annex II (article now says "the annex describes"): medicines originating in States Parties, 10 business days, power to person residing permanently. | [4] Anexo II | "El Reconocimiento aplica a todo registro sanitario de medicamentos originarios de los Estados Parte."; "resuelve en un término de 1O días hábiles"; "a la persona física o jurídica que resida en forma permanente en el país donde se solicite el reconocimiento mutuo" |
 | 23 | Prerequisites: Karplus user, valid establishment licence, accepted powers incl. marketing for distributor, sample with over one year shelf life. | [5] section 3 (scan) | "Licencia Sanitaria de Funcionamiento del Establecimiento vigente. Aceptación de Poder de Representación Legal, Profesional Responsable del Trámite y Comercialización a favor del Distribuidor ... Muestra del producto a registrar con vigencia mayor a un año." |
 | 24 | Spanish or translation; name consistency. | [5] section 8 (scan) | "Todos los documentos requeridos deben estar en idioma español, si se presenta en otro idioma debe venir acompañado de su respectiva traducción." |
 | 25 | 34 item list (CPP or CLV, GMP, manufacturing agreement, formula ... product unit). | [5] section 8.1 items 19 to 34 (scan) | e.g. "22 Certificado de producto farmacéutico o certificado de libre venta del país de origen, vigente y legalizado o apostillado"; "33 Ejemplar de producto terminado para evaluación farmacéutica. Con vigencia mayor a un año" |
@@ -58,6 +60,9 @@ Updated on 2026-12-04 after the Fable fact check (reviews/fable-nicaragua-drug-r
 | 46 | 30 to 60 business days comes from the October 2024 guide, written for paper filing before RA 0015/2025. | [5] sections 3, 8.3 | "presentar formato de solicitud con timbre fiscal de 38 córdobas, en folder color azul" / "será de aproximadamente 30 a 60 días hábiles." |
 | 47 | Failed first import analysis: up to 90 business days to import a new lot, max two extra lots. | [6] Annex Art. 11 num. 12 | "En caso de obtener resultado No Conforme ... dispondrá de un máximo de 90 días hábiles para importar un nuevo lote ... Con un máximo de dos lotes adicionales al lote inicial." |
 | 48 | Ley 292 points are from the original 1998 text; no consolidated text read. | [2] | The ANRS refers to "Ley No. 292 ... y sus reformas". |
+| 49 | Reglamento: number perpetual, renewal every five years; renewal list (sworn statement same manufacturer, formula and country; updated CLV; formula; sample; fee). Opened 2026-12-10. | [3] Art. 90 | "El registro sanitario es un número perpetuo, pero la renovación es cada cinco años calendarios y se ajustarán a los siguientes requisitos: a. Declaración Jurada del laboratorio en donde haga constar de que es el mismo fabricante, la misma fórmula del principio activo y el mismo país de origen del producto ya registrado. b. Certificado de libre venta actualizado. c. Fórmula cualitativa y cuantitativa por parte del fabricante. d. Muestra del producto. e. Arancel de renovación o refrenda de registro por cinco años" |
+| 50 | Ley 292 and its Reglamento do not mention the RTCA six month post-expiry window. Checked 2026-12-10 by searching the extracted text of both for "vencimiento", "vencid", "caduc", "seis meses", "renova" and "refrend". | [2] Art. 12; [3] Arts. 90 to 93 | Ley 292 Art. 12 only: "deberá ser refrendado o renovado cada cinco años. El numero de registro sanitario asignado será perpetuo." No other match on expiry of a registration. |
+| 51 | ANRS rules provide for a foreign holder (FAQ). | [8] Circular annex (row 41) | "Autorización de Poder otorgado por el Laboratorio o Fabricante Extranjero Titular del Registro Sanitario ..." |
 
 ## Not verified, so not stated as fact (or stated with care)
 
@@ -71,12 +76,21 @@ Updated on 2026-12-04 after the Fable fact check (reviews/fable-nicaragua-drug-r
 - Ley 1068 and the consolidated Reglamento were read from La Gaceta copies on FAOLEX; legislacion.asamblea.gob.ni did not load. The Ley 292 copy on minsa.gob.ni is the original 1998 text; we did not read the 2020 or 2023 consolidated text of the law itself.
 - Bioequivalence and data protection rules in Nicaragua were not researched for this article.
 
-## Questions for Laura (yes/no)
+## Preguntas para Laura (2026-12-10, sustituyen a las anteriores)
 
-1. Is C$ 8,057.42 the amount the ANRS charges today for a new registration of a foreign human medicine?
-2. Can a foreign company be the titular directly, with no Nicaraguan entity, if a licensed local distributor acts as legal representative and its regent files?
-3. Is 30 to 60 business days still a realistic review time since filing went fully online in July 2025?
-4. Does the ANRS accept an alternate manufacturer under the same Nicaraguan registration number?
-5. Is the first import analysis (sampling and hold before the marketing release letter) applied to every new foreign medicine today?
+1. Línea: "Como el texto nacional y el RTCA no coinciden, confirme cómo trata la ANRS una segunda planta de fabricación para su producto antes de planificar los registros."
+   Pregunta: ¿La ANRS acepta hoy una segunda planta del mismo titular como fabricación alterna, con el mismo número de registro?
+   Si es sí: escribiremos "En la práctica, la ANRS acepta una segunda planta del mismo titular como fabricación alterna, con el mismo número de registro." Si es no: escribiremos "En la práctica, la ANRS pide un registro aparte para cada planta de fabricación, como indica el RTCA."
+   EN: Does the ANRS accept a second plant of the same holder today as alternate manufacturing, under the same registration number?
+
+2. Línea: "La Resolución 0015/2025 establece que, después del registro, el primer lote importado se analiza antes de venderse."
+   Pregunta: ¿La ANRS aplica hoy este análisis de primera importación, con retención del lote, a todo medicamento extranjero recién registrado?
+   Si es sí: escribiremos "La ANRS aplica este análisis a todo medicamento extranjero recién registrado." Si es no: escribiremos "La resolución prevé este análisis, pero la ANRS no lo aplica a todos los productos; consúltenos para el suyo."
+   EN: Does the ANRS apply this first import analysis, with the lot on hold, to every newly registered foreign medicine today?
+
+3. Línea: "El Anexo II de la Resolución 446-2021, publicada en La Gaceta, describe un procedimiento centroamericano de reconocimiento mutuo."
+   Pregunta: ¿La ANRS concede hoy reconocimientos mutuos de registros de medicamentos fabricados en otro país centroamericano?
+   Si es sí: escribiremos "La ANRS aplica este procedimiento a medicamentos fabricados y registrados en otro país centroamericano." Si es no: escribiremos "Aunque el anexo lo describe, la ANRS no lo aplica hoy; prevea un registro nacional."
+   EN: Does the ANRS grant mutual recognition today for medicines made in another Central American country?
 
 When Laura confirms, add `reviewedBy: "Laura Vidal"` to both en.md and es.md.

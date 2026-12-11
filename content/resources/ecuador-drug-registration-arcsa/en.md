@@ -1,24 +1,24 @@
 ---
 title: "How to Register a Medicine in Ecuador: ARCSA Requirements, Homologation and Registration Holder"
 description: "How to register a human medicine in Ecuador with ARCSA: the 2025 regulation, homologation route, manufacturer documents, local holder, validity and fees."
-answer: "Human medicines in Ecuador are registered with the Agencia Nacional de Regulación, Control y Vigilancia Sanitaria (ARCSA) under Resolution ARCSA-DE-2024-058-DASP, which replaced Ministerial Agreement 586. The applicant files online through the Ventanilla Única Ecuatoriana and must hold an Ecuadorian taxpayer number, an operating permit for a pharmaceutical establishment and a responsible pharmacist. Medicines approved by reference agencies can use a faster homologation route, and a registration is valid for five years."
+answer: "Human medicines in Ecuador are registered with the Agencia Nacional de Regulación, Control y Vigilancia Sanitaria (ARCSA) under Resolution ARCSA-DE-2024-058-DASP, which replaced Ministerial Agreement 586. The applicant files online through the Ventanilla Única Ecuatoriana and must hold an Ecuadorian taxpayer number, an operating permit for a pharmaceutical establishment and a responsible pharmacist. The regulation provides a homologation route for medicines approved by reference agencies, and a registration is valid for five years."
 targetQuery: "ecuador drug registration ARCSA"
 type: guide
 countries:
   - Ecuador
 sector: human
 published: "2026-11-28"
-updated: "2026-12-04"
+updated: "2026-12-10"
 lastVerified: "2026-12-04"
 faq:
   - q: "Which rule governs medicine registration in Ecuador today?"
     a: "Resolution ARCSA-DE-2024-058-DASP, published in Registro Oficial 731 on 28 January 2025. It expressly repealed Ministerial Agreement 586 of 2010 and took effect six months after it was signed on 30 December 2024. ARCSA's external instructions IE-B.3.2.1-MG-01, version 5 (September 2026), set out the practical details."
   - q: "Can a foreign manufacturer hold the registration directly?"
-    a: "The applicant becomes the holder once the registration is granted. ARCSA checks that the applicant has an Ecuadorian taxpayer number (RUC), a valid operating permit for a pharmaceutical establishment and a responsible pharmacist registered in Ecuador. As we read the rule, a manufacturer with no establishment in Ecuador authorizes a local company to apply and hold the registration."
+    a: "The applicant becomes the holder once the registration is granted. ARCSA checks that the applicant has an Ecuadorian taxpayer number (RUC), a valid operating permit for an activity related to human medicines and a responsible pharmacist registered in Ecuador. A manufacturer that does not meet these requirements in Ecuador authorizes an applicant that does, and that applicant becomes the registration holder."
   - q: "Is there a faster route for medicines approved by the FDA or the EMA?"
-    a: "Yes. The homologation route recognizes registrations granted by WHO Listed Authorities and, during the WHO transition period, the agencies on ARCSA's list of high surveillance agencies, which includes the FDA, the EMA, Spain's AEMPS, Korea's MFDS and Brazil's ANVISA. The rule sets a maximum of three months to issue the registration, not counting the time the applicant takes to answer observations."
+    a: "The regulation provides homologation, which recognizes registrations granted by WHO Listed Authorities and, during the WHO transition period, the agencies on ARCSA's list of high surveillance agencies, which includes the FDA, the EMA, Spain's AEMPS, Korea's MFDS and Brazil's ANVISA. The rule sets a maximum of three months to issue the registration, not counting the time the applicant takes to answer observations. We have not confirmed how long it takes in practice."
   - q: "How long is an Ecuadorian registration valid?"
-    a: "Five years. Renewal (reinscripción) is automatic if it is filed at least 90 days before expiry and the product has had no changes or suspensions. If the registration expires without a renewal request, a new registration is needed."
+    a: "Five years. Under the regulation, renewal (reinscripción) is automatic if it is filed at least 90 days before expiry and the product has had no changes or suspensions. If the registration expires without a renewal request, a new registration is needed."
   - q: "How long does a standard registration take?"
     a: "ARCSA does not publish a fixed review time for the standard route. The review time depends on the risk category (high, medium or low) that ARCSA assigns to each file. For imported products, the applicant has 60 working days to answer each of up to two rounds of objections. Ask us for a current estimate for your product."
   - q: "How much does it cost?"
@@ -69,8 +69,8 @@ related:
 | Validity | Five years, renewable<sup><a href="#source-1">1</a></sup> |
 | Who can hold it | The applicant, who becomes the holder on approval. ARCSA checks an Ecuadorian RUC, an operating permit and a responsible pharmacist<sup><a href="#source-1">1</a></sup> |
 | Language | Technical documents in Spanish or English; labels and patient leaflet in Spanish<sup><a href="#source-1">1</a>, <a href="#source-6">6</a></sup> |
-| Reliance route | Homologation of registrations from reference agencies, issued within three months at most, excluding the applicant's response time<sup><a href="#source-1">1</a></sup> |
-| Official fee | USD 2,258.41 for a foreign medicine; USD 565.21 for a foreign generic, per the gob.ec procedure page<sup><a href="#source-3">3</a></sup> |
+| Reliance route | Homologation of registrations from reference agencies. The regulation sets a maximum of three months, excluding the applicant's response time<sup><a href="#source-1">1</a></sup> |
+| Fee | USD 2,258.41 for a foreign medicine; USD 565.21 for a foreign generic, per the gob.ec procedure page<sup><a href="#source-3">3</a></sup> |
 | Review time | Not officially published for the standard route; ask us for a current estimate |
 
 ## Who regulates medicines in Ecuador
@@ -105,11 +105,11 @@ For every application, ARCSA checks in public databases that the applicant has:<
 - For a company: its incorporation, the appointment of its legal representative or a power registered in the Registro Mercantil (commercial registry), and its **RUC** (taxpayer number).
 - The professional degree of the **responsible pharmacist** (químico farmacéutico or bioquímico farmacéutico), registered with the national higher education authority (SENESCYT).
 
-The gob.ec procedure page says the applicant can be a national or foreign person or company with a RUC.<sup><a href="#source-3">3</a></sup> The regulation does not say a foreign manufacturer cannot hold the registration, but ARCSA checks the applicant's operating permit, so, as we read the rule, a manufacturer with no establishment in Ecuador authorizes a local company to apply and hold the registration. For new medicines, the regulation adds that the product owner can authorize only one applicant in the country.<sup><a href="#source-1">1</a></sup> Choose that partner carefully.
+The gob.ec procedure page says the applicant can be a national or foreign person or company with a RUC.<sup><a href="#source-3">3</a></sup> The regulation does not say a foreign manufacturer cannot hold the registration, but the operating permit, RUC and responsible pharmacist requirements apply to the applicant, which is who becomes the holder. A manufacturer that does not meet these requirements in Ecuador authorizes an applicant that does, and that applicant becomes the registration holder. For new medicines, the regulation adds that the product owner can authorize only one applicant in the country.<sup><a href="#source-1">1</a></sup> Choose that partner carefully.
 
 ## Step by step
 
-1. **Appoint the local applicant.** Sign a legalized and apostilled authorization from the product owner in favor of the Ecuadorian company that will apply.<sup><a href="#source-1">1</a></sup>
+1. **Appoint the applicant.** If the product owner does not apply itself, it signs an authorization in favor of the applicant, legalized and apostilled or consularized.<sup><a href="#source-1">1</a></sup>
 2. **Register the foreign GMP certificate.** ARCSA checks a code for the foreign laboratory's GMP certificate. You get it through a separate, free procedure, and the code is valid for as long as the GMP certificate.<sup><a href="#source-1">1</a>, <a href="#source-7">7</a></sup>
 3. **Prepare the dossier** listed below. Each pharmaceutical form, dose and concentration needs its own application.<sup><a href="#source-1">1</a></sup>
 4. **File online.** The responsible pharmacist completes the form in the Ventanilla Única Ecuatoriana (VUE, Ecuador's single trade window) on the ECUAPASS portal, attaches the PDFs and signs electronically. The legal representative then submits it to ARCSA.<sup><a href="#source-3">3</a></sup>
@@ -142,17 +142,17 @@ New medicines, meaning active ingredients entering Ecuador for the first time, m
 
 General rules for documents:<sup><a href="#source-1">1</a>, <a href="#source-6">6</a></sup>
 
-- Foreign legal documents must be apostilled or consularized. ARCSA can accept them without apostille if their content can be checked on the issuing authority's official website.
+- Foreign legal documents must be apostilled or consularized. The regulation says ARCSA will accept documents without apostille or consularization if their content can be checked on the issuing authority's official website.
 - A CPP, export certificate or free sale certificate that shows no expiry date is valid in Ecuador for 24 months from issue.
 - Technical documents may be in Spanish or English. Labels and the leaflet must be in Spanish.
 
 ## Alternate manufacturers
 
-A registration can include an alternate manufacturer (fabricante alterno) besides the main one. The alternate must meet the same requirements as the main manufacturer, and the applicant must show comparative dissolution profiles with an F2 similarity factor and stability studies.<sup><a href="#source-1">1</a></sup>
+The regulation allows a registration to include an alternate manufacturer (fabricante alterno) besides the main one. The alternate must meet the same requirements as the main manufacturer, and the applicant must show comparative dissolution profiles with an F2 similarity factor and stability studies.<sup><a href="#source-1">1</a></sup>
 
 ## Homologation of foreign approvals
 
-Homologation is the official recognition of a registration granted by a reference authority. It is a simplified route for imported medicines.<sup><a href="#source-1">1</a></sup>
+The regulation defines homologation as the official recognition of a registration granted by a reference authority. It is a simplified route for imported medicines. What follows is what the regulation says; we have not confirmed how ARCSA applies it today.<sup><a href="#source-1">1</a></sup>
 
 - **Which agencies count.** The regulation refers to WHO Listed Authorities. Until the WHO transition period ends, all agencies that fit the definition of high surveillance agencies can be used.<sup><a href="#source-1">1</a></sup> ARCSA's list, last updated on 12 January 2026, has 46 entries, including the US FDA, the EMA, Spain's AEMPS, Korea's MFDS, Brazil's ANVISA, Mexico's COFEPRIS, Health Canada and Japan's PMDA.<sup><a href="#source-5">5</a></sup>
 - **Which products qualify.** Medicines on the Cuadro Nacional de Medicamentos Básicos (national essential medicines list), innovators, and medicines approved by a listed authority, as long as they are registered and marketed in that country. Medicines prequalified by the WHO can also use this route.<sup><a href="#source-1">1</a></sup>
@@ -161,7 +161,7 @@ Homologation is the official recognition of a registration granted by a referenc
 - **Timeline.** The regulation sets a maximum of **three months** to issue the registration, not counting the applicant's time to answer observations.<sup><a href="#source-1">1</a></sup>
 - **Shelf life.** If the product has no zone IV stability data, the approved shelf life is six months.<sup><a href="#source-1">1</a></sup>
 
-If the reference agency suspends or cancels the product, ARCSA will do the same in Ecuador.<sup><a href="#source-1">1</a></sup>
+Under the regulation, if the reference agency suspends or cancels the product, it is also suspended or cancelled in Ecuador.<sup><a href="#source-1">1</a></sup>
 
 ## Fees
 
@@ -177,7 +177,7 @@ The homologation page lists the same amounts.<sup><a href="#source-4">4</a></sup
 
 ## Validity and renewal
 
-A registration is valid for **five years**.<sup><a href="#source-1">1</a></sup> Renewal (reinscripción) is filed online and is automatic when:<sup><a href="#source-1">1</a>, <a href="#source-6">6</a></sup>
+A registration is valid for **five years**.<sup><a href="#source-1">1</a></sup> Renewal (reinscripción) is filed online and, under the regulation, is automatic when:<sup><a href="#source-1">1</a>, <a href="#source-6">6</a></sup>
 
 - it is filed at least 90 days before expiry;
 - the product had no changes in its intended use, quality, safety or efficacy during the five years; and
@@ -189,4 +189,8 @@ Two more rules matter for foreign holders. A registration can be suspended and t
 
 ## Price setting
 
-The Ley Orgánica de Salud gives the national price council the power to set and review medicine prices, and it prohibits selling medicines without that price setting.<sup><a href="#source-2">2</a></sup> Plan for this step after registration. Ask us about the current procedure.
+The Ley Orgánica de Salud gives the national price council the power to set and review medicine prices, and it prohibits selling medicines without that price setting.<sup><a href="#source-2">2</a></sup> Plan for this step after registration.
+
+## In short
+
+Use the official rules cited in this guide as your base, and confirm ARCSA's current requirements with a local registrant before you file, because the authority's practice can differ from the published text. If you need help with your product, ask us.

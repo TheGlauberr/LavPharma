@@ -1,14 +1,14 @@
 ---
 title: "Cómo registrar un medicamento en Honduras: requisitos de la ARSA, proceso, reliance y tarifas"
 description: "Cómo registrar un medicamento de uso humano en Honduras ante la ARSA: base legal, documentos del fabricante, titular, reliance, vigencia y tarifas."
-answer: "Los medicamentos de uso humano en Honduras se registran ante la Agencia de Regulación Sanitaria (ARSA). El expediente sigue el reglamento centroamericano RTCA 11.03.59:18 y el Reglamento de la ARSA para productos farmacéuticos (Acuerdo 0418-ARSA-2023), y lo presenta un profesional químico farmacéutico apoderado por el dueño del producto. El registro tiene una vigencia de cinco años y la cuota de la ARSA depende del plazo de resolución que se pague."
+answer: "Los medicamentos de uso humano en Honduras se registran ante la Agencia de Regulación Sanitaria (ARSA). El expediente sigue el reglamento centroamericano RTCA 11.03.59:18 y el Reglamento de la ARSA para productos farmacéuticos (Acuerdo 0418-ARSA-2023), y lo presenta un profesional farmacéutico o químico farmacéutico (profesional responsable) apoderado por el dueño del producto. El registro tiene una vigencia de cinco años, y la calculadora de la ARSA fija la cuota según el plazo de resolución que se solicite."
 targetQuery: "registro sanitario medicamentos Honduras ARSA"
 type: guide
 countries:
   - Honduras
 sector: human
 published: "2026-11-28"
-updated: "2026-12-04"
+updated: "2026-12-10"
 lastVerified: "2026-12-04"
 faq:
   - q: "¿Qué autoridad registra los medicamentos en Honduras?"
@@ -16,13 +16,13 @@ faq:
   - q: "¿Cuánto dura un registro sanitario de medicamentos en Honduras?"
     a: "Cinco años. El artículo 65 del Reglamento de la ARSA para productos farmacéuticos fija esa vigencia, en línea con el RTCA 11.03.59:18. Sobre la renovación tardía los dos textos difieren: el Reglamento admite una solicitud extemporánea hasta seis meses después del vencimiento, con cuota y sanciones, mientras que el RTCA dice que un registro vencido debe tramitarse como nuevo y que el producto no puede comercializarse mientras esté vencido. Renueve antes del vencimiento."
   - q: "¿Puede un fabricante extranjero ser el titular del registro?"
-    a: "La solicitud pide el nombre y el país del titular, lo que sugiere que el titular puede ser una empresa extranjera. El trámite lo realiza un profesional farmacéutico o químico farmacéutico (profesional responsable) apoderado por el titular, el representante legal debe residir en el país y el titular sigue siendo responsable del producto."
+    a: "El Reglamento de la ARSA no dice expresamente si el titular puede ser una empresa extranjera sin presencia en Honduras; la solicitud solo pide el nombre y el país del titular. El trámite lo realiza un profesional farmacéutico o químico farmacéutico (profesional responsable) apoderado por el titular. Si se nombra un representante legal, debe residir en el país. El titular sigue siendo responsable del producto."
   - q: "¿Existe una vía más rápida para productos aprobados por la FDA, la EMA u otra agencia de referencia?"
-    a: "La ARSA publicó en La Gaceta el 26 de enero de 2026 un reglamento de confianza regulatoria (reliance) que le permite apoyarse en decisiones de autoridades de referencia que reconozca. La ARSA aún debe emitir la lista anual de autoridades y los procedimientos operativos, y no encontramos esa lista publicada. Consúltenos cómo funciona hoy esta vía."
+    a: "La ARSA publicó en La Gaceta el 26 de enero de 2026 un reglamento de confianza regulatoria (reliance). Según ese reglamento, la ARSA podrá apoyarse en decisiones de autoridades de referencia que reconozca, y emitirá una lista anual de esas autoridades y manuales operativos. No encontramos esa lista publicada, así que no planifique plazos con esta vía hasta confirmar con nosotros cómo la aplica hoy la ARSA."
   - q: "¿Cuánto cuesta el registro?"
-    a: "La calculadora de la ARSA indica entre L 3,496.29 y L 17,481.45 para un registro nuevo de un medicamento de síntesis química presentado en línea, según se elija un plazo de resolución de 120 o de 30 días hábiles. Las moléculas nuevas y los biológicos cuestan más. Confirme el monto con la ARSA antes de pagar."
+    a: "La calculadora de la ARSA indica entre L 3,496.29 y L 17,481.45 para un registro nuevo de un medicamento de síntesis química en la modalidad en línea, según el plazo de resolución solicitado: 120 o 30 días hábiles. Las moléculas nuevas y los biológicos cuestan más. Confirme el monto con la ARSA antes de pagar."
   - q: "¿Cuánto tarda el registro?"
-    a: "La ARSA vincula su cuota a un plazo de resolución de 30, 60, 90 o 120 días hábiles. El plazo corre desde que la solicitud está completa y vuelve a empezar al subsanar un requerimiento, así que el tiempo real depende de la calidad del expediente. Consúltenos para una estimación actual para su producto."
+    a: "La ARSA vincula su cuota a un plazo de resolución de 30, 60, 90 o 120 días hábiles; los plazos más cortos son extraordinarios y dependen de la disponibilidad de la ARSA. El plazo corre desde que la solicitud está completa y vuelve a empezar al subsanar un requerimiento. No encontramos datos oficiales sobre la duración real de los trámites. Consúltenos para una estimación actual para su producto."
 sources:
   - title: "Acuerdo 0418-ARSA-2023, Reglamento para el Control Sanitario de Productos Farmacéuticos y otros Productos del Ramo de Interés Sanitario (La Gaceta 36,343, 26 de septiembre de 2023)"
     publisher: "La Gaceta, copia publicada por el Tribunal Superior de Cuentas"
@@ -68,9 +68,9 @@ related:
 | Autoridad | Agencia de Regulación Sanitaria (ARSA)<sup><a href="#source-3">3</a></sup> |
 | Base legal | Reglamento de productos farmacéuticos (Acuerdo 0418-ARSA-2023) y RTCA 11.03.59:18<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
 | Vigencia | Cinco años, renovable<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
-| Quién puede ser titular | El dueño del producto, que según la solicitud podría estar en el extranjero, por medio de un profesional responsable farmacéutico<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
+| Quién puede ser titular | El dueño del producto, por medio de un profesional responsable farmacéutico; el Reglamento no dice expresamente si el titular puede estar en el extranjero<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> |
 | Idioma | Español, o con su traducción<sup><a href="#source-2">2</a></sup> |
-| Cuota oficial | Desde L 3,496.29 para un medicamento de síntesis química en línea, según la calculadora de la ARSA<sup><a href="#source-4">4</a></sup> |
+| Cuota oficial | Desde L 3,496.29 para un medicamento de síntesis química en la modalidad en línea de la calculadora de la ARSA<sup><a href="#source-4">4</a></sup> |
 | Plazo de resolución | 30, 60, 90 o 120 días hábiles, que pide y paga el solicitante; los plazos menores son extraordinarios y dependen de la disponibilidad de la ARSA<sup><a href="#source-4">4</a>, <a href="#source-5">5</a></sup> |
 
 ## Quién regula los medicamentos en Honduras
@@ -94,7 +94,7 @@ El Reglamento de la ARSA también reconoce como normas complementarias las guía
 
 El Reglamento de la ARSA define a las personas que intervienen:<sup><a href="#source-1">1</a></sup>
 
-- **Titular:** el RTCA lo define como la persona propietaria del producto.<sup><a href="#source-2">2</a></sup> La solicitud de la ARSA pide el "nombre y país del titular del producto", lo que sugiere que puede ser una empresa extranjera. El titular responde por todas las actividades que se deriven del registro, y la designación de un representante legal no lo exonera.
+- **Titular:** el RTCA lo define como la persona propietaria del producto.<sup><a href="#source-2">2</a></sup> La solicitud de la ARSA pide el "nombre y país del titular del producto", pero el Reglamento no dice expresamente si el titular puede ser una empresa extranjera sin presencia en Honduras. El titular responde por todas las actividades que se deriven del registro, y la designación de un representante legal no lo exonera.
 - **Profesional responsable:** farmacéutico o químico farmacéutico responsable de la autorización ante la ARSA, autorizado por el titular o su representante legal mediante un poder.
 - **Representante legal:** persona natural o jurídica que reside en Honduras, autorizada por el titular mediante un poder debidamente legalizado para responder ante la ARSA.
 
@@ -104,9 +104,9 @@ El RTCA usa las mismas tres figuras.<sup><a href="#source-2">2</a></sup> La soli
 
 1. **Designe su equipo local.** Otorgue poder al profesional responsable y, si lo usa, a un representante legal que resida en Honduras.<sup><a href="#source-1">1</a></sup>
 2. **Defina su distribuidor.** La solicitud enumera los establecimientos con licencia que distribuirán el producto.<sup><a href="#source-1">1</a></sup>
-3. **Reúna los documentos del fabricante** que se listan abajo, legalizados y en español.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup>
-4. **Elija la vía:** registro ordinario, reconocimiento mutuo si el producto viene de otro país centroamericano, o reliance cuando la ARSA tenga listos sus procedimientos.
-5. **Elija modalidad y plazo.** La calculadora de la ARSA ofrece trámite en línea y presencial, y plazos de resolución de 30 a 120 días hábiles. Un plazo más corto cuesta más.<sup><a href="#source-4">4</a>, <a href="#source-5">5</a></sup>
+3. **Reúna los documentos del fabricante** que se listan abajo, legalizados y en español o traducidos.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup>
+4. **Elija la vía:** registro ordinario, o reconocimiento mutuo si el producto ya está registrado en otro país centroamericano.<sup><a href="#source-1">1</a></sup> El reglamento de reliance describe otra vía; más abajo explicamos lo que encontramos sobre ella.
+5. **Elija modalidad y plazo.** La calculadora de la ARSA muestra cuotas para trámite en línea y presencial, y plazos de resolución de 30 a 120 días hábiles. Un plazo más corto cuesta más, y los plazos cortos son extraordinarios y dependen de la disponibilidad de la ARSA.<sup><a href="#source-4">4</a>, <a href="#source-5">5</a></sup>
 6. **Pague la cuota y presente la solicitud.** El plazo de resolución corre desde que la solicitud está completa. Si la ARSA emite un requerimiento, el plazo vuelve a correr desde la subsanación.<sup><a href="#source-5">5</a></sup>
 7. **Reciba el registro**, con vigencia de cinco años.<sup><a href="#source-1">1</a></sup>
 
@@ -131,11 +131,13 @@ El artículo 71 del Reglamento de la ARSA agrega requisitos nacionales:<sup><a h
 - Declaración jurada en el formato de la ARSA, debidamente autenticada.
 - Comprobante de la cuota de recuperación.
 
+La lista general del artículo 71 no incluye el CPF, el certificado de BPM ni el estudio de estabilidad. Esos documentos vienen del RTCA, y el artículo 71 dice que sus requisitos van en concordancia con los RTCA.<sup><a href="#source-1">1</a></sup>
+
 Según el RTCA, todo certificado debe estar vigente al presentarse. Si no indica vigencia, se considera válido por dos años. Los documentos deben ser originales o copias legalizadas, en español o con su traducción.<sup><a href="#source-2">2</a></sup>
 
 ## Fabricantes alternos
 
-El Reglamento de la ARSA exige un registro por cada país o laboratorio fabricante para productos biológicos, biotecnológicos, medicamentos huérfanos, homeopáticos, radiofármacos y preparados galénicos. Los productos regulados por un RTCA que contemple la fabricación alterna se rigen por ese RTCA.<sup><a href="#source-1">1</a></sup> El RTCA 11.03.59:18 pide en general un registro por país o laboratorio fabricante, y la única excepción que menciona es El Salvador.<sup><a href="#source-2">2</a></sup> Planifique un registro por sitio de fabricación salvo que confirmemos otra cosa para su producto.
+El Reglamento de la ARSA exige un registro por cada país o laboratorio fabricante para productos biológicos, biotecnológicos, medicamentos huérfanos, homeopáticos, radiofármacos y preparados galénicos. Los productos regulados por un RTCA que contemple la fabricación alterna se rigen por ese RTCA.<sup><a href="#source-1">1</a></sup> El Reglamento no fija una regla propia para los medicamentos de síntesis química. El RTCA 11.03.59:18 pide en general un registro por país o laboratorio fabricante, y la única excepción que menciona es El Salvador.<sup><a href="#source-2">2</a></sup> Con estos textos, cuente con un registro por sitio de fabricación.
 
 ## Reconocimiento mutuo para productos centroamericanos
 
@@ -143,17 +145,17 @@ Un medicamento registrado en otro Estado Parte centroamericano puede reconocerse
 
 ## Confianza regulatoria (reliance)
 
-El reglamento de reliance permite a la ARSA apoyarse en las decisiones de una autoridad reguladora de referencia que reconozca, para medicamentos de uso humano (de síntesis química, biotecnológicos, vacunas, hemoderivados y demás biológicos) y dispositivos médicos.<sup><a href="#source-3">3</a></sup> Sus puntos principales:
+El reglamento de reliance dice que la ARSA podrá apoyarse en las decisiones de una autoridad reguladora de referencia que reconozca, para medicamentos de uso humano (de síntesis química, biotecnológicos, vacunas, hemoderivados y demás biológicos) y dispositivos médicos.<sup><a href="#source-3">3</a></sup> Sus puntos principales:
 
 - Los criterios para las autoridades de referencia incluyen el nivel de madurez 3 o 4 según la Herramienta Global de Evaluación Comparativa de la OMS, acuerdos de cooperación con Honduras y la pertenencia a redes como EAMI, OPS o ICH.<sup><a href="#source-3">3</a></sup>
 - El reliance puede ser total, parcial o condicional, y la ARSA conserva la decisión final y puede pedir información adicional.<sup><a href="#source-3">3</a></sup>
 - La ARSA debe emitir manuales operativos y una lista oficial anual de las autoridades que cumplen los criterios. El reglamento entró en vigencia 30 días después de su publicación del 26 de enero de 2026.<sup><a href="#source-3">3</a></sup>
 
-Una nota de prensa de la ARSA afirma que Honduras ahora reconoce el registro sanitario de autoridades de nivel de madurez 4 de la OMS.<sup><a href="#source-7">7</a></sup> No encontramos la lista oficial de autoridades publicada en la biblioteca de documentos de la ARSA. Por otra parte, el RTCA acepta en Honduras el CPF de una autoridad reguladora estricta para el primer registro de un producto no documentado en la literatura oficial.<sup><a href="#source-2">2</a></sup> Consúltenos cómo aplica hoy la ARSA estas vías antes de planificar sus plazos con ellas.
+Una nota de prensa de la ARSA, sin fecha visible, afirma que Honduras ahora reconoce el registro sanitario de autoridades de nivel de madurez 4 de la OMS.<sup><a href="#source-7">7</a></sup> No encontramos la lista oficial de autoridades publicada en la biblioteca de documentos de la ARSA. Por otra parte, el RTCA acepta en Honduras el CPF de una autoridad reguladora estricta para el primer registro de un producto no documentado en la literatura oficial.<sup><a href="#source-2">2</a></sup> El Reglamento de la ARSA define qué es una autoridad reguladora estricta, pero no repite esta regla.<sup><a href="#source-1">1</a></sup> No planifique sus plazos con estas vías hasta confirmar con nosotros cómo las aplica hoy la ARSA.
 
 ## Tarifas
 
-La calculadora de la ARSA indica estos montos en lempiras para un registro nuevo o una renovación presentados en línea:<sup><a href="#source-4">4</a></sup>
+La calculadora de la ARSA indica estos montos en lempiras para un registro nuevo o una renovación en la modalidad en línea:<sup><a href="#source-4">4</a></sup>
 
 | Tipo de producto | 30 días hábiles | 60 días hábiles | 90 días hábiles | 120 días hábiles |
 |---|---|---|---|---|
@@ -161,10 +163,14 @@ La calculadora de la ARSA indica estos montos en lempiras para un registro nuevo
 | Medicamento de uso humano, nueva molécula | L 111,881.28 | L 55,940.64 | L 27,970.32 | L 13,985.16 |
 | Biológicos, biotecnológicos y biosimilares | L 125,866.44 | L 83,910.96 | L 76,918.38 | L 69,925.80 |
 
-El trámite presencial cuesta más en los plazos cortos. Para un medicamento de síntesis química la calculadora indica L 20,977.74 a 30 días y L 3,496.29 a 120 días. Una modificación cuesta L 1,398.52 en línea.<sup><a href="#source-4">4</a></sup> Según el Acuerdo 037-2020, la ARSA puede, a solicitud del interesado y según su disponibilidad, resolver la solicitud en un plazo extraordinario menor si se paga la diferencia.<sup><a href="#source-5">5</a></sup> Confirme el monto vigente con la ARSA antes de pagar.
+La modalidad presencial cuesta más en los plazos cortos. Para un medicamento de síntesis química la calculadora indica L 20,977.74 a 30 días y L 3,496.29 a 120 días. Una modificación cuesta L 1,398.52 en línea.<sup><a href="#source-4">4</a></sup> Según el Acuerdo 037-2020, la ARSA puede, a solicitud del interesado y según su disponibilidad, resolver la solicitud en un plazo extraordinario menor si se paga la diferencia.<sup><a href="#source-5">5</a></sup> Confirme el monto vigente con la ARSA antes de pagar.
 
 ## Vigencia y renovación
 
 El registro dura cinco años.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> El Reglamento de la ARSA dice que la renovación debe solicitarse como máximo seis meses antes del vencimiento. También admite una renovación extemporánea hasta seis meses después del vencimiento, pagando la cuota de renovación y las sanciones por cada mes sin registro vigente; pasado ese plazo, el producto necesita un registro nuevo.<sup><a href="#source-1">1</a></sup> El RTCA es más estricto: una vez vencido el registro, no se acepta la renovación y debe tramitarse como registro nuevo. En los seis meses posteriores al vencimiento la autoridad mantiene el número original, pero el producto no puede comercializarse en ese tiempo.<sup><a href="#source-2">2</a></sup> No confirmamos cuál de las dos reglas aplica la ARSA a los medicamentos, así que renueve antes del vencimiento.
 
 Los cambios a un medicamento registrado siguen el Anexo 1 del RTCA 11.03.59:18 sobre cambios post registro.<sup><a href="#source-2">2</a></sup> La lista de modificaciones de los artículos 78 a 80 del Reglamento de la ARSA no aplica a los productos que cuentan con un RTCA, como los medicamentos de síntesis química de uso humano.<sup><a href="#source-1">1</a></sup>
+
+## En conclusión
+
+Use como base las normas oficiales citadas en esta guía y confirme con un registrante local los requisitos vigentes de la ARSA antes de presentar el expediente, porque la práctica de la autoridad puede diferir del texto publicado. Si necesita ayuda con su producto, consúltenos.

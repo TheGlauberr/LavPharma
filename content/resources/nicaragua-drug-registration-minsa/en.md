@@ -1,24 +1,24 @@
 ---
 title: "How to Register a Medicine in Nicaragua: ANRS (MINSA) Requirements, Process and Fees"
 description: "How to register a human medicine in Nicaragua with the ANRS of the MINSA: legal basis, manufacturer documents, local representative, fees, timeline, validity."
-answer: "Human medicines in Nicaragua are registered with the Dirección de Farmacia of the Autoridad Nacional de Regulación Sanitaria (ANRS), the regulatory authority attached to the Ministry of Health (MINSA). The dossier follows the Central American regulation RTCA 11.03.59:18 and Ley 292, it is filed online in the Karplus system by a pharmacist acting under a power of attorney, and Nicaragua asks for a unit of the finished product. A registration is valid for five years, and the ANRS user guide gives about 30 to 60 business days for the procedure."
+answer: "Human medicines in Nicaragua are registered with the Dirección de Farmacia of the Autoridad Nacional de Regulación Sanitaria (ANRS), the regulatory authority attached to the Ministry of Health (MINSA). The dossier follows the Central American regulation RTCA 11.03.59:18 and Ley 292, it is filed online in the Karplus system by a pharmacist acting under a power of attorney, and Nicaragua asks for a unit of the finished product. A registration is valid for five years, and the registration number is permanent."
 targetQuery: "nicaragua drug registration MINSA"
 type: guide
 countries:
   - Nicaragua
 sector: human
 published: "2026-11-28"
-updated: "2026-12-04"
+updated: "2026-12-10"
 lastVerified: "2026-12-04"
 faq:
   - q: "Which authority registers medicines in Nicaragua?"
     a: "The Autoridad Nacional de Regulación Sanitaria (ANRS), created by Law 1068 of 2021 as an entity attached to the Ministry of Health (MINSA). It succeeded the former Dirección General de Regulación Sanitaria, and its Dirección de Farmacia handles medicine registrations."
   - q: "How long is a medicine registration in Nicaragua valid?"
-    a: "Five years. Ley 292 (Article 12) and RTCA 11.03.59:18 (section 6.2) both set a five year validity. Ley 292 adds that the registration number is permanent, so a renewal keeps the same number."
+    a: "Five years. Ley 292 (Article 12), its Reglamento (Article 90) and RTCA 11.03.59:18 (section 6.2) all set a five year validity. Ley 292 and its Reglamento add that the registration number is permanent, so a renewal keeps the same number."
   - q: "Does a foreign manufacturer need a local company in Nicaragua?"
-    a: "The holder can be the foreign owner of the product, but it acts through people in Nicaragua. The RTCA and the ANRS define the legal representative as a person that resides in the country, the application is prepared by a pharmacist, and the ANRS user guide asks for a valid establishment licence and a power of attorney for marketing in favour of the distributor."
+    a: "The ANRS rules provide for a foreign holder: the payment list charges for approving the powers of attorney granted by the foreign laboratory or manufacturer that holds the registration. That holder acts through people in Nicaragua. The RTCA and the ANRS define the legal representative as a person that resides in the country, the application is prepared by a pharmacist, and the ANRS user guide asks for a valid establishment licence and a power of attorney for marketing in favour of the distributor."
   - q: "How long does registration take?"
-    a: "The ANRS user guide for human medicines says the procedure takes approximately 30 to 60 business days. That guide is from October 2024, before filing went fully online in July 2025. You have 15 business days to correct a file rejected at pre-evaluation and 20 business days after a rejection at evaluation. After registration, the first imported lot is sampled and tested before the ANRS issues a marketing release letter."
+    a: "The ANRS user guide for human medicines says the procedure takes approximately 30 to 60 business days. That guide is from October 2024, before filing went fully online in July 2025. You have 15 business days to correct a file rejected at pre-evaluation and 20 business days after a rejection at evaluation. Resolution 0015/2025 adds a test after registration: the first imported lot is sampled and tested before the ANRS issues a marketing release letter."
   - q: "How much does it cost?"
     a: "The ANRS payment list published in October 2024 shows C$ 8,057.42 (córdobas) for the registration of a foreign human medicine and the same amount for its renewal. Mutual recognition costs C$ 3,629.34. Confirm the current amount before paying."
   - q: "Do documents have to be in Spanish?"
@@ -71,11 +71,11 @@ related:
 |---|---|
 | Authority | Autoridad Nacional de Regulación Sanitaria (ANRS), attached to the Ministerio de Salud (MINSA); medicines are handled by its Dirección de Farmacia<sup><a href="#source-1">1</a>, <a href="#source-5">5</a></sup> |
 | Legal basis | Ley 292 de Medicamentos y Farmacias, its Reglamento (Decreto 6-99) and RTCA 11.03.59:18<sup><a href="#source-2">2</a>, <a href="#source-3">3</a>, <a href="#source-4">4</a></sup> |
-| Validity | Five years; the registration number is permanent<sup><a href="#source-2">2</a>, <a href="#source-4">4</a></sup> |
+| Validity | Five years; the registration number is permanent<sup><a href="#source-2">2</a>, <a href="#source-3">3</a>, <a href="#source-4">4</a></sup> |
 | Who can hold it | The natural or legal person that owns the product, acting through a legal representative residing in Nicaragua and a responsible pharmacist<sup><a href="#source-4">4</a>, <a href="#source-7">7</a></sup> |
 | Language | Spanish, or with a translation<sup><a href="#source-5">5</a></sup> |
 | Filing | Online in the Karplus system. The ANRS can still ask for the paper file, to be delivered within 5 business days<sup><a href="#source-6">6</a></sup> |
-| Official fee | C$ 8,057.42 for a foreign human medicine (new registration or renewal)<sup><a href="#source-8">8</a></sup> |
+| Official fee | C$ 8,057.42 for a foreign human medicine (new registration or renewal), per the October 2024 payment list<sup><a href="#source-8">8</a></sup> |
 | Review time | Approximately 30 to 60 business days, per the ANRS user guide of October 2024, written before filing went fully online<sup><a href="#source-5">5</a></sup> |
 
 ## Who regulates medicines in Nicaragua
@@ -105,15 +105,15 @@ In practice, the ANRS user guide lists these prerequisites before filing: a Karp
 
 ## Step by step
 
-1. **Grant and register the powers of attorney.** Foreign powers must be apostilled, or consularized if the country is not part of the Apostille Convention, and translated through a notarial procedure if they are not in Spanish. The ANRS legal section answers within 15 business days.<sup><a href="#source-7">7</a></sup>
+1. **Grant and register the powers of attorney.** Foreign powers must be apostilled, or consularized if the country is not part of the Apostille Convention, and translated through a notarial procedure if they are not in Spanish. The resolution gives the ANRS legal section up to 15 business days to answer.<sup><a href="#source-7">7</a></sup>
 2. **Get a Karplus user** for the profesional responsable from the Dirección de Farmacia.<sup><a href="#source-5">5</a>, <a href="#source-6">6</a></sup>
 3. **Pay the registration fee** online, at Banpro or at the MINSA central cash desk, using the payment code of the concept. Receipts are valid for six months.<sup><a href="#source-8">8</a></sup>
 4. **File the application in Karplus** with the payment, the product data and the documents listed below as PDF files. Since 14 July 2025 registrations are handled online in all their stages, except delivery of the product sample where it applies.<sup><a href="#source-6">6</a></sup>
-5. **Pre-evaluation.** The registration department has 2 business days to pre-evaluate. If it rejects the file, you have 15 business days to correct it. A second rejection, or no correction in time, cancels the application, and you must start again with a new payment.<sup><a href="#source-6">6</a></sup>
+5. **Pre-evaluation.** The resolution gives the registration department 2 business days to pre-evaluate. If it rejects the file, you have 15 business days to correct it. A second rejection, or no correction in time, cancels the application, and you must start again with a new payment.<sup><a href="#source-6">6</a></sup>
 6. **Deliver the sample** within 3 business days after the pre-evaluation is approved, when the procedure requires one. A late sample cancels the application.<sup><a href="#source-6">6</a></sup>
 7. **Evaluation.** If the evaluation finds non-conformities, you have 20 business days to correct them, or the system cancels the application and you must start again with a new payment.<sup><a href="#source-6">6</a></sup>
-8. **Receive the certificate.** Once registered, the certificate is issued within 3 business days and collected at window 4 of the Dirección de Farmacia.<sup><a href="#source-6">6</a></sup> The user guide puts the whole procedure at approximately 30 to 60 business days.<sup><a href="#source-5">5</a></sup>
-9. **First import analysis.** After registration, the first imported lot is tested before it can be sold. You request the analysis in Karplus within 15 business days after customs clearance, the ANRS takes samples at the establishment within 10 business days, the product stays on hold until results are out, and a marketing release letter (carta de liberación de comercialización) follows within 3 business days of a conforming result. The regent must hand over the batch certificate of analysis, certified reference standards and the payment receipt. If the result is not conforming, you have up to 90 business days to import a new lot, with at most two lots beyond the first.<sup><a href="#source-6">6</a></sup>
+8. **Receive the certificate.** Once the product is registered, the resolution sets up to 3 business days to issue the certificate, which is collected at window 4 of the Dirección de Farmacia.<sup><a href="#source-6">6</a></sup> The user guide puts the whole procedure at approximately 30 to 60 business days.<sup><a href="#source-5">5</a></sup>
+9. **First import analysis.** Resolution 0015/2025 says that, after registration, the first imported lot is tested before it can be sold. Under that resolution, you request the analysis in Karplus within 15 business days after customs clearance, the ANRS takes samples at the establishment within up to 10 business days, the product stays on hold until results are out, and a marketing release letter (carta de liberación de comercialización) is due within 3 business days of a conforming result. The regent must hand over the batch certificate of analysis, certified reference standards and the payment receipt. If the result is not conforming, you have up to 90 business days to import a new lot, with at most two lots beyond the first.<sup><a href="#source-6">6</a></sup>
 
 ## Documents from the foreign manufacturer
 
@@ -132,11 +132,11 @@ The ANRS user guide lists 34 items for a human medicine. The ones that come from
 - Safety and efficacy studies.
 - One unit of the finished product for the pharmaceutical evaluation, with more than one year of shelf life left.
 
-The RTCA confirms that the finished product unit is a requirement that applies only in Nicaragua and Panama. It also says that if the WHO type certificate is not issued, a Certificate of Free Sale plus a GMP certificate for each site is accepted, and that analytical standards and samples for testing are requested after registration under national law.<sup><a href="#source-4">4</a></sup>
+The RTCA confirms that the finished product unit is a requirement that applies only in Nicaragua and Panama, and it leaves analytical standards and samples for testing until after registration.<sup><a href="#source-4">4</a></sup> In Nicaragua, Resolution 0015/2025 asks for the reference standards in the first import analysis (step 9).<sup><a href="#source-6">6</a></sup>
 
 General rules for every document:<sup><a href="#source-4">4</a>, <a href="#source-5">5</a></sup>
 
-- Every certificate must be valid when filed. If it shows no expiry, it counts as valid for two years from issue.
+- Every certificate must be valid when filed. The RTCA adds that a certificate with no expiry counts as valid for two years from issue; we did not find this rule in the ANRS user guide.
 - All documents must be in Spanish, or come with their translation.
 - The product name must match across all documents, or you add a clarification letter.
 - Foreign official documents must be legalized under national rules.
@@ -145,11 +145,11 @@ General rules for every document:<sup><a href="#source-4">4</a>, <a href="#sourc
 
 ### Alternate manufacturing sites
 
-Under the RTCA, a product made by different affiliates or in different countries needs one registration per country or manufacturing laboratory. The only exception written into the RTCA is El Salvador.<sup><a href="#source-4">4</a></sup> The ANRS resolution on powers of attorney of February 2026 points the other way: it defines alternate manufacturing (fabricación alterna) as the same product, with the same formula, labels, presentations, specifications and manufacturing conditions, made under the same holder in two or more plants, in the same or different countries, and says these products keep the same registration number.<sup><a href="#source-7">7</a></sup> The two texts do not match, so confirm how the ANRS treats a second manufacturing site for your product before you plan registrations.
+ANRS Administrative Resolution 0001/2026, on powers of attorney, defines alternate manufacturing (fabricación alterna) as the same product, with the same formula, labels, presentations, specifications and manufacturing conditions, made under the same holder in two or more plants, in the same or different countries, and says these products keep the same registration number.<sup><a href="#source-7">7</a></sup> The RTCA, by contrast, asks for one registration per country or manufacturing laboratory and exempts only El Salvador.<sup><a href="#source-4">4</a></sup> Because the national text and the RTCA do not match, confirm how the ANRS treats a second manufacturing site for your product before you plan registrations.
 
 ### Recognition and reliance routes
 
-Nicaragua applies the Central American mutual recognition procedure in Annex II of Resolution 446-2021. It covers registrations of medicines originating in the member states, and the authority decides within 10 business days. The power of attorney must go to a person that resides permanently in Nicaragua.<sup><a href="#source-4">4</a></sup> The ANRS charges C$ 3,629.34 for a mutual recognition.<sup><a href="#source-8">8</a></sup> For a medicine made outside Central America, plan a national registration.
+Annex II of Resolution 446-2021, published in La Gaceta, describes a Central American mutual recognition procedure. Under that annex, it applies to registrations of medicines originating in the member states, the authority has 10 business days to decide, and the power of attorney must go to a person that resides permanently in Nicaragua.<sup><a href="#source-4">4</a></sup> The ANRS payment list includes a fee of C$ 3,629.34 for a mutual recognition.<sup><a href="#source-8">8</a></sup>
 
 We did not find a published abbreviated route for products approved by the FDA, the EMA or other reference agencies. The user guide lists links to reference agency databases among its bibliographic references, but it does not describe a separate procedure.<sup><a href="#source-5">5</a></sup> Ask us about the current practice.
 
@@ -169,6 +169,10 @@ The October 2024 payment list charges C$ 1,814.62 to approve each power of attor
 
 ### Validity and renewal
 
-The registration lasts five years and the number is permanent.<sup><a href="#source-2">2</a>, <a href="#source-4">4</a></sup> Under the RTCA, renewal can be requested at any time before expiry without losing the number. After expiry, the product must be filed as a new registration. Within six months after expiry, the holder can ask to keep the original number with a justified cause, but cannot market the product during that period.<sup><a href="#source-4">4</a></sup>
+The registration lasts five years and the number is permanent; Ley 292 and its Reglamento require renewal every five years.<sup><a href="#source-2">2</a>, <a href="#source-3">3</a>, <a href="#source-4">4</a></sup> The RTCA allows renewal at any time before expiry and, within six months after expiry, a request to keep the original number with a justified cause, without marketing the product during that period.<sup><a href="#source-4">4</a></sup> Ley 292 and its Reglamento do not mention that six month window, so file the renewal before expiry.
 
-For a renewal with no changes, the RTCA asks for the payment, the renewal application, a sworn statement that the product has not changed, a valid CPP (or Certificate of Free Sale plus GMP certificate) and the labels as marketed.<sup><a href="#source-4">4</a></sup> Renewals are also filed online in Karplus.<sup><a href="#source-6">6</a></sup>
+For a renewal, the Reglamento of Ley 292 (Article 90) asks for a sworn statement from the laboratory that the manufacturer, the active ingredient formula and the country of origin are the same as in the registered product, an updated Certificate of Free Sale, the qualitative and quantitative formula from the manufacturer, a product sample and the renewal fee.<sup><a href="#source-3">3</a></sup> For a renewal with no changes, the RTCA asks for the payment, the renewal application, a sworn statement that the product has not changed, a valid CPP (or Certificate of Free Sale plus GMP certificate) and the labels as marketed.<sup><a href="#source-4">4</a></sup> The two lists do not fully match, so confirm with the ANRS which one applies to your product. Renewals are filed online in Karplus.<sup><a href="#source-6">6</a></sup>
+
+## In short
+
+Use the official rules cited in this guide as your base, and confirm the ANRS's current requirements with a local registrant before you file, because the authority's practice can differ from the published text. If you need help with your product, ask us.
