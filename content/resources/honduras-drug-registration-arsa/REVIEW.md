@@ -63,7 +63,15 @@ Updated on 2026-12-04 after the Fable fact check (reviews/fable-honduras-drug-re
 - Whether medicine registrations can be filed online in practice (the calculator lists "linea" and "Presencial" modes; ARSA's SOL platform news of 16 Nov 2026 mentions only import procedure VF018).
 - Text of the Ley de la ARSA (Decreto 7-2021) itself; dates come from the considerandos of ARSA acuerdos in La Gaceta.
 
-## Questions for Laura (yes/no)
+## Laura’s review on 2026-12-13
+
+Laura answered yes to all three questions and requested changes. The revised draft awaits her approval.
+
+1. The FAQ, filing steps and reliance section now state that the product needs prior authorization from a reference authority recognized by ARSA under the applicable eligibility criteria. They list the covered medicines and direct the reader to confirm product-specific requirements with ARSA. No faster decision is promised. Source [3], Article 2, page 4, checked 2026-12-14 (row 20).
+2. The renewal section distinguishes Laura’s experience with late applications from the RTCA rule. Keep the warning about sales during expiry. Source [1], Article 65 and row 14.
+3. The holder section attributes the acceptance of foreign holders without a local company to LavPharma’s experience. Article 71 of [1] requests the holder’s name and country but does not expressly grant that right.
+
+## Original questions for Laura (yes/no)
 
 Updated 2026-12-10. Same list as reviews/laura-to-check-v2.md.
 

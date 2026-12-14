@@ -8,7 +8,7 @@ countries:
   - Honduras
 sector: human
 published: "2026-11-28"
-updated: "2026-12-10"
+updated: "2026-12-14"
 lastVerified: "2026-12-04"
 faq:
   - q: "Which authority registers medicines in Honduras?"
@@ -16,9 +16,9 @@ faq:
   - q: "How long is a medicine registration valid in Honduras?"
     a: "Five years. Article 65 of ARSA's Reglamento for pharmaceutical products sets the five year validity, in line with RTCA 11.03.59:18. On late renewal the two texts differ: the Reglamento allows a late renewal up to six months after expiry, with fees and sanctions, while the RTCA says an expired registration must be filed as new and the product cannot be sold while it is expired. Renew before expiry."
   - q: "Can a foreign manufacturer be the registration holder?"
-    a: "ARSA's Reglamento does not say expressly whether the holder can be a foreign company with no presence in Honduras; the application only asks for the holder's name and country. The filing is made by a pharmacist or chemist-pharmacist (profesional responsable) empowered by the holder. If a legal representative is appointed, it must reside in Honduras. The holder stays responsible for the product."
+    a: "Yes. In our experience, ARSA accepts foreign companies as registration holders without requiring them to set up a company in Honduras. The holder authorizes a pharmacist or chemist-pharmacist to file the application. Any appointed legal representative must reside in Honduras. The holder remains responsible for the product."
   - q: "Is there a faster route for products approved by the FDA, the EMA or another reference agency?"
-    a: "ARSA published a reliance regulation in La Gaceta on 26 January 2026. Under it, ARSA may rely on decisions of reference authorities it recognizes, and it will issue an annual list of those authorities and operating manuals. We did not find that list published, so do not plan timelines around this route until you confirm with us how ARSA applies it today."
+    a: "Approval in another country does not guarantee a faster review. To qualify for reliance, the product must already have authorization from a reference authority recognized by ARSA and meet the current eligibility criteria. Check the requirements for your product with ARSA before estimating timelines."
   - q: "How much does registration cost?"
     a: "ARSA's online fee calculator lists L 3,496.29 to L 17,481.45 for a new chemically synthesized medicine in its online (en línea) mode, depending on the resolution period requested: 120 or 30 business days. New molecules and biologics cost more. Confirm the amount with ARSA before paying."
   - q: "How long does it take?"
@@ -27,7 +27,7 @@ sources:
   - title: "Acuerdo 0418-ARSA-2023, Reglamento para el Control Sanitario de Productos Farmacéuticos y otros Productos del Ramo de Interés Sanitario (La Gaceta 36,343, 26 September 2023)"
     publisher: "La Gaceta, copy hosted by the Tribunal Superior de Cuentas"
     url: "https://www.tsc.gob.hn/web/leyes/Acuerdo-0418-ARSA-2023.pdf"
-    accessed: "2026-11-28"
+    accessed: "2026-12-14"
   - title: "RTCA 11.03.59:18 Productos Farmacéuticos. Medicamentos para Uso Humano. Requisitos de Registro Sanitario, and Annex II on mutual recognition (Resolución 446-2021 COMIECO-XCIV)"
     publisher: "COMIECO, copy hosted by El Salvador's Superintendencia de Regulación Sanitaria"
     url: "https://www.srs.gob.sv/wp-content/uploads/2023/04/RTCA-11.03.59_18-PF-Requisitos-RES-446-2021.pdf"
@@ -35,7 +35,7 @@ sources:
   - title: "Acuerdo 0258-ARSA-2025, Reglamento Especial para la Implementación del Mecanismo de Confianza Regulatoria (Reliance) (La Gaceta 37,053, 26 January 2026)"
     publisher: "La Gaceta, copy hosted by the Tribunal Superior de Cuentas"
     url: "https://www.tsc.gob.hn/web/leyes/Acuerdo-0258-ARSA-2025.pdf"
-    accessed: "2026-11-28"
+    accessed: "2026-12-14"
   - title: "Calculadora de Productos Farmacéuticos"
     publisher: "Agencia de Regulación Sanitaria (ARSA)"
     url: "https://arsa.gob.hn/calculadora-de-productos-farmaceuticos/"
@@ -94,7 +94,7 @@ ARSA's Reglamento also lists FDA guidance, EMA guidelines, ICH guidelines and WH
 
 ARSA's Reglamento and the RTCA define the people involved:<sup><a href="#source-1">1</a></sup>
 
-- **Holder (titular):** the RTCA defines it as the owner of the product.<sup><a href="#source-2">2</a></sup> ARSA's application asks for the "name and country of the holder", but the Reglamento does not say expressly whether the holder can be a foreign company with no presence in Honduras. The holder is responsible for everything that arises from the registration, and appointing a legal representative does not remove that responsibility.
+- **Holder (titular):** the RTCA defines the holder as the owner of the product.<sup><a href="#source-2">2</a></sup> ARSA asks for the holder’s name and country.<sup><a href="#source-1">1</a></sup> In our experience, ARSA accepts foreign holders without a locally incorporated company. The holder remains responsible for the registration even after appointing a legal representative.<sup><a href="#source-1">1</a></sup>
 - **Profesional responsable:** a pharmacist or chemist-pharmacist responsible for the authorization before ARSA, authorized by the holder or its legal representative through a power of attorney (poder).
 - **Legal representative (representante legal):** a natural or legal person residing in Honduras, authorized by the holder through a legalized power of attorney to answer to ARSA.
 
@@ -105,7 +105,7 @@ The RTCA uses the same three roles.<sup><a href="#source-2">2</a></sup> The appl
 1. **Appoint your local team.** Grant a power of attorney to the profesional responsable and, where you use one, to a legal representative residing in Honduras.<sup><a href="#source-1">1</a></sup>
 2. **Name your distributor.** The application lists the licensed establishments that will distribute the product.<sup><a href="#source-1">1</a></sup>
 3. **Collect the manufacturer's documents** listed below, legalized and in Spanish or translated.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup>
-4. **Choose the route:** a standard registration, or mutual recognition if the product is already registered in another Central American country.<sup><a href="#source-1">1</a></sup> The reliance regulation describes another route; below we explain what we found about it.
+4. **Choose the route:** check whether standard registration or mutual recognition applies.<sup><a href="#source-1">1</a></sup> If the product already has authorization from a reference authority recognized by ARSA, ask ARSA whether it meets the requirements for reliance.<sup><a href="#source-3">3</a></sup>
 5. **Choose how to file and how fast.** ARSA's calculator shows fees for online (en línea) and in person (presencial) filing, and resolution periods of 30 to 120 business days. A shorter period costs more, and the short periods are extraordinary and subject to ARSA's availability.<sup><a href="#source-4">4</a>, <a href="#source-5">5</a></sup>
 6. **Pay the fee and file.** The resolution period starts once the application is complete. If ARSA issues a requirement, the period starts again from your correction.<sup><a href="#source-5">5</a></sup>
 7. **Receive the registration**, valid for five years.<sup><a href="#source-1">1</a></sup>
@@ -145,13 +145,17 @@ A medicine registered in another Central American State Party can be recognized 
 
 ## Reliance on reference authorities
 
-The reliance regulation says ARSA may rely on the decisions of a reference regulatory authority it recognizes, for human medicines (chemically synthesized, biotechnological, vaccines, blood products and other biologics) and medical devices.<sup><a href="#source-3">3</a></sup> Its main points:
+Article 2 of Agreement 0258-ARSA-2025 allows ARSA to consider another authority’s prior authorization when assessing a product. The mechanism covers chemically synthesized medicines, biotechnology medicines, vaccines, blood products and other biologics for human use. It also covers medical devices.<sup><a href="#source-3">3</a></sup>
+
+**What should you check before filing?** The product must already have authorization from a reference regulatory authority recognized by ARSA under the applicable eligibility criteria.<sup><a href="#source-3">3</a></sup> Ask ARSA directly about the specific requirements for your product.
 
 - Criteria for reference authorities include WHO Global Benchmarking Tool maturity level 3 or 4, cooperation agreements with Honduras, and membership of networks such as EAMI, PAHO or ICH.<sup><a href="#source-3">3</a></sup>
 - Reliance can be total, partial or conditional, and ARSA keeps the final decision and can ask for more information.<sup><a href="#source-3">3</a></sup>
 - ARSA must issue operating manuals and an annual official list of the authorities that meet the criteria. The regulation entered into force 30 days after its publication on 26 January 2026.<sup><a href="#source-3">3</a></sup>
 
-An ARSA news item, with no visible date, says Honduras now recognizes registrations from WHO maturity level 4 authorities.<sup><a href="#source-7">7</a></sup> We did not find the official list of authorities published on ARSA's document library. Separately, the RTCA accepts a CPP from a strict regulatory authority in Honduras for the first registration of a product not documented in the official literature.<sup><a href="#source-2">2</a></sup> ARSA's Reglamento defines a strict regulatory authority but does not repeat this rule.<sup><a href="#source-1">1</a></sup> Do not plan your timelines around these routes until you confirm with us how ARSA applies them today.
+An undated ARSA announcement refers to authorities at WHO maturity level 4.<sup><a href="#source-7">7</a></sup> Confirm with ARSA whether it recognizes the authority that authorized your product. Reliance does not guarantee a shorter review.
+
+Separately, the RTCA accepts a CPP from a strict regulatory authority in Honduras for the first registration of a product not documented in the official literature.<sup><a href="#source-2">2</a></sup> ARSA’s Reglamento defines a strict regulatory authority but does not repeat this rule.<sup><a href="#source-1">1</a></sup>
 
 ## Fees
 
@@ -167,7 +171,7 @@ The in person mode costs more for the shorter periods. For a chemically synthesi
 
 ## Validity and renewal
 
-The registration lasts five years.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> ARSA's Reglamento says the renewal must be requested at most six months before expiry. It also allows a late renewal up to six months after expiry, paying the renewal fee plus sanctions for each month without a valid registration; after that, the product needs a new registration.<sup><a href="#source-1">1</a></sup> The RTCA is stricter: once the registration has expired, a renewal is not accepted and the product must be filed as new. In the six months after expiry the authority keeps the original number, but the product cannot be sold during that time.<sup><a href="#source-2">2</a></sup> We did not confirm which of the two rules ARSA applies to medicines, so renew before expiry.
+The registration lasts five years.<sup><a href="#source-1">1</a>, <a href="#source-2">2</a></sup> ARSA's Reglamento says the renewal must be requested at most six months before expiry. It also allows a late renewal up to six months after expiry, paying the renewal fee plus sanctions for each month without a valid registration; after that, the product needs a new registration.<sup><a href="#source-1">1</a></sup> The RTCA is stricter: once the registration has expired, a renewal is not accepted and the product must be filed as new. In the six months after expiry the authority keeps the original number, but the product cannot be sold during that time.<sup><a href="#source-2">2</a></sup> In our experience, ARSA accepts late applications within the six months allowed by Article 65. Renew before expiry.
 
 Changes to a registered medicine follow Annex 1 of RTCA 11.03.59:18 on post registration changes.<sup><a href="#source-2">2</a></sup> ARSA's own list of modifications in Articles 78 to 80 of its Reglamento does not apply to products that have an RTCA, such as chemically synthesized medicines for human use.<sup><a href="#source-1">1</a></sup>
 
