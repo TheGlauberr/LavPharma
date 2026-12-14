@@ -7,9 +7,10 @@ type: explainer
 countries:
   - Central America
 sector: human
-published: "2026-11-24"
-updated: "2026-12-10"
-lastVerified: "2026-11-24"
+published: "2026-12-14"
+updated: "2026-12-14"
+lastVerified: "2026-12-13"
+reviewedBy: "Laura Vidal"
 faq:
   - q: "Is there a single drug registration valid in all of Central America?"
     a: "No. RTCA 11.03.59:18 harmonizes the requirements, but it leaves the administrative procedure for registration, renewal and changes to each country's own legislation. Each national authority grants its own registration, and each charges its own fee."

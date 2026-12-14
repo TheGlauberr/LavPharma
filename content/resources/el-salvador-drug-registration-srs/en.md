@@ -1,6 +1,6 @@
 ---
-title: "How to Register a Medicine in El Salvador: SRS Requirements, Process and Registration Holder"
-description: "How to register a human medicine in El Salvador with the SRS: legal basis, documents from the manufacturer, who can hold the registration, validity and fees."
+title: "El Salvador Drug Registration: SRS Requirements and Fees"
+description: "SRS fees and requirements to register a medicine in El Salvador: USD 600 to 1,500 depending on the product, documents, registration holder and validity."
 answer: "Human medicines in El Salvador are registered with the Superintendencia de Regulación Sanitaria (SRS), which replaced the Dirección Nacional de Medicamentos (DNM) on 7 August 2024. You file the dossier required by the Central American regulation RTCA 11.03.59:18 and the national Reglamento General de la Ley de Medicamentos through a pharmacist (profesional responsable) empowered by the product owner. A registration is valid for five years, and documents must be in Spanish or officially translated."
 targetQuery: "el salvador drug registration SRS"
 type: guide
@@ -145,7 +145,7 @@ The SRS law allows the SRS to officially recognize regulatory decisions of agenc
 
 A 2013 regulation, still published on the SRS website, describes a recognition route for medicines registered by reference agencies such as the FDA or the European Medicines Agency.<sup><a href="#source-5">5</a></sup> In our experience the SRS does not apply that route today, so do not count on it when planning timelines. An approval from a reference agency is still useful in the dossier. Ask us about the current status.
 
-## Fees
+## SRS fees
 
 The SRS tarifario posted on its website lists these prices for obtaining a registration, renewing it or adding an alternate manufacturer:<sup><a href="#source-6">6</a></sup>
 

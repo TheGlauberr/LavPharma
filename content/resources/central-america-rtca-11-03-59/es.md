@@ -7,9 +7,10 @@ type: explainer
 countries:
   - Centroamérica
 sector: human
-published: "2026-11-24"
-updated: "2026-12-10"
-lastVerified: "2026-11-24"
+published: "2026-12-14"
+updated: "2026-12-14"
+lastVerified: "2026-12-13"
+reviewedBy: "Laura Vidal"
 faq:
   - q: "¿Existe un registro sanitario único válido en toda Centroamérica?"
     a: "No. El RTCA 11.03.59:18 armoniza los requisitos, pero deja el procedimiento administrativo de registro, renovación y modificaciones a la legislación interna de cada país. Cada autoridad nacional otorga su propio registro y cobra su propia tarifa."

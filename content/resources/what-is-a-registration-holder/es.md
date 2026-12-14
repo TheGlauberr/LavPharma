@@ -1,5 +1,5 @@
 ---
-title: "Qué es el titular del registro sanitario y por qué un fabricante extranjero lo necesita en Latinoamérica"
+title: "Qué es el titular del registro sanitario y quién puede serlo"
 description: "El titular del registro sanitario es el dueño del producto ante la autoridad. Cómo difiere del fabricante, el representante legal y el profesional responsable."
 answer: "El titular del registro sanitario es la persona natural o jurídica propietaria del producto ante la autoridad sanitaria. Según el reglamento centroamericano RTCA 11.03.59:18 no tiene que ser el fabricante, y actúa por medio de un representante legal local y de un profesional responsable. Quien tiene el registro lo controla: cambiar de titular después requiere aprobación previa de la autoridad y un documento del titular actual, por eso un fabricante extranjero debe decidir con cuidado quién será el titular."
 targetQuery: "titular del registro sanitario"
