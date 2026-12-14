@@ -7,9 +7,10 @@ type: explainer
 countries:
   - Centroamérica
 sector: human
-published: "2026-11-24"
-updated: "2026-11-25"
-lastVerified: "2026-11-24"
+published: "2026-12-14"
+updated: "2026-12-14"
+lastVerified: "2026-12-13"
+reviewedBy: "Laura Vidal"
 faq:
   - q: "¿Existe un registro sanitario único válido en toda Centroamérica?"
     a: "No. El RTCA 11.03.59:18 armoniza los requisitos, pero deja el procedimiento administrativo de registro, renovación y modificaciones a la legislación interna de cada país. Cada autoridad nacional otorga su propio registro y cobra su propia tarifa."
@@ -170,3 +171,7 @@ La vigencia de cinco años proviene del RTCA, que aplica en los seis países.<su
 4. **Planifique los originales legalizados.** Cada autoridad pide originales o copias legalizadas según su propia normativa, y cada certificado debe seguir vigente al presentarse.<sup><a href="#source-1">1</a></sup>
 5. **Elija la ruta en cada país:** registro nacional, reconocimiento mutuo si el producto se fabrica en la región, el procedimiento abreviado de Panamá si su producto está aprobado por una autoridad de alto estándar listada, o la evaluación conjunta si su molécula está entre las que admite.<sup><a href="#source-1">1</a>, <a href="#source-3">3</a>, <a href="#source-8">8</a></sup>
 6. **Mantenga los expedientes al día después de la aprobación.** Las modificaciones post-registro siguen el Anexo 1 del RTCA en cada país donde tenga registro, y deben estar aprobadas antes de que se otorgue la renovación.<sup><a href="#source-1">1</a></sup>
+
+## En conclusión
+
+Como referencia para los requisitos generales de registro, use el RTCA 11.03.59:18 (Productos Farmacéuticos. Medicamentos para Uso Humano. Requisitos de Registro Sanitario). Sin embargo, cada país tiene normativas locales con particularidades propias, por lo que recomendamos revisar los requisitos específicos con un registrador local antes de iniciar cualquier trámite.

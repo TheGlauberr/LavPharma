@@ -73,3 +73,14 @@ Note on the RTCA text: the official copy (source 1) is a scan of El Salvador's D
    ES: ¿Se puede usar el mismo CPP apostillado para varios países, siempre que cada autoridad reciba un original o copia legalizada?
 
 When Laura confirms, add `reviewedBy: "Laura Vidal"` to both en.md and es.md.
+
+## Laura's review in the dashboard (2026-12-08): changes requested
+
+Answers: 1 yes, 2 yes ("pero se debe revisar para qué moléculas aplica, no aplica para todas"), 3 yes, 4 yes, 5 no ("debe decir el país al que se importará el producto").
+
+- Q2 and Q5 were already applied on 2026-11-25 (joint evaluation only for certain molecules; one CPP per importing country).
+- Her note asked for a closing point. Added as a new last section ("En conclusión" / "In short"): use RTCA 11.03.59:18 as the reference for general requirements, but each country has local rules, so check the specific requirements with a local registrant before filing. This is advice, not a regulatory claim, so it has no source.
+
+## Approval on 2026-12-13
+
+Laura Vidal approved the revised guide in the dashboard at 20:56 El Salvador time. Both language versions use the reviewed text from 86d55a7.
