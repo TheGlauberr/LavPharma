@@ -1,3 +1,4 @@
+import BookingLink from "../BookingLink";
 import { getTranslations } from "next-intl/server";
 import { ArrowRight, MessageCircle } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -21,7 +22,7 @@ export default async function ArticleCta({ country }: ArticleCtaProps) {
         {t("ctaTitle", { country: place })}
       </h2>
       <p className="relative mt-3 max-w-xl text-[16px] leading-relaxed text-mut">{t("ctaBody")}</p>
-      <div className="relative mt-7 flex flex-col gap-3 sm:flex-row">
+      <div className="relative mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
         <Link href="/#contacto" className="btn">
           {t("ctaButton")}
           <ArrowRight size={16} aria-hidden="true" />
@@ -35,6 +36,7 @@ export default async function ArticleCta({ country }: ArticleCtaProps) {
           <MessageCircle size={16} aria-hidden="true" className="text-whatsapp" />
           {t("ctaWhatsapp")}
         </a>
+        <BookingLink className="inline-flex min-h-11 items-center justify-center gap-2 px-3 text-sm font-semibold text-white underline-offset-4 hover:underline" />
       </div>
     </section>
   );

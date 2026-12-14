@@ -181,6 +181,7 @@
     }
   },
   "Contact": {
+    "bookCall": "Book a 30-minute call",
     "badge": "Contact",
     "title": "Ready to begin a market entry?",
     "subtitle": "Tell us about your product and target markets. A senior regulatory lead will respond within one business day with a scoped engagement plan.",

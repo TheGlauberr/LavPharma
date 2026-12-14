@@ -181,6 +181,7 @@
     }
   },
   "Contact": {
+    "bookCall": "Agendar una llamada de 30 minutos",
     "badge": "Contacto",
     "title": "¿Listo para iniciar una entrada al mercado?",
     "subtitle": "Cuéntanos sobre tu producto y mercados objetivo. Un líder regulatorio senior responderá en un día hábil con un plan de trabajo.",

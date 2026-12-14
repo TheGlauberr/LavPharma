@@ -1,5 +1,7 @@
 "use client";
 
+import { usePathname } from "next/navigation";
+import { capture, recordLink } from "@/lib/attribution";
 import { useEffect } from "react";
 import Script from "next/script";
 import Clarity from "@microsoft/clarity";
@@ -10,6 +12,13 @@ const GTM_ID = "GTM-593KF836";
 const CF_BEACON_TOKEN = "8a35a5289a274d49ad6867bef2034f11";
 
 export default function Analytics() {
+  const pathname = usePathname();
+  useEffect(() => {
+    capture("visit");
+    document.addEventListener("click", recordLink);
+    return () => document.removeEventListener("click", recordLink);
+  }, [pathname]);
+
   useEffect(() => {
     if (CLARITY_PROJECT_ID) {
       Clarity.init(CLARITY_PROJECT_ID);

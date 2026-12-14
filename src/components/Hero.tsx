@@ -1,3 +1,4 @@
+import BookingLink from "./BookingLink";
 import { useTranslations } from "next-intl";
 import { ArrowRight, MessageCircle } from "lucide-react";
 import { DEFAULT_WHATSAPP_URL } from "@/lib/site";
@@ -98,6 +99,7 @@ export default function Hero() {
                 <MessageCircle size={16} aria-hidden="true" className="text-whatsapp-deep" />
                 {t("whatsapp")}
               </a>
+              <BookingLink className="inline-flex min-h-11 items-center gap-2 px-1 text-sm font-semibold text-accent-deep underline-offset-4 hover:underline" />
             </div>
           </div>
           <Reveal delay={0.1}>

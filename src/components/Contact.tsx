@@ -1,13 +1,13 @@
 "use client";
 
+import { sendContact } from "@/lib/attribution";
+import BookingLink from "./BookingLink";
 import { useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { ArrowRight, MessageCircle } from "lucide-react";
 import { DEFAULT_WHATSAPP_URL } from "@/lib/site";
 import Reveal from "./ui/Reveal";
 import SplitSection from "./ui/SplitSection";
-
-const FORMSPREE_ENDPOINT = "https://formspree.io/f/mojywqwp";
 
 type Status = "idle" | "sending" | "success" | "error";
 
@@ -68,15 +68,18 @@ function ContactDetails() {
           </div>
         ))}
       </dl>
-      <a
-        href={DEFAULT_WHATSAPP_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="btn btn-ghost mt-6 w-full sm:w-auto"
-      >
-        <MessageCircle size={16} aria-hidden="true" className="text-whatsapp-deep" />
-        WhatsApp
-      </a>
+      <div className="mt-6 flex flex-wrap gap-3">
+        <BookingLink className="btn w-full sm:w-auto" />
+        <a
+          href={DEFAULT_WHATSAPP_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn btn-ghost w-full sm:w-auto"
+        >
+          <MessageCircle size={16} aria-hidden="true" className="text-whatsapp-deep" />
+          WhatsApp
+        </a>
+      </div>
     </div>
   );
 }
@@ -91,12 +94,7 @@ export default function Contact() {
     const form = e.currentTarget;
 
     try {
-      const res = await fetch(FORMSPREE_ENDPOINT, {
-        method: "POST",
-        body: new FormData(form),
-        headers: { Accept: "application/json" },
-      });
-      if (!res.ok) {
+      if (!(await sendContact(form))) {
         setStatus("error");
         return;
       }
