@@ -8,7 +8,7 @@ import { routing } from "@/i18n/routing";
 import Navbar from "@/components/Navbar";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import JsonLd from "@/components/JsonLd";
-import Analytics from "@/components/Analytics";
+import CookieControls from "@/components/CookieControls";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
 import { localizedUrl, languageAlternates, rssAlternates, SITE_NAME } from "@/lib/site";
 import "../globals.css";
@@ -91,8 +91,8 @@ export default async function LocaleLayout({
           <Navbar />
           {children}
           <WhatsAppButton />
+          <CookieControls />
         </NextIntlClientProvider>
-        <Analytics />
       </body>
     </html>
   );

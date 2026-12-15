@@ -1,60 +1,72 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { capture, recordLink } from "@/lib/attribution";
-import { useEffect } from "react";
+import { capture, clearCampaign, recordLink } from "@/lib/attribution";
+import { allowsMetrics, allowsReplay, currentChoice, type Choice } from "@/lib/consent";
+import { useEffect, useRef } from "react";
 import Script from "next/script";
 import Clarity from "@microsoft/clarity";
 
 const CLARITY_PROJECT_ID = process.env.NEXT_PUBLIC_CLARITY_ID || "";
-const GTM_ID = "GTM-593KF836";
-// Cloudflare Web Analytics (free, cookie-less page views). Public site token, not a secret.
+// Public Cloudflare Web Analytics site token.
 const CF_BEACON_TOKEN = "8a35a5289a274d49ad6867bef2034f11";
 
-export default function Analytics() {
+function clearReplayCookies() {
+  // The site may have cookies from before consent controls were introduced.
+  for (const name of ["_clck", "_clsk"]) {
+    for (const domain of ["", "; Domain=lavpharma.com"]) {
+      try {
+        document.cookie = name + "=; Max-Age=0; Path=/" + domain;
+      } catch {
+        // Some browsers do not permit cookie access.
+      }
+    }
+  }
+}
+
+export default function Analytics({ choice }: { choice: Choice | null }) {
   const pathname = usePathname();
+  const metrics = allowsMetrics(choice);
+  const replay = allowsReplay(choice);
+  const started = useRef({ metrics: false, replay: false });
+
   useEffect(() => {
+    const previous = started.current;
+    if (!metrics) clearCampaign();
+    if (!replay) {
+      if (previous.replay) {
+        Clarity.consentV2({ ad_Storage: "denied", analytics_Storage: "denied" });
+      }
+      clearReplayCookies();
+    }
+    // Removing a script element cannot stop a running recorder or beacon.
+    if ((previous.metrics && !metrics) || (previous.replay && !replay)) {
+      window.location.reload();
+      return;
+    }
+    if (metrics) previous.metrics = true;
+    if (CLARITY_PROJECT_ID && replay && !previous.replay && allowsReplay(currentChoice())) {
+      Clarity.init(CLARITY_PROJECT_ID);
+      if (document.getElementById("clarity-script")) {
+        Clarity.consentV2({ ad_Storage: "denied", analytics_Storage: "granted" });
+        previous.replay = true;
+      }
+    }
+  }, [metrics, replay]);
+
+  useEffect(() => {
+    if (!metrics) return;
     capture("visit");
     document.addEventListener("click", recordLink);
     return () => document.removeEventListener("click", recordLink);
-  }, [pathname]);
+  }, [metrics, pathname]);
 
-  useEffect(() => {
-    if (CLARITY_PROJECT_ID) {
-      Clarity.init(CLARITY_PROJECT_ID);
-    }
-  }, []);
-
-  return (
-    <>
-      {/* Google Tag Manager */}
-      <Script id="gtm" strategy="afterInteractive">
-        {`
-          (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-          })(window,document,'script','dataLayer','${GTM_ID}');
-        `}
-      </Script>
-
-      {/* Cloudflare Web Analytics */}
-      <Script
-        id="cf-web-analytics"
-        strategy="afterInteractive"
-        src="https://static.cloudflareinsights.com/beacon.min.js"
-        data-cf-beacon={JSON.stringify({ token: CF_BEACON_TOKEN })}
-      />
-
-      {/* Google Tag Manager (noscript) */}
-      <noscript>
-        <iframe
-          src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
-          height="0"
-          width="0"
-          style={{ display: "none", visibility: "hidden" }}
-        />
-      </noscript>
-    </>
-  );
+  return metrics ? (
+    <Script
+      id="cf-web-analytics"
+      strategy="afterInteractive"
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon={JSON.stringify({ token: CF_BEACON_TOKEN })}
+    />
+  ) : null;
 }

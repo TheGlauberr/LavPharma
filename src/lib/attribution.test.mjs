@@ -37,7 +37,7 @@ test("records actions separately and only counts forms accepted by Formspree", a
   const actions = [];
   let accepted = false;
   globalThis.window = { location: new URL(tagged) };
-  globalThis.document = { referrer: "" };
+  globalThis.document = { referrer: "", cookie: "lavpharma_preferences=v1-10" };
   globalThis.Element = class {
     closest() {
       return this;

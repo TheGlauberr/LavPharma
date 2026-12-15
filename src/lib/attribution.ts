@@ -1,3 +1,5 @@
+import { allowsMetrics, currentChoice } from "./consent.ts";
+
 // Tab-scoped campaign context. Never keep raw URLs, click IDs, contact details or free text.
 export const CALENDAR = "https://calendar.app.google/gAZs8hG9RqXStzVw7";
 export const COLLECTOR = "https://lavpharma-actions.lavpharma-dashboard.workers.dev/v1/actions";
@@ -66,13 +68,17 @@ export function attribution(url: URL, referrer: string, previous: Session | null
 }
 
 let memory: Session | null = null;
+export function clearCampaign() {
+  memory = null;
+  try {
+    sessionStorage.removeItem(KEY);
+  } catch {
+    // Storage may be unavailable.
+  }
+}
+
 export function capture(action: Action) {
-  if (
-    typeof window === "undefined" ||
-    navigator.doNotTrack === "1" ||
-    ("globalPrivacyControl" in navigator && navigator.globalPrivacyControl)
-  )
-    return null;
+  if (typeof window === "undefined" || !allowsMetrics(currentChoice())) return null;
   try {
     const url = new URL(window.location.href);
     if (!productionHosts.includes(url.hostname)) return null;

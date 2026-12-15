@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     ...localizedEntries("", { lastModified: new Date(), changeFrequency: "weekly", priority: 1 }),
+    ...localizedEntries("/privacy", { changeFrequency: "yearly", priority: 0.3 }),
     ...localizedEntries(resourcePath(), {
       lastModified: latest ? new Date(latest) : new Date(),
       changeFrequency: "weekly",

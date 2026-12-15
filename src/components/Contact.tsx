@@ -1,5 +1,6 @@
 "use client";
 
+import { Link } from "@/i18n/navigation";
 import { sendContact } from "@/lib/attribution";
 import BookingLink from "./BookingLink";
 import { useState, type FormEvent } from "react";
@@ -86,6 +87,7 @@ function ContactDetails() {
 
 export default function Contact() {
   const t = useTranslations("Contact");
+  const privacy = useTranslations("Privacy");
   const [status, setStatus] = useState<Status>("idle");
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -115,7 +117,7 @@ export default function Contact() {
       asideExtra={<ContactDetails />}
     >
       <Reveal>
-        <form onSubmit={handleSubmit} className="card grid gap-4 p-5 sm:p-8">
+        <form method="post" data-clarity-mask="true" onSubmit={handleSubmit} className="card grid gap-4 p-5 sm:p-8">
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <Field id="contact-name" name="name" required label={t("form.name")} placeholder={t("form.namePlaceholder")} />
             <Field id="contact-company" name="company" label={t("form.company")} placeholder={t("form.companyPlaceholder")} />
@@ -150,6 +152,16 @@ export default function Contact() {
               className="field resize-none"
             />
           </div>
+          <p className="text-sm text-mut">
+            {privacy("formNotice")}{" "}
+            <Link href="/privacy" target="_blank" rel="noopener noreferrer" className="text-accent-deep underline underline-offset-2">
+              {privacy("title")}
+            </Link>
+          </p>
+          <label className="flex cursor-pointer items-start gap-3 text-sm">
+            <input type="checkbox" required name="contact_consent" value="privacy-2026-12-15" className="mt-0.5 size-5 shrink-0 accent-accent-deep" />
+            {privacy("formConsent")}
+          </label>
           <button type="submit" disabled={status === "sending"} className="btn mt-2 w-full">
             {status === "sending" ? "..." : t("form.submit")}
             {status !== "sending" ? <ArrowRight size={16} aria-hidden="true" /> : null}

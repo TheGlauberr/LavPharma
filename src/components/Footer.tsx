@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { CookieSettings } from "./CookieControls";
 import { MessageCircle } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { DEFAULT_WHATSAPP_URL } from "@/lib/site";
@@ -7,6 +8,7 @@ const LINK_CLASS = "text-[14.5px] text-mut transition-colors hover:text-ink";
 
 export default function Footer() {
   const t = useTranslations("Footer");
+  const privacy = useTranslations("Privacy");
   const tNav = useTranslations("Nav");
   const tContact = useTranslations("Contact");
   const year = new Date().getFullYear();
@@ -77,7 +79,10 @@ export default function Footer() {
           <p className="eyebrow text-[11px]">
             &copy; {year} LAV PHARMA. {t("rights")}
           </p>
-          <p className="eyebrow text-[11px]">lavpharma.com</p>
+          <div className="flex flex-wrap gap-x-5 gap-y-2 pr-14 sm:pr-16">
+            <Link href="/privacy" className={LINK_CLASS}>{privacy("title")}</Link>
+            <CookieSettings className={LINK_CLASS} />
+          </div>
         </div>
       </div>
     </footer>

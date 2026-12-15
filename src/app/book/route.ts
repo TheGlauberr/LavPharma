@@ -1,3 +1,4 @@
+import { bookingAllowed } from "@/lib/consent";
 import { after } from "next/server";
 import { attribution, CALENDAR, COLLECTOR, productionHosts } from "@/lib/attribution";
 
@@ -8,8 +9,7 @@ export function GET(request: Request) {
   if (
     request.method === "GET" &&
     productionHosts.includes(url.hostname) &&
-    h.get("sec-gpc") !== "1" &&
-    h.get("dnt") !== "1" &&
+    bookingAllowed(h) &&
     !/bot|crawler|preview|scanner|spider/i.test(h.get("user-agent") || "") &&
     !h.has("purpose") &&
     !h.has("sec-purpose")

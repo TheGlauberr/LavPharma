@@ -90,6 +90,25 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+/* Keep footer links reachable and the floating chat control out of the banner. */
+body:has([data-cookie-banner]) footer {
+  padding-bottom: min(16rem, 72dvh);
+}
+@media (max-width: 440px) {
+  body:has([data-cookie-banner]) footer {
+    padding-bottom: min(20rem, 72dvh);
+  }
+}
+body:has([data-privacy-page]) [data-whatsapp-float] {
+  display: none;
+}
+@media (max-width: 639px) {
+  body:has([data-cookie-banner]) [data-whatsapp-float] {
+    display: none;
+  }
+}
+body:has(dialog[open]) { overflow: hidden; }
+
 @layer components {
   /* One container and one section rhythm for every page */
   .wrap {
