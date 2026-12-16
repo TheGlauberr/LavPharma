@@ -159,7 +159,7 @@ export default function Contact() {
             </Link>
           </p>
           <label className="flex cursor-pointer items-start gap-3 text-sm">
-            <input type="checkbox" required name="contact_consent" value="privacy-2026-12-15" className="mt-0.5 size-5 shrink-0 accent-accent-deep" />
+            <input type="checkbox" required name="contact_consent" value="privacy-2026-12-16" className="mt-0.5 size-5 shrink-0 accent-accent-deep" />
             {privacy("formConsent")}
           </label>
           <button type="submit" disabled={status === "sending"} className="btn mt-2 w-full">

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { useTranslations } from "next-intl";
 import { ShieldCheck, X } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
-import { ALL, NONE, PREFERENCE, allowsMetrics, allowsReplay, currentChoice, privacySignal, saveChoice, type Choice } from "@/lib/consent";
+import { ALL, NONE, PREFERENCE, allowsMetrics, allowsReplay, currentChoice, privacySignal, saveAndCountChoice, type Choice } from "@/lib/consent";
 import Analytics from "./Analytics";
 
 const SETTINGS = "lavpharma:settings";
@@ -58,7 +58,7 @@ export default function CookieControls() {
   }, []);
 
   function choose(next: Choice) {
-    const saved = saveChoice(privacySignal() ? NONE : next);
+    const saved = saveAndCountChoice(next);
     setFailed(!saved);
     dialog.current?.close();
     window.dispatchEvent(new Event(CHANGED));
@@ -80,7 +80,7 @@ export default function CookieControls() {
             <h2 id="cookie-heading" className="font-semibold">{t("bannerTitle")}</h2>
           </div>
           <p className="mt-2 text-sm leading-relaxed text-mut">
-            {t("banner")}{" "}
+            {t("banner")} {t("tally")}{" "}
             <Link className="text-accent-deep underline underline-offset-2" href="/privacy">{t("title")}</Link>
           </p>
           <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
@@ -105,7 +105,7 @@ export default function CookieControls() {
             <X size={20} />
           </button>
         </div>
-        <p className="mt-2 text-sm text-mut">{t("essential")}</p>
+        <p className="mt-2 text-sm text-mut">{t("essential")} {!locked && t("tally")}</p>
         {locked && <p className="mt-3 rounded-lg bg-tint p-3 text-sm">{t("signal")}</p>}
         <form className="mt-4" onSubmit={(event) => {
           event.preventDefault();

@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { NONE, PREFERENCE, allowsMetrics, allowsReplay, bookingAllowed, choiceFromCookies, currentChoice, saveChoice } from "./consent.ts";
+import { NONE, PREFERENCE, allowsMetrics, allowsReplay, bookingAllowed, choiceFromCookies, currentChoice, saveAndCountChoice, saveChoice } from "./consent.ts";
 import { capture, sendContact, clearCampaign, COLLECTOR } from "./attribution.ts";
 
 const header = value => "NEXT_LOCALE=es; " + PREFERENCE + "=" + value;
@@ -61,6 +61,46 @@ test("contact works without optional consent and no attribution leaves the tab",
   assert.equal(currentChoice(), NONE);
   assert.equal(capture("form"), null);
   delete navigator.doNotTrack;
+});
+
+test("first decisions send only the choice, never repeats or campaign context", async () => {
+  const calls = [];
+  globalThis.location = new URL("https://lavpharma.com/en?utm_source=private");
+  globalThis.fetch = async (url, init) => { calls.push({ url, ...init }); throw Error("offline"); };
+  for (const [value, body] of [["v1-00", "neither"], ["v1-01", "replay"], ["v1-10", "traffic"], ["v1-11", "both"]]) {
+    globalThis.document = { cookie: "" };
+    calls.length = 0;
+    assert.equal(saveAndCountChoice(value), true);
+    assert.equal(currentChoice(), value);
+    saveAndCountChoice(value);
+    saveAndCountChoice(NONE);
+    assert.deepEqual(calls, [{
+      url: "https://lavpharma-actions.lavpharma-dashboard.workers.dev/v1/choices",
+      body, method: "POST", credentials: "omit", referrerPolicy: "no-referrer", redirect: "error", keepalive: true,
+    }]);
+  }
+});
+
+test("no tally for privacy signals, unsaved preferences or preview hosts", () => {
+  let count = 0;
+  globalThis.fetch = async () => { count++; };
+  globalThis.location = new URL("https://lavpharma.com");
+  globalThis.document = { get cookie() { return ""; }, set cookie(_) {} };
+  assert.equal(saveAndCountChoice(NONE), false);
+  for (const [key, value] of [["globalPrivacyControl", true], ["doNotTrack", "1"]]) {
+    globalThis.document = { cookie: "" };
+    Object.defineProperty(navigator, key, { value, configurable: true });
+    try {
+      saveAndCountChoice("v1-11");
+      assert.equal(choiceFromCookies(document.cookie), NONE);
+    } finally {
+      delete navigator[key];
+    }
+  }
+  globalThis.location = new URL("https://preview.example.com");
+  globalThis.document = { cookie: "" };
+  assert.equal(saveAndCountChoice("v1-11"), true);
+  assert.equal(count, 0);
 });
 
 test("inaccessible cookies fail closed", () => {

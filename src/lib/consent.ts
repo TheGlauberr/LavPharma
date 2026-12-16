@@ -33,6 +33,29 @@ export function bookingAllowed(headers: Headers) {
     allowsMetrics(choiceFromCookies(headers.get("cookie") ?? ""));
 }
 
+const choiceNames: Record<Choice, string> = {
+  "v1-00": "neither", "v1-01": "replay", "v1-10": "traffic", "v1-11": "both",
+};
+
+// Only called on an explicit save. A reload, another tab or a later edit adds no vote.
+export function saveAndCountChoice(choice: Choice) {
+  const first = currentChoice() === null;
+  const saved = saveChoice(privacySignal() ? NONE : choice);
+  if (first && saved && !privacySignal() &&
+    (location.origin === "https://lavpharma.com" || location.origin === "https://www.lavpharma.com")) {
+    // Deliberately separate from campaign analytics. No retry, cookie, page URL or identifier.
+    try {
+      void fetch("https://lavpharma-actions.lavpharma-dashboard.workers.dev/v1/choices", {
+        method: "POST", credentials: "omit", referrerPolicy: "no-referrer",
+        redirect: "error", keepalive: true, body: choiceNames[choice],
+      }).catch(() => {});
+    } catch {
+      // Blocking the tally must never prevent saving the choice.
+    }
+  }
+  return saved;
+}
+
 export function saveChoice(choice: Choice) {
   const secure = location.protocol === "https:" ? "; Secure" : "";
   try {
